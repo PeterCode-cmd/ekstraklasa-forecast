@@ -180,10 +180,13 @@ function race(div, key, n){
     return {x:h.map(x=>x.after_round), y:h.map(x=>x[key]), mode:"lines", line:{color:css("--faint"), width:1}, name:S(t), hovertemplate:"%{y:.1%}"};
   });
   const ann = [];
+  // nudge end labels apart so they don't overlap
+  const ys = top.map(t=>last[t]); const ord = ys.map((y,i)=>i).sort((a,b)=>ys[a]-ys[b]);
+  for (let k=1;k<ord.length;k++) if (ys[ord[k]]-ys[ord[k-1]] < 0.05) ys[ord[k]] = ys[ord[k-1]] + 0.05;
   top.forEach((t,i)=>{
     const h = D.history.filter(x=>x.team===t);
     traces.push({x:h.map(x=>x.after_round), y:h.map(x=>x[key]), mode:"lines", line:{color:palette[i], width:2.5}, name:S(t), hovertemplate:"%{y:.1%}"});
-    ann.push({x:lastR, y:last[t], xanchor:"left", text:` ${S(t)} ${(100*last[t]).toFixed(0)}%`, showarrow:false, font:{color:palette[i], size:12}});
+    ann.push({x:lastR, y:ys[i], xanchor:"left", text:` ${S(t)} ${(100*last[t]).toFixed(0)}%`, showarrow:false, font:{color:palette[i], size:12}});
   });
   const L = base(); L.annotations = ann;
   Plotly.newPlot(div, traces, L, cfg);
