@@ -80,7 +80,7 @@ footer{margin-top:50px;color:var(--muted);font-size:13px}
   <h2>Does it work?</h2>
   <p class="sub">Every number below comes from replaying past seasons with only data available at that moment.</p>
   <div class="grid2">
-    <div class="card"><table id="bt"></table><p class="note" style="padding:0 10px">RPS (ranked probability score) for home/draw/away; lower is better. Ekstraklasa is one of the least predictable leagues in Europe, so the gaps are small but consistent.</p></div>
+    <div class="card"><table id="bt"></table><p class="note" style="padding:0 10px">RPS (ranked probability score) for home/draw/away; lower is better. The closing betting odds are the bar to clear: they also know injuries and line-ups, the model only knows scores. Ekstraklasa is one of the least predictable leagues in Europe, so all the gaps are small.</p></div>
     <div class="card"><div id="calib" class="plot"></div></div>
   </div>
 </section>
@@ -92,9 +92,9 @@ footer{margin-top:50px;color:var(--muted);font-size:13px}
     <li><b>Uncertainty.</b> The model does not know team strength exactly. Each simulated season draws its own ratings from the model's posterior (Laplace approximation), then plays every remaining game.</li>
     <li><b>Rules.</b> Ties are broken the Ekstraklasa way: head-to-head points, head-to-head goal difference and goals, then overall goal difference. The bottom three go down.</li>
     <li><b>Cup.</b> The remaining Polish Cup bracket is simulated too (lower-league hosts, extra time, penalties). Clubs from lower leagues are rated by level, with extra uncertainty.</li>
-    <li><b>Tuning.</b> The decay, shrinkage and promoted-club penalty were picked by a grid search on 2024/25 and 2025/26 only. 2026/27 is a true out-of-sample test.</li>
+    <li><b>Tuning.</b> The decay, shrinkage and promoted-club penalty were picked by a grid search on 2021/22–2025/26. 2026/27 is a true out-of-sample test.</li>
   </ul>
-  <p class="note">Data: openfootball (2023/24), Transfermarkt open dataset (2024/25–2025/26), a public results feed for 2026/27, all cross-checked against each other and against published tables. Code: <a id="repo" href="https://github.com/PeterCode-cmd/ekstraklasa-forecast">github.com/PeterCode-cmd/ekstraklasa-forecast</a></p>
+  <p class="note">Data: football-data.co.uk (2018/19–2022/23 and closing odds), openfootball (2023/24), Transfermarkt open dataset (2024/25–2025/26), a public results feed for 2026/27, all cross-checked against each other and against published tables. Code: <a id="repo" href="https://github.com/PeterCode-cmd/ekstraklasa-forecast">github.com/PeterCode-cmd/ekstraklasa-forecast</a></p>
   </div>
 </section>
 <footer>Made by Piotr · not affiliated with Ekstraklasa S.A. · probabilities, not predictions.</footer>

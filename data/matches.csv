@@ -1,4 +1,1448 @@
 season,round,date,home,away,hg,ag
+2018-19,1,2018-07-20,Jagiellonia Białystok,Lechia Gdańsk,0,1
+2018-19,1,2018-07-20,Miedź Legnica,Pogoń Szczecin,1,0
+2018-19,1,2018-07-21,Legia Warszawa,Zagłębie Lubin,1,3
+2018-19,1,2018-07-21,Wisła Kraków,Arka Gdynia,0,0
+2018-19,1,2018-07-21,Śląsk Wrocław,Cracovia,3,1
+2018-19,1,2018-07-22,Górnik Zabrze,Korona Kielce,1,1
+2018-19,1,2018-07-22,Wisła Płock,Lech Poznań,1,2
+2018-19,1,2018-07-23,Zagłębie Sosnowiec,Piast Gliwice,1,2
+2018-19,2,2018-07-27,Lechia Gdańsk,Śląsk Wrocław,1,1
+2018-19,2,2018-07-27,Wisła Kraków,Miedź Legnica,2,1
+2018-19,2,2018-07-28,Korona Kielce,Legia Warszawa,1,2
+2018-19,2,2018-07-28,Zagłębie Lubin,Zagłębie Sosnowiec,2,1
+2018-19,2,2018-07-29,Arka Gdynia,Jagiellonia Białystok,0,2
+2018-19,2,2018-07-29,Górnik Zabrze,Wisła Płock,1,1
+2018-19,2,2018-07-29,Lech Poznań,Cracovia,2,0
+2018-19,2,2018-07-30,Pogoń Szczecin,Piast Gliwice,0,2
+2018-19,3,2018-08-03,Wisła Płock,Korona Kielce,1,2
+2018-19,3,2018-08-03,Zagłębie Sosnowiec,Pogoń Szczecin,3,0
+2018-19,3,2018-08-04,Legia Warszawa,Lechia Gdańsk,0,0
+2018-19,3,2018-08-04,Piast Gliwice,Zagłębie Lubin,2,1
+2018-19,3,2018-08-05,Jagiellonia Białystok,Wisła Kraków,1,0
+2018-19,3,2018-08-05,Miedź Legnica,Górnik Zabrze,1,3
+2018-19,3,2018-08-05,Śląsk Wrocław,Lech Poznań,0,1
+2018-19,3,2018-08-06,Cracovia,Arka Gdynia,0,0
+2018-19,4,2018-08-10,Lechia Gdańsk,Miedź Legnica,2,0
+2018-19,4,2018-08-10,Wisła Kraków,Wisła Płock,1,1
+2018-19,4,2018-08-11,Arka Gdynia,Górnik Zabrze,1,1
+2018-19,4,2018-08-11,Pogoń Szczecin,Cracovia,1,1
+2018-19,4,2018-08-12,Lech Poznań,Zagłębie Sosnowiec,4,0
+2018-19,4,2018-08-12,Piast Gliwice,Legia Warszawa,1,3
+2018-19,4,2018-08-12,Zagłębie Lubin,Jagiellonia Białystok,0,2
+2018-19,4,2018-08-13,Korona Kielce,Śląsk Wrocław,2,1
+2018-19,5,2018-08-17,Cracovia,Zagłębie Lubin,0,1
+2018-19,5,2018-08-17,Miedź Legnica,Korona Kielce,1,1
+2018-19,5,2018-08-18,Górnik Zabrze,Lechia Gdańsk,0,2
+2018-19,5,2018-08-18,Wisła Płock,Arka Gdynia,1,3
+2018-19,5,2018-08-19,Jagiellonia Białystok,Piast Gliwice,2,1
+2018-19,5,2018-08-19,Lech Poznań,Wisła Kraków,2,5
+2018-19,5,2018-08-19,Legia Warszawa,Zagłębie Sosnowiec,2,1
+2018-19,5,2018-08-20,Śląsk Wrocław,Pogoń Szczecin,0,0
+2018-19,6,2018-08-24,Korona Kielce,Arka Gdynia,2,1
+2018-19,6,2018-08-24,Piast Gliwice,Cracovia,3,1
+2018-19,6,2018-08-25,Pogoń Szczecin,Lechia Gdańsk,2,3
+2018-19,6,2018-08-25,Wisła Kraków,Górnik Zabrze,3,0
+2018-19,6,2018-08-26,Jagiellonia Białystok,Miedź Legnica,2,3
+2018-19,6,2018-08-26,Legia Warszawa,Wisła Płock,1,4
+2018-19,6,2018-08-26,Zagłębie Lubin,Lech Poznań,2,1
+2018-19,6,2018-08-27,Zagłębie Sosnowiec,Śląsk Wrocław,3,3
+2018-19,7,2018-08-31,Górnik Zabrze,Pogoń Szczecin,1,1
+2018-19,7,2018-08-31,Lechia Gdańsk,Korona Kielce,2,0
+2018-19,7,2018-09-01,Arka Gdynia,Zagłębie Sosnowiec,2,2
+2018-19,7,2018-09-01,Lech Poznań,Piast Gliwice,1,1
+2018-19,7,2018-09-01,Śląsk Wrocław,Wisła Kraków,0,1
+2018-19,7,2018-09-02,Cracovia,Legia Warszawa,0,0
+2018-19,7,2018-09-02,Miedź Legnica,Zagłębie Lubin,2,0
+2018-19,7,2018-09-02,Wisła Płock,Jagiellonia Białystok,1,1
+2018-19,8,2018-09-14,Jagiellonia Białystok,Cracovia,3,1
+2018-19,8,2018-09-14,Zagłębie Lubin,Śląsk Wrocław,4,0
+2018-19,8,2018-09-15,Piast Gliwice,Arka Gdynia,1,0
+2018-19,8,2018-09-15,Wisła Kraków,Lechia Gdańsk,5,2
+2018-19,8,2018-09-15,Wisła Płock,Miedź Legnica,2,2
+2018-19,8,2018-09-16,Legia Warszawa,Lech Poznań,1,0
+2018-19,8,2018-09-16,Pogoń Szczecin,Korona Kielce,1,1
+2018-19,8,2018-09-17,Zagłębie Sosnowiec,Górnik Zabrze,1,1
+2018-19,9,2018-09-21,Arka Gdynia,Lech Poznań,1,0
+2018-19,9,2018-09-21,Pogoń Szczecin,Wisła Kraków,2,1
+2018-19,9,2018-09-22,Cracovia,Wisła Płock,3,1
+2018-19,9,2018-09-22,Lechia Gdańsk,Zagłębie Lubin,3,3
+2018-19,9,2018-09-22,Miedź Legnica,Legia Warszawa,1,4
+2018-19,9,2018-09-23,Górnik Zabrze,Jagiellonia Białystok,1,3
+2018-19,9,2018-09-23,Śląsk Wrocław,Piast Gliwice,4,1
+2018-19,9,2018-09-24,Korona Kielce,Zagłębie Sosnowiec,3,1
+2018-19,10,2018-09-28,Legia Warszawa,Arka Gdynia,1,1
+2018-19,10,2018-09-28,Wisła Płock,Lechia Gdańsk,1,0
+2018-19,10,2018-09-29,Piast Gliwice,Górnik Zabrze,1,0
+2018-19,10,2018-09-29,Wisła Kraków,Korona Kielce,0,1
+2018-19,10,2018-09-29,Zagłębie Lubin,Pogoń Szczecin,0,2
+2018-19,10,2018-09-30,Lech Poznań,Miedź Legnica,2,1
+2018-19,10,2018-09-30,Zagłębie Sosnowiec,Cracovia,1,1
+2018-19,10,2018-10-01,Jagiellonia Białystok,Śląsk Wrocław,0,4
+2018-19,11,2018-10-05,Górnik Zabrze,Lech Poznań,2,2
+2018-19,11,2018-10-05,Miedź Legnica,Piast Gliwice,2,2
+2018-19,11,2018-10-06,Lechia Gdańsk,Zagłębie Sosnowiec,4,1
+2018-19,11,2018-10-06,Pogoń Szczecin,Wisła Płock,4,0
+2018-19,11,2018-10-06,Śląsk Wrocław,Legia Warszawa,0,1
+2018-19,11,2018-10-07,Arka Gdynia,Zagłębie Lubin,3,1
+2018-19,11,2018-10-07,Cracovia,Wisła Kraków,0,2
+2018-19,11,2018-10-07,Korona Kielce,Jagiellonia Białystok,1,1
+2018-19,12,2018-10-19,Jagiellonia Białystok,Pogoń Szczecin,2,1
+2018-19,12,2018-10-19,Piast Gliwice,Lechia Gdańsk,1,1
+2018-19,12,2018-10-20,Lech Poznań,Korona Kielce,2,1
+2018-19,12,2018-10-20,Zagłębie Sosnowiec,Miedź Legnica,3,1
+2018-19,12,2018-10-20,Śląsk Wrocław,Arka Gdynia,1,2
+2018-19,12,2018-10-21,Legia Warszawa,Wisła Kraków,3,3
+2018-19,12,2018-10-21,Zagłębie Lubin,Wisła Płock,3,3
+2018-19,12,2018-10-22,Cracovia,Górnik Zabrze,2,0
+2018-19,13,2018-10-26,Jagiellonia Białystok,Legia Warszawa,1,1
+2018-19,13,2018-10-26,Miedź Legnica,Śląsk Wrocław,0,5
+2018-19,13,2018-10-27,Lechia Gdańsk,Arka Gdynia,2,1
+2018-19,13,2018-10-27,Pogoń Szczecin,Lech Poznań,3,0
+2018-19,13,2018-10-27,Wisła Płock,Piast Gliwice,1,1
+2018-19,13,2018-10-28,Górnik Zabrze,Zagłębie Lubin,2,0
+2018-19,13,2018-10-28,Korona Kielce,Cracovia,0,1
+2018-19,13,2018-10-29,Wisła Kraków,Zagłębie Sosnowiec,2,2
+2018-19,14,2018-11-02,Arka Gdynia,Pogoń Szczecin,2,3
+2018-19,14,2018-11-02,Piast Gliwice,Wisła Kraków,2,0
+2018-19,14,2018-11-03,Cracovia,Miedź Legnica,0,0
+2018-19,14,2018-11-03,Legia Warszawa,Górnik Zabrze,4,0
+2018-19,14,2018-11-03,Śląsk Wrocław,Wisła Płock,0,3
+2018-19,14,2018-11-04,Lech Poznań,Lechia Gdańsk,0,1
+2018-19,14,2018-11-04,Zagłębie Lubin,Korona Kielce,0,1
+2018-19,14,2018-11-05,Zagłębie Sosnowiec,Jagiellonia Białystok,1,4
+2018-19,15,2018-11-09,Górnik Zabrze,Śląsk Wrocław,2,2
+2018-19,15,2018-11-09,Pogoń Szczecin,Legia Warszawa,2,1
+2018-19,15,2018-11-10,Lechia Gdańsk,Cracovia,1,0
+2018-19,15,2018-11-10,Wisła Kraków,Zagłębie Lubin,3,2
+2018-19,15,2018-11-10,Wisła Płock,Zagłębie Sosnowiec,2,0
+2018-19,15,2018-11-11,Jagiellonia Białystok,Lech Poznań,2,2
+2018-19,15,2018-11-11,Korona Kielce,Piast Gliwice,1,0
+2018-19,15,2018-11-11,Miedź Legnica,Arka Gdynia,0,4
+2018-19,16,2018-11-23,Piast Gliwice,Zagłębie Sosnowiec,0,0
+2018-19,16,2018-11-24,Cracovia,Śląsk Wrocław,1,1
+2018-19,16,2018-11-24,Korona Kielce,Górnik Zabrze,4,2
+2018-19,16,2018-11-24,Lech Poznań,Wisła Płock,2,1
+2018-19,16,2018-11-25,Lechia Gdańsk,Jagiellonia Białystok,3,2
+2018-19,16,2018-11-25,Pogoń Szczecin,Miedź Legnica,2,0
+2018-19,16,2018-11-25,Zagłębie Lubin,Legia Warszawa,0,1
+2018-19,16,2018-11-26,Arka Gdynia,Wisła Kraków,4,1
+2018-19,17,2018-11-30,Jagiellonia Białystok,Arka Gdynia,3,1
+2018-19,17,2018-11-30,Śląsk Wrocław,Lechia Gdańsk,0,2
+2018-19,17,2018-12-01,Legia Warszawa,Korona Kielce,3,0
+2018-19,17,2018-12-01,Miedź Legnica,Wisła Kraków,2,0
+2018-19,17,2018-12-01,Wisła Płock,Górnik Zabrze,0,4
+2018-19,17,2018-12-02,Cracovia,Lech Poznań,1,0
+2018-19,17,2018-12-02,Zagłębie Sosnowiec,Zagłębie Lubin,1,2
+2018-19,17,2018-12-03,Piast Gliwice,Pogoń Szczecin,3,0
+2018-19,18,2018-12-07,Lech Poznań,Śląsk Wrocław,2,0
+2018-19,18,2018-12-07,Zagłębie Lubin,Piast Gliwice,2,2
+2018-19,18,2018-12-08,Korona Kielce,Wisła Płock,2,2
+2018-19,18,2018-12-08,Pogoń Szczecin,Zagłębie Sosnowiec,1,0
+2018-19,18,2018-12-08,Wisła Kraków,Jagiellonia Białystok,2,2
+2018-19,18,2018-12-09,Górnik Zabrze,Miedź Legnica,1,3
+2018-19,18,2018-12-09,Lechia Gdańsk,Legia Warszawa,0,0
+2018-19,18,2018-12-10,Arka Gdynia,Cracovia,0,3
+2018-19,19,2018-12-14,Jagiellonia Białystok,Zagłębie Lubin,0,4
+2018-19,19,2018-12-14,Wisła Płock,Wisła Kraków,1,2
+2018-19,19,2018-12-15,Cracovia,Pogoń Szczecin,2,1
+2018-19,19,2018-12-15,Górnik Zabrze,Arka Gdynia,1,1
+2018-19,19,2018-12-15,Legia Warszawa,Piast Gliwice,2,0
+2018-19,19,2018-12-16,Zagłębie Sosnowiec,Lech Poznań,0,6
+2018-19,19,2018-12-16,Śląsk Wrocław,Korona Kielce,1,1
+2018-19,19,2018-12-17,Miedź Legnica,Lechia Gdańsk,0,0
+2018-19,20,2018-12-20,Pogoń Szczecin,Śląsk Wrocław,2,1
+2018-19,20,2018-12-20,Zagłębie Sosnowiec,Legia Warszawa,2,3
+2018-19,20,2018-12-21,Arka Gdynia,Wisła Płock,3,3
+2018-19,20,2018-12-21,Piast Gliwice,Jagiellonia Białystok,1,1
+2018-19,20,2018-12-21,Wisła Kraków,Lech Poznań,0,1
+2018-19,20,2018-12-22,Korona Kielce,Miedź Legnica,0,0
+2018-19,20,2018-12-22,Lechia Gdańsk,Górnik Zabrze,4,0
+2018-19,20,2018-12-22,Zagłębie Lubin,Cracovia,1,2
+2018-19,21,2019-02-08,Lech Poznań,Zagłębie Lubin,1,2
+2018-19,21,2019-02-08,Miedź Legnica,Jagiellonia Białystok,0,3
+2018-19,21,2019-02-09,Cracovia,Piast Gliwice,2,1
+2018-19,21,2019-02-09,Lechia Gdańsk,Pogoń Szczecin,2,1
+2018-19,21,2019-02-09,Śląsk Wrocław,Zagłębie Sosnowiec,2,0
+2018-19,21,2019-02-10,Arka Gdynia,Korona Kielce,1,2
+2018-19,21,2019-02-10,Wisła Płock,Legia Warszawa,0,1
+2018-19,21,2019-02-11,Górnik Zabrze,Wisła Kraków,2,0
+2018-19,22,2019-02-15,Piast Gliwice,Lech Poznań,4,0
+2018-19,22,2019-02-15,Pogoń Szczecin,Górnik Zabrze,3,1
+2018-19,22,2019-02-16,Jagiellonia Białystok,Wisła Płock,1,0
+2018-19,22,2019-02-16,Korona Kielce,Lechia Gdańsk,0,0
+2018-19,22,2019-02-16,Zagłębie Sosnowiec,Arka Gdynia,3,2
+2018-19,22,2019-02-17,Legia Warszawa,Cracovia,0,2
+2018-19,22,2019-02-17,Zagłębie Lubin,Miedź Legnica,3,0
+2018-19,22,2019-02-18,Wisła Kraków,Śląsk Wrocław,1,0
+2018-19,23,2019-02-22,Arka Gdynia,Piast Gliwice,1,2
+2018-19,23,2019-02-22,Korona Kielce,Pogoń Szczecin,1,1
+2018-19,23,2019-02-23,Górnik Zabrze,Zagłębie Sosnowiec,2,1
+2018-19,23,2019-02-23,Lech Poznań,Legia Warszawa,2,0
+2018-19,23,2019-02-23,Lechia Gdańsk,Wisła Kraków,1,0
+2018-19,23,2019-02-24,Cracovia,Jagiellonia Białystok,1,0
+2018-19,23,2019-02-24,Miedź Legnica,Wisła Płock,2,1
+2018-19,23,2019-02-25,Śląsk Wrocław,Zagłębie Lubin,2,0
+2018-19,24,2019-03-01,Legia Warszawa,Miedź Legnica,2,0
+2018-19,24,2019-03-01,Piast Gliwice,Śląsk Wrocław,2,0
+2018-19,24,2019-03-02,Jagiellonia Białystok,Górnik Zabrze,2,2
+2018-19,24,2019-03-02,Wisła Płock,Cracovia,3,2
+2018-19,24,2019-03-02,Zagłębie Sosnowiec,Korona Kielce,4,1
+2018-19,24,2019-03-03,Lech Poznań,Arka Gdynia,1,0
+2018-19,24,2019-03-03,Wisła Kraków,Pogoń Szczecin,2,3
+2018-19,24,2019-03-04,Zagłębie Lubin,Lechia Gdańsk,2,1
+2018-19,25,2019-03-08,Górnik Zabrze,Piast Gliwice,0,2
+2018-19,25,2019-03-08,Śląsk Wrocław,Jagiellonia Białystok,2,0
+2018-19,25,2019-03-09,Arka Gdynia,Legia Warszawa,1,2
+2018-19,25,2019-03-09,Cracovia,Zagłębie Sosnowiec,2,1
+2018-19,25,2019-03-09,Korona Kielce,Wisła Kraków,2,6
+2018-19,25,2019-03-10,Miedź Legnica,Lech Poznań,3,2
+2018-19,25,2019-03-10,Pogoń Szczecin,Zagłębie Lubin,0,3
+2018-19,25,2019-03-11,Lechia Gdańsk,Wisła Płock,1,1
+2018-19,26,2019-03-15,Lech Poznań,Górnik Zabrze,0,3
+2018-19,26,2019-03-15,Wisła Płock,Pogoń Szczecin,0,2
+2018-19,26,2019-03-16,Jagiellonia Białystok,Korona Kielce,1,3
+2018-19,26,2019-03-16,Legia Warszawa,Śląsk Wrocław,1,0
+2018-19,26,2019-03-16,Zagłębie Sosnowiec,Lechia Gdańsk,0,1
+2018-19,26,2019-03-17,Piast Gliwice,Miedź Legnica,2,1
+2018-19,26,2019-03-17,Wisła Kraków,Cracovia,3,2
+2018-19,26,2019-03-17,Zagłębie Lubin,Arka Gdynia,0,0
+2018-19,27,2019-03-29,Górnik Zabrze,Cracovia,0,1
+2018-19,27,2019-03-29,Lechia Gdańsk,Piast Gliwice,2,0
+2018-19,27,2019-03-29,Wisła Płock,Zagłębie Lubin,0,1
+2018-19,27,2019-03-30,Arka Gdynia,Śląsk Wrocław,0,2
+2018-19,27,2019-03-30,Korona Kielce,Lech Poznań,0,0
+2018-19,27,2019-03-30,Miedź Legnica,Zagłębie Sosnowiec,0,2
+2018-19,27,2019-03-31,Pogoń Szczecin,Jagiellonia Białystok,0,0
+2018-19,27,2019-03-31,Wisła Kraków,Legia Warszawa,4,0
+2018-19,28,2019-04-02,Arka Gdynia,Lechia Gdańsk,0,0
+2018-19,28,2019-04-02,Cracovia,Korona Kielce,2,1
+2018-19,28,2019-04-02,Zagłębie Lubin,Górnik Zabrze,1,1
+2018-19,28,2019-04-02,Śląsk Wrocław,Miedź Legnica,0,0
+2018-19,28,2019-04-03,Lech Poznań,Pogoń Szczecin,3,2
+2018-19,28,2019-04-03,Legia Warszawa,Jagiellonia Białystok,3,0
+2018-19,28,2019-04-03,Piast Gliwice,Wisła Płock,1,0
+2018-19,28,2019-04-03,Zagłębie Sosnowiec,Wisła Kraków,4,3
+2018-19,29,2019-04-05,Korona Kielce,Zagłębie Lubin,0,2
+2018-19,29,2019-04-05,Miedź Legnica,Cracovia,2,1
+2018-19,29,2019-04-06,Jagiellonia Białystok,Zagłębie Sosnowiec,2,1
+2018-19,29,2019-04-06,Lechia Gdańsk,Lech Poznań,1,0
+2018-19,29,2019-04-06,Wisła Kraków,Piast Gliwice,2,2
+2018-19,29,2019-04-07,Górnik Zabrze,Legia Warszawa,1,2
+2018-19,29,2019-04-07,Pogoń Szczecin,Arka Gdynia,3,3
+2018-19,29,2019-04-08,Wisła Płock,Śląsk Wrocław,2,0
+2018-19,30,2019-04-13,Arka Gdynia,Miedź Legnica,1,1
+2018-19,30,2019-04-13,Cracovia,Lechia Gdańsk,4,2
+2018-19,30,2019-04-13,Lech Poznań,Jagiellonia Białystok,0,2
+2018-19,30,2019-04-13,Legia Warszawa,Pogoń Szczecin,3,1
+2018-19,30,2019-04-13,Piast Gliwice,Korona Kielce,4,0
+2018-19,30,2019-04-13,Zagłębie Lubin,Wisła Kraków,3,1
+2018-19,30,2019-04-13,Zagłębie Sosnowiec,Wisła Płock,1,3
+2018-19,30,2019-04-13,Śląsk Wrocław,Górnik Zabrze,0,1
+2018-19,31,2019-04-20,Jagiellonia Białystok,Lech Poznań,3,3
+2018-19,31,2019-04-20,Lechia Gdańsk,Piast Gliwice,0,2
+2018-19,31,2019-04-20,Legia Warszawa,Cracovia,1,0
+2018-19,31,2019-04-20,Zagłębie Lubin,Pogoń Szczecin,2,3
+2018-19,32,2019-04-22,Górnik Zabrze,Arka Gdynia,1,0
+2018-19,32,2019-04-22,Korona Kielce,Śląsk Wrocław,2,0
+2018-19,32,2019-04-22,Miedź Legnica,Zagłębie Sosnowiec,2,2
+2018-19,32,2019-04-22,Wisła Kraków,Wisła Płock,2,3
+2018-19,32,2019-04-23,Cracovia,Jagiellonia Białystok,0,1
+2018-19,32,2019-04-23,Piast Gliwice,Zagłębie Lubin,1,0
+2018-19,32,2019-04-24,Lech Poznań,Legia Warszawa,1,0
+2018-19,32,2019-04-24,Pogoń Szczecin,Lechia Gdańsk,3,4
+2018-19,32,2019-04-25,Arka Gdynia,Miedź Legnica,2,0
+2018-19,32,2019-04-25,Wisła Płock,Korona Kielce,2,1
+2018-19,32,2019-04-25,Zagłębie Sosnowiec,Wisła Kraków,2,1
+2018-19,32,2019-04-25,Śląsk Wrocław,Górnik Zabrze,1,2
+2018-19,32,2019-04-26,Piast Gliwice,Cracovia,3,1
+2018-19,32,2019-04-26,Zagłębie Lubin,Jagiellonia Białystok,2,0
+2018-19,32,2019-04-27,Lechia Gdańsk,Legia Warszawa,1,3
+2018-19,32,2019-04-27,Pogoń Szczecin,Lech Poznań,1,1
+2018-19,32,2019-04-28,Korona Kielce,Arka Gdynia,0,2
+2018-19,32,2019-04-28,Miedź Legnica,Wisła Płock,3,2
+2018-19,32,2019-04-28,Wisła Kraków,Śląsk Wrocław,1,1
+2018-19,32,2019-04-29,Górnik Zabrze,Zagłębie Sosnowiec,4,0
+2018-19,33,2019-05-03,Górnik Zabrze,Wisła Kraków,1,2
+2018-19,33,2019-05-03,Wisła Płock,Arka Gdynia,1,1
+2018-19,33,2019-05-04,Korona Kielce,Miedź Legnica,0,0
+2018-19,33,2019-05-04,Lech Poznań,Zagłębie Lubin,1,1
+2018-19,33,2019-05-04,Legia Warszawa,Piast Gliwice,0,1
+2018-19,33,2019-05-05,Cracovia,Lechia Gdańsk,2,0
+2018-19,33,2019-05-05,Zagłębie Sosnowiec,Śląsk Wrocław,2,4
+2018-19,33,2019-05-06,Jagiellonia Białystok,Pogoń Szczecin,4,2
+2018-19,34,2019-05-10,Arka Gdynia,Zagłębie Sosnowiec,2,0
+2018-19,34,2019-05-10,Wisła Kraków,Korona Kielce,1,0
+2018-19,34,2019-05-11,Cracovia,Lech Poznań,1,0
+2018-19,34,2019-05-11,Miedź Legnica,Górnik Zabrze,0,1
+2018-19,34,2019-05-11,Śląsk Wrocław,Wisła Płock,2,1
+2018-19,34,2019-05-12,Lechia Gdańsk,Zagłębie Lubin,1,1
+2018-19,34,2019-05-12,Legia Warszawa,Pogoń Szczecin,1,1
+2018-19,34,2019-05-12,Piast Gliwice,Jagiellonia Białystok,2,1
+2018-19,34,2019-05-13,Arka Gdynia,Wisła Kraków,3,1
+2018-19,34,2019-05-14,Górnik Zabrze,Wisła Płock,0,1
+2018-19,34,2019-05-14,Miedź Legnica,Śląsk Wrocław,0,2
+2018-19,34,2019-05-14,Zagłębie Sosnowiec,Korona Kielce,2,4
+2018-19,34,2019-05-15,Jagiellonia Białystok,Legia Warszawa,1,0
+2018-19,34,2019-05-15,Lech Poznań,Lechia Gdańsk,2,1
+2018-19,34,2019-05-15,Pogoń Szczecin,Piast Gliwice,0,0
+2018-19,34,2019-05-15,Zagłębie Lubin,Cracovia,1,2
+2018-19,35,2019-05-18,Korona Kielce,Górnik Zabrze,0,3
+2018-19,35,2019-05-18,Wisła Kraków,Miedź Legnica,4,5
+2018-19,35,2019-05-18,Wisła Płock,Zagłębie Sosnowiec,0,0
+2018-19,35,2019-05-18,Śląsk Wrocław,Arka Gdynia,4,0
+2018-19,35,2019-05-19,Cracovia,Pogoń Szczecin,0,3
+2018-19,35,2019-05-19,Lechia Gdańsk,Jagiellonia Białystok,2,0
+2018-19,35,2019-05-19,Legia Warszawa,Zagłębie Lubin,2,2
+2018-19,35,2019-05-19,Piast Gliwice,Lech Poznań,1,0
+2019-20,1,2019-07-19,Arka Gdynia,Jagiellonia Białystok,0,3
+2019-20,1,2019-07-19,ŁKS Łódź,Lechia Gdańsk,0,0
+2019-20,1,2019-07-20,Piast Gliwice,Lech Poznań,1,1
+2019-20,1,2019-07-20,Raków Częstochowa,Korona Kielce,0,1
+2019-20,1,2019-07-20,Wisła Kraków,Śląsk Wrocław,0,1
+2019-20,1,2019-07-21,Legia Warszawa,Pogoń Szczecin,1,2
+2019-20,1,2019-07-21,Zagłębie Lubin,Cracovia,1,1
+2019-20,1,2019-07-22,Wisła Płock,Górnik Zabrze,1,1
+2019-20,2,2019-07-26,Górnik Zabrze,Zagłębie Lubin,1,0
+2019-20,2,2019-07-26,Lech Poznań,Wisła Płock,4,0
+2019-20,2,2019-07-27,Cracovia,ŁKS Łódź,1,2
+2019-20,2,2019-07-27,Jagiellonia Białystok,Raków Częstochowa,0,1
+2019-20,2,2019-07-28,Korona Kielce,Legia Warszawa,1,2
+2019-20,2,2019-07-28,Lechia Gdańsk,Wisła Kraków,0,0
+2019-20,2,2019-07-28,Śląsk Wrocław,Piast Gliwice,2,1
+2019-20,2,2019-07-29,Pogoń Szczecin,Arka Gdynia,2,0
+2019-20,3,2019-08-02,Arka Gdynia,Korona Kielce,1,1
+2019-20,3,2019-08-02,Zagłębie Lubin,Jagiellonia Białystok,2,2
+2019-20,3,2019-08-03,Raków Częstochowa,Cracovia,1,3
+2019-20,3,2019-08-03,ŁKS Łódź,Lech Poznań,1,2
+2019-20,3,2019-08-04,Legia Warszawa,Śląsk Wrocław,0,0
+2019-20,3,2019-08-04,Piast Gliwice,Pogoń Szczecin,0,0
+2019-20,3,2019-08-04,Wisła Płock,Lechia Gdańsk,1,2
+2019-20,3,2019-08-05,Wisła Kraków,Górnik Zabrze,1,0
+2019-20,4,2019-08-09,Lech Poznań,Śląsk Wrocław,1,3
+2019-20,4,2019-08-10,Górnik Zabrze,Raków Częstochowa,1,0
+2019-20,4,2019-08-10,Pogoń Szczecin,Wisła Kraków,1,0
+2019-20,4,2019-08-10,Zagłębie Lubin,Arka Gdynia,2,0
+2019-20,4,2019-08-11,Cracovia,Korona Kielce,1,0
+2019-20,4,2019-08-11,ŁKS Łódź,Piast Gliwice,0,1
+2019-20,4,2019-08-12,Lechia Gdańsk,Jagiellonia Białystok,1,1
+2019-20,5,2019-08-16,Wisła Kraków,ŁKS Łódź,4,0
+2019-20,5,2019-08-17,Arka Gdynia,Lech Poznań,0,0
+2019-20,5,2019-08-17,Jagiellonia Białystok,Górnik Zabrze,3,1
+2019-20,5,2019-08-17,Śląsk Wrocław,Cracovia,2,1
+2019-20,5,2019-08-18,Legia Warszawa,Zagłębie Lubin,1,0
+2019-20,5,2019-08-18,Piast Gliwice,Wisła Płock,1,0
+2019-20,5,2019-08-18,Raków Częstochowa,Lechia Gdańsk,2,1
+2019-20,5,2019-08-19,Korona Kielce,Pogoń Szczecin,0,1
+2019-20,6,2019-08-23,Jagiellonia Białystok,Wisła Kraków,3,2
+2019-20,6,2019-08-24,Cracovia,Arka Gdynia,3,1
+2019-20,6,2019-08-24,Lechia Gdańsk,Śląsk Wrocław,1,1
+2019-20,6,2019-08-24,Raków Częstochowa,Lech Poznań,2,3
+2019-20,6,2019-08-25,Górnik Zabrze,Korona Kielce,3,0
+2019-20,6,2019-08-25,Zagłębie Lubin,Piast Gliwice,0,3
+2019-20,6,2019-08-25,ŁKS Łódź,Legia Warszawa,2,3
+2019-20,6,2019-08-26,Pogoń Szczecin,Wisła Płock,1,2
+2019-20,7,2019-08-30,Arka Gdynia,Górnik Zabrze,1,0
+2019-20,7,2019-08-30,Korona Kielce,Jagiellonia Białystok,0,2
+2019-20,7,2019-08-31,Piast Gliwice,Lechia Gdańsk,1,2
+2019-20,7,2019-08-31,Wisła Kraków,Zagłębie Lubin,4,2
+2019-20,7,2019-08-31,Wisła Płock,ŁKS Łódź,2,1
+2019-20,7,2019-09-01,Lech Poznań,Cracovia,1,2
+2019-20,7,2019-09-01,Legia Warszawa,Raków Częstochowa,3,1
+2019-20,7,2019-09-01,Śląsk Wrocław,Pogoń Szczecin,1,1
+2019-20,8,2019-09-13,Jagiellonia Białystok,Legia Warszawa,0,0
+2019-20,8,2019-09-13,Zagłębie Lubin,Wisła Płock,5,0
+2019-20,8,2019-09-14,Korona Kielce,Wisła Kraków,1,1
+2019-20,8,2019-09-14,Lechia Gdańsk,Lech Poznań,2,1
+2019-20,8,2019-09-14,Raków Częstochowa,Arka Gdynia,2,0
+2019-20,8,2019-09-15,Górnik Zabrze,Śląsk Wrocław,0,0
+2019-20,8,2019-09-15,Pogoń Szczecin,ŁKS Łódź,1,0
+2019-20,8,2019-09-16,Cracovia,Piast Gliwice,2,0
+2019-20,9,2019-09-18,Wisła Płock,Legia Warszawa,1,0
+2019-20,10,2019-09-20,Lech Poznań,Jagiellonia Białystok,1,1
+2019-20,10,2019-09-20,Piast Gliwice,Raków Częstochowa,2,1
+2019-20,10,2019-09-21,Lechia Gdańsk,Korona Kielce,2,0
+2019-20,10,2019-09-21,ŁKS Łódź,Arka Gdynia,1,4
+2019-20,10,2019-09-21,Śląsk Wrocław,Zagłębie Lubin,4,4
+2019-20,10,2019-09-22,Cracovia,Legia Warszawa,1,2
+2019-20,10,2019-09-22,Pogoń Szczecin,Górnik Zabrze,1,1
+2019-20,10,2019-09-22,Wisła Płock,Wisła Kraków,2,1
+2019-20,11,2019-09-27,Korona Kielce,Śląsk Wrocław,1,0
+2019-20,11,2019-09-28,Górnik Zabrze,Lech Poznań,1,3
+2019-20,11,2019-09-28,Legia Warszawa,Lechia Gdańsk,1,2
+2019-20,11,2019-09-28,Raków Częstochowa,Wisła Płock,1,2
+2019-20,11,2019-09-29,Arka Gdynia,Piast Gliwice,0,0
+2019-20,11,2019-09-29,Jagiellonia Białystok,Pogoń Szczecin,2,3
+2019-20,11,2019-09-29,Wisła Kraków,Cracovia,0,1
+2019-20,11,2019-09-30,Zagłębie Lubin,ŁKS Łódź,3,1
+2019-20,12,2019-10-04,Wisła Płock,Arka Gdynia,4,1
+2019-20,12,2019-10-04,Śląsk Wrocław,Jagiellonia Białystok,1,1
+2019-20,12,2019-10-05,Lech Poznań,Wisła Kraków,4,0
+2019-20,12,2019-10-05,Lechia Gdańsk,Zagłębie Lubin,1,2
+2019-20,12,2019-10-05,Pogoń Szczecin,Raków Częstochowa,1,2
+2019-20,12,2019-10-06,Cracovia,Górnik Zabrze,1,1
+2019-20,12,2019-10-06,Piast Gliwice,Legia Warszawa,2,0
+2019-20,12,2019-10-06,ŁKS Łódź,Korona Kielce,4,1
+2019-20,13,2019-10-18,Wisła Kraków,Piast Gliwice,1,2
+2019-20,13,2019-10-18,Zagłębie Lubin,Pogoń Szczecin,0,1
+2019-20,13,2019-10-19,Jagiellonia Białystok,Cracovia,3,2
+2019-20,13,2019-10-19,Korona Kielce,Wisła Płock,0,1
+2019-20,13,2019-10-19,Legia Warszawa,Lech Poznań,2,1
+2019-20,13,2019-10-20,Arka Gdynia,Lechia Gdańsk,2,2
+2019-20,13,2019-10-20,Górnik Zabrze,ŁKS Łódź,1,1
+2019-20,13,2019-10-21,Raków Częstochowa,Śląsk Wrocław,1,0
+2019-20,14,2019-10-25,Cracovia,Pogoń Szczecin,2,0
+2019-20,14,2019-10-25,Lech Poznań,Zagłębie Lubin,1,2
+2019-20,14,2019-10-26,Lechia Gdańsk,Górnik Zabrze,1,1
+2019-20,14,2019-10-26,Piast Gliwice,Korona Kielce,1,0
+2019-20,14,2019-10-26,ŁKS Łódź,Raków Częstochowa,2,0
+2019-20,14,2019-10-27,Legia Warszawa,Wisła Kraków,7,0
+2019-20,14,2019-10-27,Wisła Płock,Jagiellonia Białystok,3,1
+2019-20,14,2019-10-27,Śląsk Wrocław,Arka Gdynia,2,1
+2019-20,15,2019-11-02,Cracovia,Lechia Gdańsk,1,0
+2019-20,15,2019-11-02,Korona Kielce,Zagłębie Lubin,1,0
+2019-20,15,2019-11-02,Pogoń Szczecin,Lech Poznań,1,1
+2019-20,15,2019-11-03,Arka Gdynia,Legia Warszawa,0,1
+2019-20,15,2019-11-03,Górnik Zabrze,Piast Gliwice,1,1
+2019-20,15,2019-11-03,Jagiellonia Białystok,ŁKS Łódź,2,0
+2019-20,15,2019-11-04,Raków Częstochowa,Wisła Kraków,1,0
+2019-20,15,2019-11-04,Śląsk Wrocław,Wisła Płock,3,1
+2019-20,16,2019-11-08,Piast Gliwice,Jagiellonia Białystok,3,1
+2019-20,16,2019-11-08,ŁKS Łódź,Śląsk Wrocław,0,1
+2019-20,16,2019-11-09,Legia Warszawa,Górnik Zabrze,5,1
+2019-20,16,2019-11-09,Wisła Kraków,Arka Gdynia,0,1
+2019-20,16,2019-11-09,Wisła Płock,Cracovia,0,0
+2019-20,16,2019-11-10,Lech Poznań,Korona Kielce,0,0
+2019-20,16,2019-11-10,Lechia Gdańsk,Pogoń Szczecin,0,1
+2019-20,16,2019-11-10,Zagłębie Lubin,Raków Częstochowa,2,2
+2019-20,17,2019-11-22,Górnik Zabrze,Wisła Płock,2,2
+2019-20,17,2019-11-22,Lech Poznań,Piast Gliwice,3,0
+2019-20,17,2019-11-23,Korona Kielce,Raków Częstochowa,3,0
+2019-20,17,2019-11-23,Lechia Gdańsk,ŁKS Łódź,3,1
+2019-20,17,2019-11-23,Pogoń Szczecin,Legia Warszawa,3,1
+2019-20,17,2019-11-24,Jagiellonia Białystok,Arka Gdynia,2,0
+2019-20,17,2019-11-24,Śląsk Wrocław,Wisła Kraków,2,1
+2019-20,17,2019-11-25,Cracovia,Zagłębie Lubin,2,0
+2019-20,18,2019-11-29,Wisła Płock,Lech Poznań,0,2
+2019-20,18,2019-11-29,Zagłębie Lubin,Górnik Zabrze,2,0
+2019-20,18,2019-11-30,Arka Gdynia,Pogoń Szczecin,1,1
+2019-20,18,2019-11-30,Legia Warszawa,Korona Kielce,4,0
+2019-20,18,2019-11-30,Piast Gliwice,Śląsk Wrocław,0,3
+2019-20,18,2019-12-01,Raków Częstochowa,Jagiellonia Białystok,2,1
+2019-20,18,2019-12-01,Wisła Kraków,Lechia Gdańsk,0,1
+2019-20,18,2019-12-01,ŁKS Łódź,Cracovia,1,0
+2019-20,19,2019-12-06,Górnik Zabrze,Wisła Kraków,4,2
+2019-20,19,2019-12-06,Korona Kielce,Arka Gdynia,0,1
+2019-20,19,2019-12-07,Jagiellonia Białystok,Zagłębie Lubin,0,1
+2019-20,19,2019-12-07,Lech Poznań,ŁKS Łódź,2,0
+2019-20,19,2019-12-07,Lechia Gdańsk,Wisła Płock,2,0
+2019-20,19,2019-12-08,Cracovia,Raków Częstochowa,3,0
+2019-20,19,2019-12-08,Pogoń Szczecin,Piast Gliwice,1,0
+2019-20,19,2019-12-08,Śląsk Wrocław,Legia Warszawa,0,3
+2019-20,20,2019-12-13,Arka Gdynia,Zagłębie Lubin,2,1
+2019-20,20,2019-12-13,Wisła Kraków,Pogoń Szczecin,1,0
+2019-20,20,2019-12-14,Legia Warszawa,Wisła Płock,3,1
+2019-20,20,2019-12-14,Raków Częstochowa,Górnik Zabrze,2,1
+2019-20,20,2019-12-14,Śląsk Wrocław,Lech Poznań,1,1
+2019-20,20,2019-12-15,Jagiellonia Białystok,Lechia Gdańsk,3,0
+2019-20,20,2019-12-15,Korona Kielce,Cracovia,1,0
+2019-20,20,2019-12-15,Piast Gliwice,ŁKS Łódź,2,1
+2019-20,21,2019-12-19,Lech Poznań,Arka Gdynia,1,1
+2019-20,21,2019-12-19,ŁKS Łódź,Wisła Kraków,2,4
+2019-20,21,2019-12-20,Cracovia,Śląsk Wrocław,2,0
+2019-20,21,2019-12-20,Pogoń Szczecin,Korona Kielce,0,1
+2019-20,21,2019-12-20,Zagłębie Lubin,Legia Warszawa,2,1
+2019-20,21,2019-12-21,Górnik Zabrze,Jagiellonia Białystok,3,0
+2019-20,21,2019-12-21,Lechia Gdańsk,Raków Częstochowa,0,3
+2019-20,21,2019-12-21,Wisła Płock,Piast Gliwice,2,1
+2019-20,22,2020-02-07,Arka Gdynia,Cracovia,0,1
+2019-20,22,2020-02-07,Śląsk Wrocław,Lechia Gdańsk,2,2
+2019-20,22,2020-02-08,Korona Kielce,Górnik Zabrze,0,0
+2019-20,22,2020-02-08,Lech Poznań,Raków Częstochowa,3,0
+2019-20,22,2020-02-08,Wisła Kraków,Jagiellonia Białystok,3,0
+2019-20,22,2020-02-09,Legia Warszawa,ŁKS Łódź,3,1
+2019-20,22,2020-02-09,Piast Gliwice,Zagłębie Lubin,2,0
+2019-20,22,2020-02-09,Wisła Płock,Pogoń Szczecin,2,3
+2019-20,23,2020-02-14,Górnik Zabrze,Arka Gdynia,2,0
+2019-20,23,2020-02-14,Lechia Gdańsk,Piast Gliwice,1,0
+2019-20,23,2020-02-15,Pogoń Szczecin,Śląsk Wrocław,0,0
+2019-20,23,2020-02-15,Raków Częstochowa,Legia Warszawa,2,2
+2019-20,23,2020-02-15,ŁKS Łódź,Wisła Płock,0,0
+2019-20,23,2020-02-16,Cracovia,Lech Poznań,2,1
+2019-20,23,2020-02-16,Jagiellonia Białystok,Korona Kielce,0,0
+2019-20,23,2020-02-16,Zagłębie Lubin,Wisła Kraków,0,1
+2019-20,24,2020-02-21,ŁKS Łódź,Pogoń Szczecin,0,0
+2019-20,24,2020-02-21,Śląsk Wrocław,Górnik Zabrze,2,1
+2019-20,24,2020-02-22,Arka Gdynia,Raków Częstochowa,3,2
+2019-20,24,2020-02-22,Legia Warszawa,Jagiellonia Białystok,4,0
+2019-20,24,2020-02-22,Piast Gliwice,Cracovia,1,0
+2019-20,24,2020-02-23,Lech Poznań,Lechia Gdańsk,2,0
+2019-20,24,2020-02-23,Wisła Kraków,Korona Kielce,2,0
+2019-20,24,2020-02-23,Wisła Płock,Zagłębie Lubin,1,1
+2019-20,25,2020-02-28,Jagiellonia Białystok,Lech Poznań,1,1
+2019-20,25,2020-02-28,Raków Częstochowa,Piast Gliwice,2,0
+2019-20,25,2020-02-29,Górnik Zabrze,Pogoń Szczecin,3,1
+2019-20,25,2020-02-29,Legia Warszawa,Cracovia,2,1
+2019-20,25,2020-02-29,Wisła Kraków,Wisła Płock,2,2
+2019-20,25,2020-03-01,Arka Gdynia,ŁKS Łódź,1,1
+2019-20,25,2020-03-01,Korona Kielce,Lechia Gdańsk,1,2
+2019-20,25,2020-03-01,Zagłębie Lubin,Śląsk Wrocław,3,1
+2019-20,26,2020-03-03,Cracovia,Wisła Kraków,0,2
+2019-20,26,2020-03-03,Lech Poznań,Górnik Zabrze,4,1
+2019-20,26,2020-03-03,Pogoń Szczecin,Jagiellonia Białystok,1,2
+2019-20,26,2020-03-03,Wisła Płock,Raków Częstochowa,0,2
+2019-20,26,2020-03-04,Lechia Gdańsk,Legia Warszawa,0,2
+2019-20,26,2020-03-04,Piast Gliwice,Arka Gdynia,1,0
+2019-20,26,2020-03-04,ŁKS Łódź,Zagłębie Lubin,3,2
+2019-20,26,2020-03-04,Śląsk Wrocław,Korona Kielce,2,1
+2019-20,27,2020-03-06,Górnik Zabrze,Cracovia,3,2
+2019-20,27,2020-03-07,Arka Gdynia,Wisła Płock,1,2
+2019-20,27,2020-03-07,Jagiellonia Białystok,Śląsk Wrocław,1,0
+2019-20,27,2020-03-07,Zagłębie Lubin,Lechia Gdańsk,4,4
+2019-20,27,2020-03-08,Legia Warszawa,Piast Gliwice,1,2
+2019-20,27,2020-03-08,Raków Częstochowa,Pogoń Szczecin,0,0
+2019-20,27,2020-03-08,Wisła Kraków,Lech Poznań,1,1
+2019-20,27,2020-03-09,Korona Kielce,ŁKS Łódź,1,0
+2019-20,28,2020-05-29,Pogoń Szczecin,Zagłębie Lubin,0,3
+2019-20,28,2020-05-29,Śląsk Wrocław,Raków Częstochowa,1,1
+2019-20,28,2020-05-30,Lech Poznań,Legia Warszawa,0,1
+2019-20,28,2020-05-30,Piast Gliwice,Wisła Kraków,4,0
+2019-20,28,2020-05-30,ŁKS Łódź,Górnik Zabrze,0,1
+2019-20,28,2020-05-31,Cracovia,Jagiellonia Białystok,0,1
+2019-20,28,2020-05-31,Lechia Gdańsk,Arka Gdynia,4,3
+2019-20,28,2020-05-31,Wisła Płock,Korona Kielce,1,4
+2019-20,29,2020-06-05,Górnik Zabrze,Lechia Gdańsk,2,2
+2019-20,29,2020-06-05,Korona Kielce,Piast Gliwice,1,2
+2019-20,29,2020-06-06,Jagiellonia Białystok,Wisła Płock,2,2
+2019-20,29,2020-06-06,Pogoń Szczecin,Cracovia,1,0
+2019-20,29,2020-06-06,Zagłębie Lubin,Lech Poznań,3,3
+2019-20,29,2020-06-07,Arka Gdynia,Śląsk Wrocław,2,1
+2019-20,29,2020-06-07,Raków Częstochowa,ŁKS Łódź,1,1
+2019-20,29,2020-06-07,Wisła Kraków,Legia Warszawa,1,3
+2019-20,30,2020-06-09,Lech Poznań,Pogoń Szczecin,4,0
+2019-20,30,2020-06-09,Lechia Gdańsk,Cracovia,1,3
+2019-20,30,2020-06-09,Piast Gliwice,Górnik Zabrze,0,0
+2019-20,30,2020-06-09,Zagłębie Lubin,Korona Kielce,1,1
+2019-20,30,2020-06-10,Legia Warszawa,Arka Gdynia,5,1
+2019-20,30,2020-06-10,Wisła Kraków,Raków Częstochowa,3,2
+2019-20,30,2020-06-10,Wisła Płock,Śląsk Wrocław,1,2
+2019-20,30,2020-06-10,ŁKS Łódź,Jagiellonia Białystok,0,3
+2019-20,31,2020-06-14,Arka Gdynia,Wisła Kraków,0,0
+2019-20,31,2020-06-14,Cracovia,Wisła Płock,1,1
+2019-20,31,2020-06-14,Górnik Zabrze,Legia Warszawa,2,0
+2019-20,31,2020-06-14,Jagiellonia Białystok,Piast Gliwice,0,2
+2019-20,31,2020-06-14,Korona Kielce,Lech Poznań,0,3
+2019-20,31,2020-06-14,Pogoń Szczecin,Lechia Gdańsk,1,1
+2019-20,31,2020-06-14,Raków Częstochowa,Zagłębie Lubin,2,1
+2019-20,31,2020-06-14,Śląsk Wrocław,ŁKS Łódź,4,0
+2019-20,32,2020-06-19,Górnik Zabrze,Korona Kielce,3,2
+2019-20,32,2020-06-19,Zagłębie Lubin,ŁKS Łódź,1,0
+2019-20,32,2020-06-20,Piast Gliwice,Lech Poznań,0,2
+2019-20,32,2020-06-20,Raków Częstochowa,Wisła Kraków,3,1
+2019-20,32,2020-06-20,Wisła Płock,Arka Gdynia,0,0
+2019-20,32,2020-06-21,Cracovia,Jagiellonia Białystok,1,2
+2019-20,32,2020-06-21,Legia Warszawa,Śląsk Wrocław,2,0
+2019-20,32,2020-06-21,Pogoń Szczecin,Lechia Gdańsk,0,1
+2019-20,33,2020-06-23,Arka Gdynia,Zagłębie Lubin,3,2
+2019-20,33,2020-06-23,Korona Kielce,Raków Częstochowa,0,1
+2019-20,33,2020-06-23,Wisła Kraków,Wisła Płock,1,0
+2019-20,33,2020-06-23,ŁKS Łódź,Górnik Zabrze,1,3
+2019-20,33,2020-06-24,Jagiellonia Białystok,Legia Warszawa,0,0
+2019-20,33,2020-06-24,Lech Poznań,Pogoń Szczecin,0,0
+2019-20,33,2020-06-24,Lechia Gdańsk,Piast Gliwice,1,0
+2019-20,33,2020-06-25,Śląsk Wrocław,Cracovia,3,2
+2019-20,33,2020-06-26,Raków Częstochowa,Arka Gdynia,3,2
+2019-20,33,2020-06-26,Zagłębie Lubin,Korona Kielce,2,1
+2019-20,33,2020-06-27,Górnik Zabrze,Wisła Kraków,0,1
+2019-20,33,2020-06-27,Legia Warszawa,Piast Gliwice,1,1
+2019-20,33,2020-06-27,Wisła Płock,ŁKS Łódź,2,0
+2019-20,33,2020-06-28,Jagiellonia Białystok,Lechia Gdańsk,1,2
+2019-20,33,2020-06-28,Śląsk Wrocław,Lech Poznań,2,2
+2019-20,33,2020-06-29,Cracovia,Pogoń Szczecin,2,1
+2019-20,34,2020-07-03,Korona Kielce,Arka Gdynia,1,1
+2019-20,34,2020-07-03,ŁKS Łódź,Wisła Kraków,1,2
+2019-20,34,2020-07-04,Lech Poznań,Legia Warszawa,2,1
+2019-20,34,2020-07-04,Lechia Gdańsk,Cracovia,0,3
+2019-20,34,2020-07-04,Raków Częstochowa,Zagłębie Lubin,1,2
+2019-20,34,2020-07-05,Piast Gliwice,Śląsk Wrocław,1,0
+2019-20,34,2020-07-05,Pogoń Szczecin,Jagiellonia Białystok,2,2
+2019-20,34,2020-07-06,Wisła Płock,Górnik Zabrze,1,0
+2019-20,35,2020-07-10,Górnik Zabrze,Raków Częstochowa,4,1
+2019-20,35,2020-07-10,Zagłębie Lubin,Wisła Płock,0,1
+2019-20,35,2020-07-11,Arka Gdynia,ŁKS Łódź,3,2
+2019-20,35,2020-07-11,Legia Warszawa,Cracovia,2,0
+2019-20,35,2020-07-11,Wisła Kraków,Korona Kielce,1,1
+2019-20,35,2020-07-12,Lech Poznań,Lechia Gdańsk,3,2
+2019-20,35,2020-07-12,Piast Gliwice,Jagiellonia Białystok,2,0
+2019-20,35,2020-07-12,Śląsk Wrocław,Pogoń Szczecin,2,2
+2019-20,36,2020-07-14,Arka Gdynia,Górnik Zabrze,1,2
+2019-20,36,2020-07-14,Wisła Płock,Korona Kielce,3,1
+2019-20,36,2020-07-14,Zagłębie Lubin,Wisła Kraków,3,1
+2019-20,36,2020-07-14,ŁKS Łódź,Raków Częstochowa,3,2
+2019-20,36,2020-07-15,Cracovia,Lech Poznań,1,2
+2019-20,36,2020-07-15,Jagiellonia Białystok,Śląsk Wrocław,2,1
+2019-20,36,2020-07-15,Lechia Gdańsk,Legia Warszawa,0,0
+2019-20,36,2020-07-15,Pogoń Szczecin,Piast Gliwice,1,0
+2019-20,37,2020-07-18,Górnik Zabrze,Zagłębie Lubin,0,2
+2019-20,37,2020-07-18,Korona Kielce,ŁKS Łódź,2,0
+2019-20,37,2020-07-18,Raków Częstochowa,Wisła Płock,2,1
+2019-20,37,2020-07-18,Wisła Kraków,Arka Gdynia,0,1
+2019-20,37,2020-07-19,Lech Poznań,Jagiellonia Białystok,4,0
+2019-20,37,2020-07-19,Legia Warszawa,Pogoń Szczecin,1,2
+2019-20,37,2020-07-19,Piast Gliwice,Cracovia,1,1
+2019-20,37,2020-07-19,Śląsk Wrocław,Lechia Gdańsk,1,2
+2020-21,1,2020-08-21,Zagłębie Lubin,Lech Poznań,2,1
+2020-21,1,2020-08-22,Cracovia,Pogoń Szczecin,2,1
+2020-21,1,2020-08-22,Raków Częstochowa,Legia Warszawa,1,2
+2020-21,1,2020-08-22,Śląsk Wrocław,Piast Gliwice,2,0
+2020-21,1,2020-08-23,Górnik Zabrze,Podbeskidzie Bielsko-Biała,4,2
+2020-21,1,2020-08-23,Warta Poznań,Lechia Gdańsk,0,1
+2020-21,1,2020-08-23,Wisła Płock,Stal Mielec,1,1
+2020-21,1,2020-08-24,Jagiellonia Białystok,Wisła Kraków,1,1
+2020-21,2,2020-08-28,Stal Mielec,Górnik Zabrze,0,2
+2020-21,2,2020-08-28,Zagłębie Lubin,Warta Poznań,1,0
+2020-21,2,2020-08-29,Lechia Gdańsk,Raków Częstochowa,1,3
+2020-21,2,2020-08-29,Legia Warszawa,Jagiellonia Białystok,1,2
+2020-21,2,2020-08-29,Wisła Kraków,Śląsk Wrocław,1,3
+2020-21,2,2020-08-30,Lech Poznań,Wisła Płock,2,2
+2020-21,2,2020-08-30,Piast Gliwice,Pogoń Szczecin,0,1
+2020-21,2,2020-08-30,Podbeskidzie Bielsko-Biała,Cracovia,2,2
+2020-21,3,2020-09-11,Jagiellonia Białystok,Podbeskidzie Bielsko-Biała,2,2
+2020-21,3,2020-09-11,Wisła Płock,Legia Warszawa,0,1
+2020-21,3,2020-09-12,Cracovia,Stal Mielec,1,1
+2020-21,3,2020-09-12,Warta Poznań,Piast Gliwice,0,0
+2020-21,3,2020-09-12,Śląsk Wrocław,Lech Poznań,3,3
+2020-21,3,2020-09-13,Górnik Zabrze,Lechia Gdańsk,3,0
+2020-21,3,2020-09-13,Pogoń Szczecin,Wisła Kraków,2,2
+2020-21,3,2020-09-14,Raków Częstochowa,Zagłębie Lubin,2,1
+2020-21,4,2020-09-18,Podbeskidzie Bielsko-Biała,Raków Częstochowa,1,4
+2020-21,4,2020-09-18,Wisła Kraków,Wisła Płock,0,3
+2020-21,4,2020-09-19,Lechia Gdańsk,Stal Mielec,4,2
+2020-21,4,2020-09-19,Legia Warszawa,Górnik Zabrze,1,3
+2020-21,4,2020-09-19,Pogoń Szczecin,Śląsk Wrocław,1,0
+2020-21,4,2020-09-20,Lech Poznań,Warta Poznań,1,0
+2020-21,4,2020-09-20,Zagłębie Lubin,Cracovia,1,1
+2020-21,4,2020-09-21,Piast Gliwice,Jagiellonia Białystok,0,1
+2020-21,5,2020-09-25,Górnik Zabrze,Wisła Kraków,0,0
+2020-21,5,2020-09-25,Wisła Płock,Warta Poznań,1,3
+2020-21,5,2020-09-26,Cracovia,Raków Częstochowa,2,2
+2020-21,5,2020-09-26,Jagiellonia Białystok,Zagłębie Lubin,0,1
+2020-21,5,2020-09-26,Lechia Gdańsk,Podbeskidzie Bielsko-Biała,4,0
+2020-21,6,2020-09-28,Stal Mielec,Piast Gliwice,3,2
+2020-21,7,2020-10-02,Raków Częstochowa,Wisła Płock,3,0
+2020-21,7,2020-10-02,Śląsk Wrocław,Cracovia,3,1
+2020-21,7,2020-10-03,Podbeskidzie Bielsko-Biała,Stal Mielec,1,0
+2020-21,7,2020-10-03,Zagłębie Lubin,Górnik Zabrze,2,0
+2020-21,7,2020-10-04,Piast Gliwice,Lech Poznań,1,4
+2020-21,8,2020-10-17,Cracovia,Piast Gliwice,1,0
+2020-21,8,2020-10-17,Górnik Zabrze,Raków Częstochowa,1,3
+2020-21,8,2020-10-17,Jagiellonia Białystok,Lech Poznań,2,1
+2020-21,8,2020-10-18,Legia Warszawa,Zagłębie Lubin,2,1
+2020-21,8,2020-10-18,Stal Mielec,Wisła Kraków,0,6
+2020-21,8,2020-10-18,Wisła Płock,Śląsk Wrocław,1,0
+2020-21,8,2020-10-19,Lechia Gdańsk,Pogoń Szczecin,0,1
+2020-21,8,2020-10-19,Podbeskidzie Bielsko-Biała,Warta Poznań,1,2
+2020-21,9,2020-10-21,Legia Warszawa,Śląsk Wrocław,2,1
+2020-21,10,2020-10-23,Piast Gliwice,Wisła Płock,2,2
+2020-21,10,2020-10-23,Zagłębie Lubin,Lechia Gdańsk,1,1
+2020-21,10,2020-10-24,Pogoń Szczecin,Legia Warszawa,0,0
+2020-21,10,2020-10-24,Wisła Kraków,Podbeskidzie Bielsko-Biała,3,0
+2020-21,10,2020-10-24,Śląsk Wrocław,Jagiellonia Białystok,1,0
+2020-21,10,2020-10-25,Lech Poznań,Cracovia,1,1
+2020-21,10,2020-10-25,Raków Częstochowa,Stal Mielec,2,1
+2020-21,10,2020-10-26,Warta Poznań,Górnik Zabrze,0,1
+2020-21,11,2020-10-28,Wisła Kraków,Lechia Gdańsk,1,3
+2020-21,12,2020-10-30,Pogoń Szczecin,Jagiellonia Białystok,3,0
+2020-21,13,2020-11-02,Warta Poznań,Legia Warszawa,0,3
+2020-21,14,2020-11-07,Cracovia,Jagiellonia Białystok,3,1
+2020-21,14,2020-11-07,Stal Mielec,Warta Poznań,0,1
+2020-21,14,2020-11-07,Śląsk Wrocław,Górnik Zabrze,0,0
+2020-21,14,2020-11-08,Legia Warszawa,Lech Poznań,2,1
+2020-21,14,2020-11-08,Raków Częstochowa,Wisła Kraków,0,0
+2020-21,14,2020-11-09,Pogoń Szczecin,Podbeskidzie Bielsko-Biała,1,1
+2020-21,15,2020-11-20,Górnik Zabrze,Piast Gliwice,1,2
+2020-21,15,2020-11-20,Lechia Gdańsk,Śląsk Wrocław,3,2
+2020-21,15,2020-11-21,Warta Poznań,Wisła Kraków,2,1
+2020-21,15,2020-11-21,Zagłębie Lubin,Stal Mielec,2,2
+2020-21,15,2020-11-22,Cracovia,Legia Warszawa,0,1
+2020-21,15,2020-11-22,Lech Poznań,Raków Częstochowa,3,3
+2020-21,15,2020-11-23,Jagiellonia Białystok,Wisła Płock,5,2
+2020-21,15,2020-11-23,Piast Gliwice,Lechia Gdańsk,2,0
+2020-21,15,2020-11-24,Podbeskidzie Bielsko-Biała,Zagłębie Lubin,2,1
+2020-21,16,2020-11-27,Górnik Zabrze,Pogoń Szczecin,2,1
+2020-21,16,2020-11-27,Wisła Płock,Cracovia,0,1
+2020-21,16,2020-11-28,Podbeskidzie Bielsko-Biała,Śląsk Wrocław,0,2
+2020-21,16,2020-11-28,Stal Mielec,Jagiellonia Białystok,3,1
+2020-21,16,2020-11-28,Wisła Kraków,Zagłębie Lubin,1,2
+2020-21,16,2020-11-29,Legia Warszawa,Piast Gliwice,2,2
+2020-21,16,2020-11-29,Raków Częstochowa,Warta Poznań,1,0
+2020-21,16,2020-11-30,Lechia Gdańsk,Lech Poznań,0,1
+2020-21,17,2020-12-02,Wisła Płock,Pogoń Szczecin,0,0
+2020-21,18,2020-12-04,Cracovia,Wisła Kraków,1,1
+2020-21,18,2020-12-05,Jagiellonia Białystok,Warta Poznań,4,3
+2020-21,18,2020-12-05,Legia Warszawa,Lechia Gdańsk,2,0
+2020-21,18,2020-12-05,Śląsk Wrocław,Raków Częstochowa,1,0
+2020-21,18,2020-12-06,Lech Poznań,Podbeskidzie Bielsko-Biała,4,0
+2020-21,18,2020-12-06,Piast Gliwice,Zagłębie Lubin,1,1
+2020-21,18,2020-12-07,Pogoń Szczecin,Stal Mielec,2,0
+2020-21,18,2020-12-07,Wisła Płock,Górnik Zabrze,0,1
+2020-21,19,2020-12-11,Podbeskidzie Bielsko-Biała,Piast Gliwice,0,5
+2020-21,19,2020-12-11,Zagłębie Lubin,Śląsk Wrocław,2,1
+2020-21,19,2020-12-12,Górnik Zabrze,Cracovia,0,2
+2020-21,19,2020-12-12,Warta Poznań,Pogoń Szczecin,1,2
+2020-21,19,2020-12-12,Wisła Kraków,Legia Warszawa,1,2
+2020-21,19,2020-12-13,Raków Częstochowa,Jagiellonia Białystok,3,2
+2020-21,19,2020-12-13,Stal Mielec,Lech Poznań,1,1
+2020-21,19,2020-12-14,Lechia Gdańsk,Wisła Płock,0,1
+2020-21,20,2020-12-16,Lech Poznań,Pogoń Szczecin,0,4
+2020-21,20,2020-12-17,Śląsk Wrocław,Warta Poznań,2,1
+2020-21,20,2020-12-18,Legia Warszawa,Stal Mielec,2,3
+2020-21,20,2020-12-18,Wisła Płock,Podbeskidzie Bielsko-Biała,4,1
+2020-21,20,2020-12-19,Cracovia,Lechia Gdańsk,0,3
+2020-21,20,2020-12-19,Lech Poznań,Wisła Kraków,0,1
+2020-21,20,2020-12-19,Pogoń Szczecin,Zagłębie Lubin,1,0
+2020-21,20,2020-12-20,Jagiellonia Białystok,Górnik Zabrze,1,0
+2020-21,20,2020-12-20,Piast Gliwice,Raków Częstochowa,0,0
+2020-21,21,2021-01-29,Raków Częstochowa,Pogoń Szczecin,0,1
+2020-21,21,2021-01-29,Zagłębie Lubin,Wisła Płock,0,2
+2020-21,21,2021-01-30,Górnik Zabrze,Lech Poznań,1,1
+2020-21,21,2021-01-30,Lechia Gdańsk,Jagiellonia Białystok,0,2
+2020-21,21,2021-01-30,Warta Poznań,Cracovia,1,0
+2020-21,21,2021-01-31,Podbeskidzie Bielsko-Biała,Legia Warszawa,1,0
+2020-21,21,2021-01-31,Wisła Kraków,Piast Gliwice,3,4
+2020-21,21,2021-02-01,Stal Mielec,Śląsk Wrocław,0,0
+2020-21,22,2021-02-05,Lech Poznań,Zagłębie Lubin,0,0
+2020-21,22,2021-02-05,Lechia Gdańsk,Warta Poznań,1,1
+2020-21,22,2021-02-06,Legia Warszawa,Raków Częstochowa,2,0
+2020-21,22,2021-02-06,Piast Gliwice,Śląsk Wrocław,2,0
+2020-21,22,2021-02-06,Pogoń Szczecin,Cracovia,1,0
+2020-21,22,2021-02-07,Podbeskidzie Bielsko-Biała,Górnik Zabrze,2,1
+2020-21,22,2021-02-07,Wisła Kraków,Jagiellonia Białystok,2,0
+2020-21,23,2021-02-12,Śląsk Wrocław,Wisła Kraków,1,1
+2020-21,23,2021-02-13,Cracovia,Podbeskidzie Bielsko-Biała,1,1
+2020-21,23,2021-02-13,Pogoń Szczecin,Piast Gliwice,0,0
+2020-21,23,2021-02-13,Raków Częstochowa,Lechia Gdańsk,0,1
+2020-21,23,2021-02-14,Jagiellonia Białystok,Legia Warszawa,1,1
+2020-21,23,2021-02-14,Wisła Płock,Lech Poznań,1,0
+2020-21,23,2021-02-15,Górnik Zabrze,Stal Mielec,2,1
+2020-21,23,2021-02-15,Warta Poznań,Zagłębie Lubin,1,0
+2020-21,24,2021-02-19,Stal Mielec,Cracovia,0,0
+2020-21,24,2021-02-19,Wisła Kraków,Pogoń Szczecin,2,1
+2020-21,24,2021-02-20,Lechia Gdańsk,Górnik Zabrze,2,0
+2020-21,24,2021-02-20,Legia Warszawa,Wisła Płock,5,2
+2020-21,24,2021-02-20,Podbeskidzie Bielsko-Biała,Jagiellonia Białystok,1,1
+2020-21,24,2021-02-21,Lech Poznań,Śląsk Wrocław,1,0
+2020-21,24,2021-02-21,Zagłębie Lubin,Raków Częstochowa,1,2
+2020-21,24,2021-02-22,Piast Gliwice,Warta Poznań,0,1
+2020-21,25,2021-02-26,Raków Częstochowa,Podbeskidzie Bielsko-Biała,1,0
+2020-21,25,2021-02-26,Warta Poznań,Lech Poznań,1,2
+2020-21,25,2021-02-27,Górnik Zabrze,Legia Warszawa,1,2
+2020-21,25,2021-02-27,Jagiellonia Białystok,Piast Gliwice,0,1
+2020-21,25,2021-02-27,Stal Mielec,Lechia Gdańsk,0,1
+2020-21,25,2021-02-28,Cracovia,Zagłębie Lubin,2,4
+2020-21,25,2021-02-28,Wisła Płock,Wisła Kraków,1,3
+2020-21,25,2021-02-28,Śląsk Wrocław,Pogoń Szczecin,2,1
+2020-21,26,2021-03-04,Stal Mielec,Wisła Płock,2,2
+2020-21,26,2021-03-05,Wisła Kraków,Górnik Zabrze,0,0
+2020-21,26,2021-03-06,Podbeskidzie Bielsko-Biała,Lechia Gdańsk,2,2
+2020-21,26,2021-03-06,Raków Częstochowa,Cracovia,0,0
+2020-21,26,2021-03-06,Zagłębie Lubin,Jagiellonia Białystok,3,0
+2020-21,26,2021-03-07,Piast Gliwice,Stal Mielec,2,1
+2020-21,26,2021-03-07,Pogoń Szczecin,Lech Poznań,0,1
+2020-21,26,2021-03-07,Śląsk Wrocław,Legia Warszawa,0,1
+2020-21,26,2021-03-08,Warta Poznań,Wisła Płock,2,0
+2020-21,27,2021-03-12,Cracovia,Śląsk Wrocław,1,1
+2020-21,27,2021-03-12,Jagiellonia Białystok,Pogoń Szczecin,0,1
+2020-21,27,2021-03-13,Lechia Gdańsk,Wisła Kraków,2,0
+2020-21,27,2021-03-13,Legia Warszawa,Warta Poznań,3,2
+2020-21,27,2021-03-13,Wisła Płock,Raków Częstochowa,2,2
+2020-21,27,2021-03-14,Górnik Zabrze,Zagłębie Lubin,2,0
+2020-21,27,2021-03-14,Lech Poznań,Piast Gliwice,0,0
+2020-21,27,2021-03-15,Stal Mielec,Podbeskidzie Bielsko-Biała,2,1
+2020-21,28,2021-03-19,Piast Gliwice,Cracovia,2,0
+2020-21,28,2021-03-19,Pogoń Szczecin,Lechia Gdańsk,1,0
+2020-21,28,2021-03-20,Lech Poznań,Jagiellonia Białystok,2,3
+2020-21,28,2021-03-20,Raków Częstochowa,Górnik Zabrze,0,0
+2020-21,28,2021-03-20,Śląsk Wrocław,Wisła Płock,0,0
+2020-21,28,2021-03-21,Warta Poznań,Podbeskidzie Bielsko-Biała,2,0
+2020-21,28,2021-03-21,Wisła Kraków,Stal Mielec,3,1
+2020-21,28,2021-03-21,Zagłębie Lubin,Legia Warszawa,0,4
+2020-21,29,2021-04-03,Cracovia,Lech Poznań,2,1
+2020-21,29,2021-04-03,Legia Warszawa,Pogoń Szczecin,4,2
+2020-21,29,2021-04-03,Wisła Płock,Piast Gliwice,0,1
+2020-21,30,2021-04-05,Górnik Zabrze,Warta Poznań,1,2
+2020-21,30,2021-04-05,Jagiellonia Białystok,Śląsk Wrocław,0,1
+2020-21,30,2021-04-05,Lechia Gdańsk,Zagłębie Lubin,3,1
+2020-21,30,2021-04-05,Podbeskidzie Bielsko-Biała,Wisła Kraków,2,0
+2020-21,31,2021-04-09,Jagiellonia Białystok,Cracovia,2,1
+2020-21,31,2021-04-09,Wisła Kraków,Raków Częstochowa,1,2
+2020-21,31,2021-04-10,Pogoń Szczecin,Wisła Płock,2,0
+2020-21,31,2021-04-10,Warta Poznań,Stal Mielec,0,0
+2020-21,31,2021-04-10,Śląsk Wrocław,Lechia Gdańsk,1,1
+2020-21,31,2021-04-11,Lech Poznań,Legia Warszawa,0,0
+2020-21,31,2021-04-11,Zagłębie Lubin,Podbeskidzie Bielsko-Biała,2,1
+2020-21,31,2021-04-12,Piast Gliwice,Górnik Zabrze,2,0
+2020-21,32,2021-04-16,Górnik Zabrze,Śląsk Wrocław,1,1
+2020-21,32,2021-04-16,Podbeskidzie Bielsko-Biała,Pogoń Szczecin,0,2
+2020-21,32,2021-04-17,Lechia Gdańsk,Piast Gliwice,2,2
+2020-21,32,2021-04-17,Raków Częstochowa,Lech Poznań,3,1
+2020-21,32,2021-04-17,Wisła Kraków,Warta Poznań,0,1
+2020-21,32,2021-04-18,Legia Warszawa,Cracovia,0,0
+2020-21,32,2021-04-18,Stal Mielec,Zagłębie Lubin,0,2
+2020-21,32,2021-04-18,Wisła Płock,Jagiellonia Białystok,2,2
+2020-21,33,2021-04-20,Lech Poznań,Lechia Gdańsk,3,0
+2020-21,33,2021-04-20,Pogoń Szczecin,Górnik Zabrze,1,0
+2020-21,33,2021-04-20,Warta Poznań,Raków Częstochowa,0,2
+2020-21,33,2021-04-20,Śląsk Wrocław,Podbeskidzie Bielsko-Biała,4,3
+2020-21,33,2021-04-21,Cracovia,Wisła Płock,1,0
+2020-21,33,2021-04-21,Jagiellonia Białystok,Stal Mielec,3,3
+2020-21,33,2021-04-21,Piast Gliwice,Legia Warszawa,0,1
+2020-21,33,2021-04-21,Zagłębie Lubin,Wisła Kraków,4,1
+2020-21,34,2021-04-23,Podbeskidzie Bielsko-Biała,Lech Poznań,1,0
+2020-21,34,2021-04-23,Raków Częstochowa,Śląsk Wrocław,2,0
+2020-21,34,2021-04-24,Górnik Zabrze,Wisła Płock,0,2
+2020-21,34,2021-04-24,Wisła Kraków,Cracovia,0,0
+2020-21,34,2021-04-24,Zagłębie Lubin,Piast Gliwice,2,2
+2020-21,34,2021-04-25,Lechia Gdańsk,Legia Warszawa,0,1
+2020-21,34,2021-04-25,Stal Mielec,Pogoń Szczecin,1,0
+2020-21,34,2021-04-25,Warta Poznań,Jagiellonia Białystok,2,0
+2020-21,35,2021-04-28,Jagiellonia Białystok,Raków Częstochowa,0,0
+2020-21,36,2021-04-30,Wisła Płock,Lechia Gdańsk,1,3
+2020-21,36,2021-04-30,Śląsk Wrocław,Zagłębie Lubin,0,0
+2020-21,36,2021-05-01,Lech Poznań,Stal Mielec,1,2
+2020-21,36,2021-05-01,Legia Warszawa,Wisła Kraków,0,0
+2020-21,36,2021-05-01,Pogoń Szczecin,Warta Poznań,1,1
+2020-21,37,2021-05-03,Cracovia,Górnik Zabrze,1,0
+2020-21,37,2021-05-03,Piast Gliwice,Podbeskidzie Bielsko-Biała,2,0
+2020-21,38,2021-05-05,Stal Mielec,Raków Częstochowa,0,1
+2020-21,39,2021-05-07,Górnik Zabrze,Jagiellonia Białystok,3,1
+2020-21,39,2021-05-07,Zagłębie Lubin,Pogoń Szczecin,1,1
+2020-21,39,2021-05-08,Lechia Gdańsk,Cracovia,1,1
+2020-21,39,2021-05-08,Podbeskidzie Bielsko-Biała,Wisła Płock,1,1
+2020-21,39,2021-05-08,Wisła Kraków,Lech Poznań,1,2
+2020-21,39,2021-05-09,Stal Mielec,Legia Warszawa,0,0
+2020-21,39,2021-05-09,Warta Poznań,Śląsk Wrocław,2,3
+2020-21,39,2021-05-10,Raków Częstochowa,Piast Gliwice,1,0
+2020-21,40,2021-05-16,Cracovia,Warta Poznań,0,1
+2020-21,40,2021-05-16,Jagiellonia Białystok,Lechia Gdańsk,2,1
+2020-21,40,2021-05-16,Lech Poznań,Górnik Zabrze,1,1
+2020-21,40,2021-05-16,Legia Warszawa,Podbeskidzie Bielsko-Biała,1,0
+2020-21,40,2021-05-16,Piast Gliwice,Wisła Kraków,2,3
+2020-21,40,2021-05-16,Pogoń Szczecin,Raków Częstochowa,1,3
+2020-21,40,2021-05-16,Wisła Płock,Zagłębie Lubin,4,0
+2020-21,40,2021-05-16,Śląsk Wrocław,Stal Mielec,1,1
+2021-22,1,2021-07-23,Bruk-Bet Termalica,Stal Mielec,1,1
+2021-22,1,2021-07-23,Lech Poznań,Radomiak Radom,0,0
+2021-22,1,2021-07-24,Górnik Łęczna,Cracovia,1,1
+2021-22,1,2021-07-24,Jagiellonia Białystok,Lechia Gdańsk,1,1
+2021-22,1,2021-07-24,Legia Warszawa,Wisła Płock,1,0
+2021-22,1,2021-07-25,Piast Gliwice,Raków Częstochowa,2,3
+2021-22,1,2021-07-25,Pogoń Szczecin,Górnik Zabrze,2,0
+2021-22,1,2021-07-25,Śląsk Wrocław,Warta Poznań,2,2
+2021-22,1,2021-07-26,Wisła Kraków,Zagłębie Lubin,3,0
+2021-22,2,2021-07-30,Górnik Zabrze,Lech Poznań,1,3
+2021-22,2,2021-07-30,Zagłębie Lubin,Górnik Łęczna,3,1
+2021-22,2,2021-07-31,Bruk-Bet Termalica,Wisła Kraków,2,2
+2021-22,2,2021-07-31,Radomiak Radom,Legia Warszawa,3,1
+2021-22,2,2021-07-31,Stal Mielec,Piast Gliwice,0,2
+2021-22,2,2021-08-01,Cracovia,Śląsk Wrocław,1,2
+2021-22,2,2021-08-01,Jagiellonia Białystok,Raków Częstochowa,3,0
+2021-22,2,2021-08-01,Warta Poznań,Pogoń Szczecin,1,1
+2021-22,2,2021-08-02,Lechia Gdańsk,Wisła Płock,1,0
+2021-22,3,2021-08-06,Górnik Łęczna,Warta Poznań,0,4
+2021-22,3,2021-08-06,Lech Poznań,Cracovia,2,0
+2021-22,3,2021-08-07,Górnik Zabrze,Stal Mielec,1,0
+2021-22,3,2021-08-07,Jagiellonia Białystok,Bruk-Bet Termalica,1,0
+2021-22,3,2021-08-08,Pogoń Szczecin,Piast Gliwice,1,0
+2021-22,3,2021-08-08,Wisła Kraków,Raków Częstochowa,1,2
+2021-22,3,2021-08-08,Śląsk Wrocław,Lechia Gdańsk,1,1
+2021-22,3,2021-08-09,Wisła Płock,Radomiak Radom,1,0
+2021-22,4,2021-08-13,Bruk-Bet Termalica,Lech Poznań,1,3
+2021-22,4,2021-08-13,Stal Mielec,Wisła Kraków,2,1
+2021-22,4,2021-08-14,Lechia Gdańsk,Cracovia,3,0
+2021-22,4,2021-08-14,Piast Gliwice,Wisła Płock,4,3
+2021-22,4,2021-08-14,Warta Poznań,Legia Warszawa,0,2
+2021-22,4,2021-08-15,Zagłębie Lubin,Pogoń Szczecin,2,0
+2021-22,4,2021-08-15,Śląsk Wrocław,Górnik Łęczna,0,0
+2021-22,4,2021-08-16,Jagiellonia Białystok,Górnik Zabrze,1,3
+2021-22,5,2021-08-20,Radomiak Radom,Warta Poznań,1,0
+2021-22,5,2021-08-20,Wisła Płock,Zagłębie Lubin,4,0
+2021-22,5,2021-08-21,Cracovia,Jagiellonia Białystok,2,1
+2021-22,5,2021-08-21,Górnik Łęczna,Wisła Kraków,1,3
+2021-22,5,2021-08-21,Pogoń Szczecin,Stal Mielec,4,1
+2021-22,5,2021-08-22,Lech Poznań,Lechia Gdańsk,2,0
+2021-22,5,2021-08-22,Piast Gliwice,Śląsk Wrocław,1,1
+2021-22,6,2021-08-27,Stal Mielec,Górnik Łęczna,2,0
+2021-22,6,2021-08-27,Warta Poznań,Jagiellonia Białystok,1,1
+2021-22,6,2021-08-28,Bruk-Bet Termalica,Cracovia,1,2
+2021-22,6,2021-08-28,Górnik Zabrze,Piast Gliwice,0,1
+2021-22,6,2021-08-28,Lech Poznań,Pogoń Szczecin,1,1
+2021-22,6,2021-08-28,Lechia Gdańsk,Radomiak Radom,2,2
+2021-22,6,2021-08-29,Wisła Kraków,Legia Warszawa,1,0
+2021-22,6,2021-08-29,Wisła Płock,Raków Częstochowa,1,1
+2021-22,6,2021-08-29,Zagłębie Lubin,Śląsk Wrocław,1,3
+2021-22,7,2021-09-11,Cracovia,Górnik Zabrze,2,2
+2021-22,7,2021-09-11,Jagiellonia Białystok,Stal Mielec,1,1
+2021-22,7,2021-09-11,Warta Poznań,Bruk-Bet Termalica,0,0
+2021-22,7,2021-09-11,Śląsk Wrocław,Legia Warszawa,1,0
+2021-22,7,2021-09-12,Piast Gliwice,Zagłębie Lubin,0,1
+2021-22,7,2021-09-12,Raków Częstochowa,Lech Poznań,2,2
+2021-22,7,2021-09-12,Wisła Kraków,Lechia Gdańsk,2,2
+2021-22,7,2021-09-13,Górnik Łęczna,Wisła Płock,3,2
+2021-22,7,2021-09-13,Radomiak Radom,Pogoń Szczecin,1,1
+2021-22,8,2021-09-17,Lech Poznań,Wisła Kraków,5,0
+2021-22,8,2021-09-17,Zagłębie Lubin,Bruk-Bet Termalica,2,1
+2021-22,8,2021-09-18,Lechia Gdańsk,Piast Gliwice,1,0
+2021-22,8,2021-09-18,Pogoń Szczecin,Cracovia,1,1
+2021-22,8,2021-09-18,Radomiak Radom,Śląsk Wrocław,1,1
+2021-22,8,2021-09-18,Wisła Płock,Jagiellonia Białystok,3,0
+2021-22,8,2021-09-19,Górnik Zabrze,Warta Poznań,1,0
+2021-22,8,2021-09-19,Legia Warszawa,Górnik Łęczna,3,1
+2021-22,8,2021-09-19,Stal Mielec,Raków Częstochowa,0,3
+2021-22,9,2021-09-24,Górnik Łęczna,Lechia Gdańsk,0,4
+2021-22,9,2021-09-24,Jagiellonia Białystok,Lech Poznań,1,0
+2021-22,9,2021-09-25,Legia Warszawa,Raków Częstochowa,2,3
+2021-22,9,2021-09-25,Stal Mielec,Radomiak Radom,1,0
+2021-22,9,2021-09-25,Warta Poznań,Zagłębie Lubin,0,2
+2021-22,9,2021-09-26,Bruk-Bet Termalica,Górnik Zabrze,3,1
+2021-22,9,2021-09-26,Wisła Kraków,Pogoń Szczecin,0,1
+2021-22,9,2021-09-26,Śląsk Wrocław,Wisła Płock,3,1
+2021-22,9,2021-09-27,Piast Gliwice,Cracovia,2,4
+2021-22,10,2021-09-29,Raków Częstochowa,Radomiak Radom,2,2
+2021-22,11,2021-10-01,Piast Gliwice,Wisła Kraków,1,0
+2021-22,11,2021-10-01,Zagłębie Lubin,Jagiellonia Białystok,0,1
+2021-22,11,2021-10-02,Cracovia,Stal Mielec,3,3
+2021-22,11,2021-10-02,Górnik Zabrze,Wisła Płock,4,2
+2021-22,11,2021-10-02,Lech Poznań,Śląsk Wrocław,4,0
+2021-22,11,2021-10-02,Radomiak Radom,Bruk-Bet Termalica,1,1
+2021-22,11,2021-10-03,Lechia Gdańsk,Legia Warszawa,3,1
+2021-22,11,2021-10-03,Pogoń Szczecin,Górnik Łęczna,4,1
+2021-22,11,2021-10-03,Raków Częstochowa,Warta Poznań,3,0
+2021-22,12,2021-10-16,Bruk-Bet Termalica,Lechia Gdańsk,0,2
+2021-22,12,2021-10-16,Górnik Zabrze,Wisła Kraków,0,1
+2021-22,12,2021-10-16,Górnik Łęczna,Piast Gliwice,1,1
+2021-22,12,2021-10-16,Śląsk Wrocław,Raków Częstochowa,1,2
+2021-22,12,2021-10-17,Cracovia,Warta Poznań,2,0
+2021-22,12,2021-10-17,Legia Warszawa,Lech Poznań,0,1
+2021-22,12,2021-10-17,Wisła Płock,Pogoń Szczecin,1,0
+2021-22,12,2021-10-18,Jagiellonia Białystok,Radomiak Radom,1,1
+2021-22,12,2021-10-18,Stal Mielec,Zagłębie Lubin,4,2
+2021-22,13,2021-10-22,Lech Poznań,Wisła Płock,4,1
+2021-22,13,2021-10-22,Radomiak Radom,Górnik Łęczna,3,1
+2021-22,13,2021-10-23,Lechia Gdańsk,Górnik Zabrze,1,1
+2021-22,13,2021-10-23,Pogoń Szczecin,Jagiellonia Białystok,4,1
+2021-22,13,2021-10-23,Raków Częstochowa,Bruk-Bet Termalica,3,2
+2021-22,13,2021-10-23,Wisła Kraków,Śląsk Wrocław,0,5
+2021-22,13,2021-10-24,Piast Gliwice,Legia Warszawa,4,1
+2021-22,13,2021-10-24,Warta Poznań,Stal Mielec,0,0
+2021-22,13,2021-10-24,Zagłębie Lubin,Cracovia,1,1
+2021-22,14,2021-10-29,Cracovia,Radomiak Radom,1,2
+2021-22,14,2021-10-29,Stal Mielec,Lech Poznań,0,0
+2021-22,14,2021-10-30,Bruk-Bet Termalica,Śląsk Wrocław,4,3
+2021-22,14,2021-10-30,Górnik Zabrze,Zagłębie Lubin,0,0
+2021-22,14,2021-10-30,Jagiellonia Białystok,Piast Gliwice,3,3
+2021-22,14,2021-10-30,Warta Poznań,Lechia Gdańsk,0,2
+2021-22,14,2021-10-31,Górnik Łęczna,Raków Częstochowa,0,0
+2021-22,14,2021-10-31,Legia Warszawa,Pogoń Szczecin,0,2
+2021-22,14,2021-10-31,Wisła Płock,Wisła Kraków,2,0
+2021-22,15,2021-11-05,Wisła Płock,Bruk-Bet Termalica,1,1
+2021-22,15,2021-11-05,Śląsk Wrocław,Jagiellonia Białystok,2,2
+2021-22,15,2021-11-06,Górnik Łęczna,Lech Poznań,1,1
+2021-22,15,2021-11-06,Lechia Gdańsk,Zagłębie Lubin,2,1
+2021-22,15,2021-11-06,Piast Gliwice,Warta Poznań,0,1
+2021-22,15,2021-11-06,Radomiak Radom,Górnik Zabrze,1,0
+2021-22,15,2021-11-07,Legia Warszawa,Stal Mielec,1,3
+2021-22,15,2021-11-07,Raków Częstochowa,Pogoń Szczecin,0,0
+2021-22,15,2021-11-07,Wisła Kraków,Cracovia,1,0
+2021-22,16,2021-11-20,Jagiellonia Białystok,Wisła Kraków,3,1
+2021-22,16,2021-11-20,Lech Poznań,Piast Gliwice,1,0
+2021-22,16,2021-11-20,Stal Mielec,Lechia Gdańsk,3,3
+2021-22,16,2021-11-20,Warta Poznań,Wisła Płock,1,2
+2021-22,16,2021-11-21,Bruk-Bet Termalica,Górnik Łęczna,1,1
+2021-22,16,2021-11-21,Górnik Zabrze,Legia Warszawa,3,2
+2021-22,16,2021-11-21,Pogoń Szczecin,Śląsk Wrocław,2,1
+2021-22,16,2021-11-22,Cracovia,Raków Częstochowa,1,0
+2021-22,16,2021-11-22,Zagłębie Lubin,Radomiak Radom,0,2
+2021-22,17,2021-11-26,Piast Gliwice,Bruk-Bet Termalica,2,1
+2021-22,17,2021-11-26,Wisła Kraków,Radomiak Radom,0,1
+2021-22,17,2021-11-27,Górnik Łęczna,Górnik Zabrze,1,2
+2021-22,17,2021-11-27,Pogoń Szczecin,Lechia Gdańsk,5,1
+2021-22,17,2021-11-27,Raków Częstochowa,Zagłębie Lubin,4,0
+2021-22,17,2021-11-27,Śląsk Wrocław,Stal Mielec,2,1
+2021-22,17,2021-11-28,Lech Poznań,Warta Poznań,2,0
+2021-22,17,2021-11-28,Legia Warszawa,Jagiellonia Białystok,1,0
+2021-22,17,2021-11-28,Wisła Płock,Cracovia,2,1
+2021-22,18,2021-12-03,Górnik Zabrze,Śląsk Wrocław,3,1
+2021-22,18,2021-12-03,Stal Mielec,Wisła Płock,2,1
+2021-22,18,2021-12-04,Bruk-Bet Termalica,Pogoń Szczecin,1,3
+2021-22,18,2021-12-04,Jagiellonia Białystok,Górnik Łęczna,1,2
+2021-22,18,2021-12-04,Lechia Gdańsk,Raków Częstochowa,3,1
+2021-22,18,2021-12-05,Cracovia,Legia Warszawa,1,0
+2021-22,18,2021-12-05,Zagłębie Lubin,Lech Poznań,2,3
+2021-22,18,2021-12-06,Warta Poznań,Wisła Kraków,1,1
+2021-22,19,2021-12-10,Raków Częstochowa,Piast Gliwice,1,0
+2021-22,19,2021-12-10,Stal Mielec,Bruk-Bet Termalica,1,0
+2021-22,19,2021-12-11,Lechia Gdańsk,Jagiellonia Białystok,1,2
+2021-22,19,2021-12-11,Radomiak Radom,Lech Poznań,2,1
+2021-22,19,2021-12-11,Zagłębie Lubin,Wisła Kraków,2,1
+2021-22,19,2021-12-12,Cracovia,Górnik Łęczna,0,2
+2021-22,19,2021-12-12,Górnik Zabrze,Pogoń Szczecin,2,2
+2021-22,19,2021-12-12,Wisła Płock,Legia Warszawa,1,0
+2021-22,19,2021-12-13,Warta Poznań,Śląsk Wrocław,2,1
+2021-22,19,2021-12-14,Radomiak Radom,Piast Gliwice,2,2
+2021-22,19,2021-12-15,Legia Warszawa,Zagłębie Lubin,4,0
+2021-22,19,2021-12-15,Raków Częstochowa,Górnik Zabrze,1,2
+2021-22,20,2021-12-17,Wisła Kraków,Bruk-Bet Termalica,3,0
+2021-22,20,2021-12-17,Wisła Płock,Lechia Gdańsk,1,0
+2021-22,20,2021-12-18,Piast Gliwice,Stal Mielec,1,1
+2021-22,20,2021-12-18,Pogoń Szczecin,Warta Poznań,1,1
+2021-22,20,2021-12-18,Raków Częstochowa,Jagiellonia Białystok,5,0
+2021-22,20,2021-12-18,Śląsk Wrocław,Cracovia,0,2
+2021-22,20,2021-12-19,Górnik Łęczna,Zagłębie Lubin,2,1
+2021-22,20,2021-12-19,Lech Poznań,Górnik Zabrze,2,1
+2021-22,20,2021-12-19,Legia Warszawa,Radomiak Radom,0,3
+2021-22,21,2022-02-04,Bruk-Bet Termalica,Jagiellonia Białystok,2,1
+2021-22,21,2022-02-04,Zagłębie Lubin,Legia Warszawa,1,3
+2021-22,21,2022-02-05,Lechia Gdańsk,Śląsk Wrocław,2,0
+2021-22,21,2022-02-05,Piast Gliwice,Pogoń Szczecin,0,2
+2021-22,21,2022-02-05,Stal Mielec,Górnik Zabrze,1,2
+2021-22,21,2022-02-06,Cracovia,Lech Poznań,3,3
+2021-22,21,2022-02-06,Raków Częstochowa,Wisła Kraków,2,0
+2021-22,21,2022-02-06,Warta Poznań,Górnik Łęczna,1,1
+2021-22,21,2022-02-07,Radomiak Radom,Wisła Płock,1,1
+2021-22,22,2022-02-11,Cracovia,Lechia Gdańsk,2,0
+2021-22,22,2022-02-11,Górnik Łęczna,Śląsk Wrocław,1,1
+2021-22,22,2022-02-12,Lech Poznań,Bruk-Bet Termalica,5,0
+2021-22,22,2022-02-12,Radomiak Radom,Raków Częstochowa,0,1
+2021-22,22,2022-02-12,Wisła Kraków,Stal Mielec,0,1
+2021-22,22,2022-02-13,Legia Warszawa,Warta Poznań,0,1
+2021-22,22,2022-02-13,Pogoń Szczecin,Zagłębie Lubin,2,1
+2021-22,22,2022-02-13,Wisła Płock,Piast Gliwice,0,2
+2021-22,22,2022-02-14,Górnik Zabrze,Jagiellonia Białystok,1,2
+2021-22,23,2022-02-18,Stal Mielec,Pogoń Szczecin,0,1
+2021-22,23,2022-02-18,Zagłębie Lubin,Wisła Płock,3,1
+2021-22,23,2022-02-19,Bruk-Bet Termalica,Legia Warszawa,0,0
+2021-22,23,2022-02-19,Jagiellonia Białystok,Cracovia,0,0
+2021-22,23,2022-02-19,Śląsk Wrocław,Piast Gliwice,1,3
+2021-22,23,2022-02-20,Górnik Zabrze,Raków Częstochowa,1,1
+2021-22,23,2022-02-20,Lechia Gdańsk,Lech Poznań,1,0
+2021-22,23,2022-02-20,Warta Poznań,Radomiak Radom,3,1
+2021-22,23,2022-02-21,Wisła Kraków,Górnik Łęczna,0,0
+2021-22,24,2022-02-25,Legia Warszawa,Wisła Kraków,2,1
+2021-22,24,2022-02-25,Raków Częstochowa,Wisła Płock,2,0
+2021-22,24,2022-02-26,Górnik Łęczna,Stal Mielec,2,0
+2021-22,24,2022-02-26,Piast Gliwice,Górnik Zabrze,0,0
+2021-22,24,2022-02-26,Pogoń Szczecin,Lech Poznań,0,3
+2021-22,24,2022-02-27,Jagiellonia Białystok,Warta Poznań,1,1
+2021-22,24,2022-02-27,Radomiak Radom,Lechia Gdańsk,2,0
+2021-22,24,2022-02-27,Śląsk Wrocław,Zagłębie Lubin,0,0
+2021-22,24,2022-02-28,Cracovia,Bruk-Bet Termalica,1,2
+2021-22,25,2022-03-04,Pogoń Szczecin,Radomiak Radom,4,0
+2021-22,25,2022-03-04,Stal Mielec,Jagiellonia Białystok,1,1
+2021-22,25,2022-03-05,Bruk-Bet Termalica,Warta Poznań,1,0
+2021-22,25,2022-03-05,Lechia Gdańsk,Wisła Kraków,1,1
+2021-22,25,2022-03-05,Zagłębie Lubin,Piast Gliwice,0,0
+2021-22,25,2022-03-06,Górnik Zabrze,Cracovia,3,0
+2021-22,25,2022-03-06,Lech Poznań,Raków Częstochowa,0,1
+2021-22,25,2022-03-06,Wisła Płock,Górnik Łęczna,3,1
+2021-22,25,2022-03-07,Legia Warszawa,Śląsk Wrocław,1,0
+2021-22,26,2022-03-11,Bruk-Bet Termalica,Zagłębie Lubin,0,2
+2021-22,26,2022-03-11,Górnik Łęczna,Legia Warszawa,0,1
+2021-22,26,2022-03-12,Cracovia,Pogoń Szczecin,1,1
+2021-22,26,2022-03-12,Piast Gliwice,Lechia Gdańsk,1,0
+2021-22,26,2022-03-12,Warta Poznań,Górnik Zabrze,2,1
+2021-22,26,2022-03-13,Jagiellonia Białystok,Wisła Płock,0,1
+2021-22,26,2022-03-13,Wisła Kraków,Lech Poznań,1,1
+2021-22,26,2022-03-13,Śląsk Wrocław,Radomiak Radom,0,0
+2021-22,26,2022-03-14,Raków Częstochowa,Stal Mielec,2,1
+2021-22,26,2022-03-15,Legia Warszawa,Bruk-Bet Termalica,4,1
+2021-22,27,2022-03-18,Pogoń Szczecin,Wisła Kraków,4,1
+2021-22,27,2022-03-18,Zagłębie Lubin,Warta Poznań,0,4
+2021-22,27,2022-03-19,Lech Poznań,Jagiellonia Białystok,3,0
+2021-22,27,2022-03-19,Lechia Gdańsk,Górnik Łęczna,2,0
+2021-22,27,2022-03-19,Raków Częstochowa,Legia Warszawa,1,1
+2021-22,27,2022-03-19,Wisła Płock,Śląsk Wrocław,1,2
+2021-22,27,2022-03-20,Cracovia,Piast Gliwice,0,1
+2021-22,27,2022-03-20,Górnik Zabrze,Bruk-Bet Termalica,1,1
+2021-22,27,2022-03-20,Radomiak Radom,Stal Mielec,1,1
+2021-22,28,2022-04-01,Stal Mielec,Cracovia,1,2
+2021-22,28,2022-04-01,Śląsk Wrocław,Lech Poznań,0,1
+2021-22,28,2022-04-02,Górnik Łęczna,Pogoń Szczecin,0,4
+2021-22,28,2022-04-02,Legia Warszawa,Lechia Gdańsk,2,1
+2021-22,28,2022-04-02,Warta Poznań,Raków Częstochowa,0,2
+2021-22,28,2022-04-03,Bruk-Bet Termalica,Radomiak Radom,1,1
+2021-22,28,2022-04-03,Jagiellonia Białystok,Zagłębie Lubin,2,1
+2021-22,28,2022-04-03,Wisła Kraków,Piast Gliwice,2,2
+2021-22,28,2022-04-04,Wisła Płock,Górnik Zabrze,3,2
+2021-22,29,2022-04-08,Pogoń Szczecin,Wisła Płock,1,2
+2021-22,29,2022-04-08,Zagłębie Lubin,Stal Mielec,3,1
+2021-22,29,2022-04-09,Lech Poznań,Legia Warszawa,1,1
+2021-22,29,2022-04-09,Lechia Gdańsk,Bruk-Bet Termalica,2,0
+2021-22,29,2022-04-09,Piast Gliwice,Górnik Łęczna,1,0
+2021-22,29,2022-04-10,Raków Częstochowa,Śląsk Wrocław,1,1
+2021-22,29,2022-04-10,Warta Poznań,Cracovia,1,0
+2021-22,29,2022-04-10,Wisła Kraków,Górnik Zabrze,4,1
+2021-22,29,2022-04-11,Radomiak Radom,Jagiellonia Białystok,2,2
+2021-22,30,2022-04-16,Bruk-Bet Termalica,Raków Częstochowa,0,3
+2021-22,30,2022-04-16,Górnik Łęczna,Radomiak Radom,1,0
+2021-22,30,2022-04-16,Jagiellonia Białystok,Pogoń Szczecin,1,2
+2021-22,30,2022-04-16,Stal Mielec,Warta Poznań,0,1
+2021-22,30,2022-04-16,Wisła Płock,Lech Poznań,0,1
+2021-22,31,2022-04-18,Cracovia,Zagłębie Lubin,1,0
+2021-22,31,2022-04-18,Górnik Zabrze,Lechia Gdańsk,1,3
+2021-22,31,2022-04-18,Legia Warszawa,Piast Gliwice,0,1
+2021-22,31,2022-04-18,Śląsk Wrocław,Wisła Kraków,1,1
+2021-22,32,2022-04-20,Lech Poznań,Górnik Łęczna,3,0
+2021-22,32,2022-04-20,Pogoń Szczecin,Raków Częstochowa,1,2
+2021-22,33,2022-04-22,Radomiak Radom,Cracovia,0,1
+2021-22,33,2022-04-22,Zagłębie Lubin,Górnik Zabrze,2,4
+2021-22,33,2022-04-23,Lechia Gdańsk,Warta Poznań,2,0
+2021-22,33,2022-04-23,Piast Gliwice,Jagiellonia Białystok,2,1
+2021-22,33,2022-04-23,Śląsk Wrocław,Bruk-Bet Termalica,0,4
+2021-22,33,2022-04-24,Lech Poznań,Stal Mielec,3,1
+2021-22,33,2022-04-24,Pogoń Szczecin,Legia Warszawa,3,1
+2021-22,33,2022-04-24,Raków Częstochowa,Górnik Łęczna,2,1
+2021-22,33,2022-04-25,Wisła Kraków,Wisła Płock,3,4
+2021-22,34,2022-04-29,Górnik Zabrze,Radomiak Radom,0,0
+2021-22,34,2022-04-29,Warta Poznań,Piast Gliwice,2,3
+2021-22,34,2022-04-30,Jagiellonia Białystok,Śląsk Wrocław,1,1
+2021-22,34,2022-04-30,Stal Mielec,Legia Warszawa,2,1
+2021-22,34,2022-04-30,Zagłębie Lubin,Lechia Gdańsk,2,2
+2021-22,34,2022-05-01,Bruk-Bet Termalica,Wisła Płock,1,0
+2021-22,34,2022-05-01,Cracovia,Wisła Kraków,0,0
+2021-22,35,2022-05-06,Legia Warszawa,Górnik Zabrze,5,3
+2021-22,35,2022-05-06,Radomiak Radom,Zagłębie Lubin,1,6
+2021-22,35,2022-05-07,Wisła Kraków,Jagiellonia Białystok,0,0
+2021-22,35,2022-05-07,Wisła Płock,Warta Poznań,0,3
+2021-22,35,2022-05-07,Śląsk Wrocław,Pogoń Szczecin,1,1
+2021-22,35,2022-05-08,Lechia Gdańsk,Stal Mielec,3,2
+2021-22,35,2022-05-08,Piast Gliwice,Lech Poznań,1,2
+2021-22,35,2022-05-08,Raków Częstochowa,Cracovia,1,1
+2021-22,35,2022-05-09,Górnik Łęczna,Bruk-Bet Termalica,1,1
+2021-22,36,2022-05-13,Cracovia,Wisła Płock,3,0
+2021-22,36,2022-05-13,Jagiellonia Białystok,Legia Warszawa,2,2
+2021-22,36,2022-05-14,Bruk-Bet Termalica,Piast Gliwice,0,1
+2021-22,36,2022-05-14,Lechia Gdańsk,Pogoń Szczecin,0,0
+2021-22,36,2022-05-14,Warta Poznań,Lech Poznań,1,2
+2021-22,36,2022-05-14,Zagłębie Lubin,Raków Częstochowa,1,0
+2021-22,36,2022-05-15,Górnik Zabrze,Górnik Łęczna,4,2
+2021-22,36,2022-05-15,Radomiak Radom,Wisła Kraków,4,2
+2021-22,36,2022-05-15,Stal Mielec,Śląsk Wrocław,1,1
+2021-22,37,2022-05-21,Górnik Łęczna,Jagiellonia Białystok,0,1
+2021-22,37,2022-05-21,Lech Poznań,Zagłębie Lubin,2,1
+2021-22,37,2022-05-21,Legia Warszawa,Cracovia,3,0
+2021-22,37,2022-05-21,Piast Gliwice,Radomiak Radom,1,1
+2021-22,37,2022-05-21,Pogoń Szczecin,Bruk-Bet Termalica,2,2
+2021-22,37,2022-05-21,Raków Częstochowa,Lechia Gdańsk,3,0
+2021-22,37,2022-05-21,Wisła Kraków,Warta Poznań,0,1
+2021-22,37,2022-05-21,Wisła Płock,Stal Mielec,3,0
+2021-22,37,2022-05-21,Śląsk Wrocław,Górnik Zabrze,3,4
+2022-23,1,2022-07-15,Raków Częstochowa,Warta Poznań,1,0
+2022-23,1,2022-07-15,Zagłębie Lubin,Śląsk Wrocław,0,0
+2022-23,1,2022-07-16,Jagiellonia Białystok,Piast Gliwice,2,0
+2022-23,1,2022-07-16,Korona Kielce,Legia Warszawa,1,1
+2022-23,1,2022-07-16,Lech Poznań,Stal Mielec,0,2
+2022-23,1,2022-07-17,Pogoń Szczecin,Widzew Łódź,2,1
+2022-23,1,2022-07-17,Radomiak Radom,Miedź Legnica,1,1
+2022-23,1,2022-07-17,Wisła Płock,Lechia Gdańsk,3,0
+2022-23,1,2022-07-18,Górnik Zabrze,Cracovia,0,2
+2022-23,2,2022-07-22,Jagiellonia Białystok,Widzew Łódź,0,2
+2022-23,2,2022-07-22,Warta Poznań,Wisła Płock,0,4
+2022-23,2,2022-07-23,Cracovia,Korona Kielce,2,0
+2022-23,2,2022-07-23,Legia Warszawa,Zagłębie Lubin,2,0
+2022-23,2,2022-07-24,Śląsk Wrocław,Pogoń Szczecin,2,1
+2022-23,2,2022-07-25,Stal Mielec,Radomiak Radom,1,1
+2022-23,3,2022-07-29,Cracovia,Legia Warszawa,3,0
+2022-23,3,2022-07-29,Piast Gliwice,Zagłębie Lubin,0,1
+2022-23,3,2022-07-30,Miedź Legnica,Warta Poznań,1,2
+2022-23,3,2022-07-30,Radomiak Radom,Górnik Zabrze,0,3
+2022-23,3,2022-07-31,Lech Poznań,Wisła Płock,1,3
+2022-23,3,2022-07-31,Pogoń Szczecin,Jagiellonia Białystok,1,0
+2022-23,3,2022-07-31,Raków Częstochowa,Stal Mielec,3,2
+2022-23,3,2022-07-31,Widzew Łódź,Lechia Gdańsk,2,3
+2022-23,3,2022-08-01,Korona Kielce,Śląsk Wrocław,3,1
+2022-23,4,2022-08-05,Legia Warszawa,Piast Gliwice,2,0
+2022-23,4,2022-08-05,Stal Mielec,Cracovia,2,0
+2022-23,4,2022-08-06,Jagiellonia Białystok,Radomiak Radom,1,2
+2022-23,4,2022-08-06,Lechia Gdańsk,Korona Kielce,0,1
+2022-23,4,2022-08-06,Śląsk Wrocław,Widzew Łódź,0,0
+2022-23,4,2022-08-07,Górnik Zabrze,Raków Częstochowa,1,0
+2022-23,4,2022-08-07,Warta Poznań,Pogoń Szczecin,1,2
+2022-23,4,2022-08-07,Zagłębie Lubin,Lech Poznań,1,1
+2022-23,4,2022-08-08,Wisła Płock,Miedź Legnica,4,1
+2022-23,5,2022-08-12,Miedź Legnica,Zagłębie Lubin,0,1
+2022-23,5,2022-08-12,Widzew Łódź,Legia Warszawa,1,2
+2022-23,5,2022-08-13,Cracovia,Piast Gliwice,0,1
+2022-23,5,2022-08-13,Górnik Zabrze,Stal Mielec,1,3
+2022-23,5,2022-08-13,Pogoń Szczecin,Wisła Płock,2,2
+2022-23,5,2022-08-14,Lech Poznań,Śląsk Wrocław,0,1
+2022-23,5,2022-08-14,Radomiak Radom,Lechia Gdańsk,4,1
+2022-23,5,2022-08-14,Raków Częstochowa,Jagiellonia Białystok,2,2
+2022-23,5,2022-08-15,Korona Kielce,Warta Poznań,0,1
+2022-23,6,2022-08-19,Jagiellonia Białystok,Miedź Legnica,2,1
+2022-23,6,2022-08-19,Legia Warszawa,Górnik Zabrze,2,2
+2022-23,6,2022-08-20,Warta Poznań,Widzew Łódź,0,1
+2022-23,6,2022-08-20,Wisła Płock,Korona Kielce,2,1
+2022-23,6,2022-08-20,Śląsk Wrocław,Cracovia,1,1
+2022-23,6,2022-08-21,Piast Gliwice,Stal Mielec,4,0
+2022-23,6,2022-08-21,Zagłębie Lubin,Radomiak Radom,0,1
+2022-23,7,2022-08-26,Górnik Zabrze,Jagiellonia Białystok,1,1
+2022-23,7,2022-08-26,Stal Mielec,Legia Warszawa,0,1
+2022-23,7,2022-08-27,Miedź Legnica,Lechia Gdańsk,2,1
+2022-23,7,2022-08-27,Pogoń Szczecin,Zagłębie Lubin,3,0
+2022-23,7,2022-08-27,Radomiak Radom,Korona Kielce,0,2
+2022-23,7,2022-08-27,Widzew Łódź,Wisła Płock,2,1
+2022-23,7,2022-08-28,Cracovia,Warta Poznań,0,2
+2022-23,7,2022-08-28,Lech Poznań,Piast Gliwice,1,0
+2022-23,7,2022-08-28,Śląsk Wrocław,Raków Częstochowa,1,4
+2022-23,8,2022-08-31,Lechia Gdańsk,Lech Poznań,0,3
+2022-23,8,2022-08-31,Raków Częstochowa,Pogoń Szczecin,1,0
+2022-23,9,2022-09-02,Legia Warszawa,Radomiak Radom,1,0
+2022-23,9,2022-09-03,Cracovia,Raków Częstochowa,3,0
+2022-23,9,2022-09-03,Lechia Gdańsk,Warta Poznań,0,0
+2022-23,9,2022-09-03,Stal Mielec,Śląsk Wrocław,2,0
+2022-23,9,2022-09-04,Korona Kielce,Pogoń Szczecin,1,2
+2022-23,9,2022-09-04,Lech Poznań,Widzew Łódź,2,0
+2022-23,9,2022-09-04,Zagłębie Lubin,Jagiellonia Białystok,1,1
+2022-23,9,2022-09-05,Piast Gliwice,Miedź Legnica,2,1
+2022-23,9,2022-09-05,Wisła Płock,Górnik Zabrze,1,1
+2022-23,10,2022-09-09,Warta Poznań,Zagłębie Lubin,2,2
+2022-23,10,2022-09-09,Widzew Łódź,Cracovia,2,0
+2022-23,10,2022-09-10,Górnik Zabrze,Piast Gliwice,3,3
+2022-23,10,2022-09-10,Radomiak Radom,Wisła Płock,2,0
+2022-23,10,2022-09-10,Śląsk Wrocław,Lechia Gdańsk,2,1
+2022-23,10,2022-09-11,Miedź Legnica,Korona Kielce,2,2
+2022-23,10,2022-09-11,Pogoń Szczecin,Lech Poznań,2,2
+2022-23,10,2022-09-11,Raków Częstochowa,Legia Warszawa,4,0
+2022-23,10,2022-09-12,Jagiellonia Białystok,Stal Mielec,4,0
+2022-23,11,2022-09-16,Legia Warszawa,Miedź Legnica,3,2
+2022-23,11,2022-09-16,Piast Gliwice,Śląsk Wrocław,1,1
+2022-23,11,2022-09-17,Cracovia,Pogoń Szczecin,1,1
+2022-23,11,2022-09-17,Lechia Gdańsk,Jagiellonia Białystok,2,2
+2022-23,11,2022-09-17,Raków Częstochowa,Radomiak Radom,3,0
+2022-23,11,2022-09-17,Stal Mielec,Widzew Łódź,0,3
+2022-23,11,2022-09-18,Korona Kielce,Górnik Zabrze,1,2
+2022-23,11,2022-09-18,Warta Poznań,Lech Poznań,0,1
+2022-23,11,2022-09-18,Zagłębie Lubin,Wisła Płock,2,1
+2022-23,12,2022-09-30,Radomiak Radom,Cracovia,0,2
+2022-23,12,2022-09-30,Wisła Płock,Piast Gliwice,1,0
+2022-23,12,2022-10-01,Górnik Zabrze,Zagłębie Lubin,2,3
+2022-23,12,2022-10-01,Lech Poznań,Legia Warszawa,0,0
+2022-23,12,2022-10-01,Pogoń Szczecin,Lechia Gdańsk,2,1
+2022-23,12,2022-10-02,Jagiellonia Białystok,Korona Kielce,4,1
+2022-23,12,2022-10-02,Miedź Legnica,Stal Mielec,0,2
+2022-23,12,2022-10-02,Widzew Łódź,Raków Częstochowa,0,0
+2022-23,12,2022-10-03,Śląsk Wrocław,Warta Poznań,0,2
+2022-23,13,2022-10-06,Piast Gliwice,Raków Częstochowa,0,1
+2022-23,13,2022-10-07,Jagiellonia Białystok,Wisła Płock,1,1
+2022-23,13,2022-10-07,Stal Mielec,Pogoń Szczecin,4,2
+2022-23,13,2022-10-08,Cracovia,Lechia Gdańsk,0,1
+2022-23,13,2022-10-08,Legia Warszawa,Warta Poznań,1,0
+2022-23,13,2022-10-08,Śląsk Wrocław,Górnik Zabrze,4,1
+2022-23,13,2022-10-09,Lech Poznań,Radomiak Radom,1,0
+2022-23,13,2022-10-09,Zagłębie Lubin,Korona Kielce,1,1
+2022-23,13,2022-10-10,Piast Gliwice,Widzew Łódź,1,2
+2022-23,13,2022-10-10,Raków Częstochowa,Miedź Legnica,1,0
+2022-23,14,2022-10-14,Korona Kielce,Stal Mielec,0,2
+2022-23,14,2022-10-14,Wisła Płock,Legia Warszawa,2,1
+2022-23,14,2022-10-15,Lechia Gdańsk,Raków Częstochowa,0,3
+2022-23,14,2022-10-15,Pogoń Szczecin,Piast Gliwice,1,1
+2022-23,14,2022-10-15,Radomiak Radom,Śląsk Wrocław,2,0
+2022-23,14,2022-10-15,Warta Poznań,Jagiellonia Białystok,2,0
+2022-23,14,2022-10-16,Górnik Zabrze,Lech Poznań,1,2
+2022-23,14,2022-10-16,Miedź Legnica,Cracovia,1,1
+2022-23,14,2022-10-16,Widzew Łódź,Zagłębie Lubin,3,0
+2022-23,15,2022-10-21,Widzew Łódź,Miedź Legnica,1,0
+2022-23,15,2022-10-22,Legia Warszawa,Pogoń Szczecin,1,1
+2022-23,15,2022-10-22,Raków Częstochowa,Korona Kielce,1,0
+2022-23,15,2022-10-22,Stal Mielec,Wisła Płock,1,1
+2022-23,15,2022-10-23,Cracovia,Lech Poznań,0,0
+2022-23,15,2022-10-23,Warta Poznań,Górnik Zabrze,0,0
+2022-23,15,2022-10-23,Śląsk Wrocław,Jagiellonia Białystok,2,2
+2022-23,15,2022-10-24,Piast Gliwice,Radomiak Radom,1,2
+2022-23,15,2022-10-24,Zagłębie Lubin,Lechia Gdańsk,0,3
+2022-23,16,2022-10-28,Górnik Zabrze,Widzew Łódź,3,0
+2022-23,16,2022-10-28,Miedź Legnica,Pogoń Szczecin,2,4
+2022-23,16,2022-10-29,Jagiellonia Białystok,Legia Warszawa,2,5
+2022-23,16,2022-10-29,Korona Kielce,Piast Gliwice,1,1
+2022-23,16,2022-10-29,Wisła Płock,Śląsk Wrocław,1,2
+2022-23,16,2022-10-30,Lech Poznań,Raków Częstochowa,1,2
+2022-23,16,2022-10-30,Lechia Gdańsk,Stal Mielec,1,0
+2022-23,16,2022-10-30,Zagłębie Lubin,Cracovia,0,2
+2022-23,16,2022-10-31,Radomiak Radom,Warta Poznań,2,3
+2022-23,17,2022-11-04,Legia Warszawa,Lechia Gdańsk,2,1
+2022-23,17,2022-11-04,Stal Mielec,Zagłębie Lubin,3,0
+2022-23,17,2022-11-05,Cracovia,Jagiellonia Białystok,1,0
+2022-23,17,2022-11-05,Piast Gliwice,Warta Poznań,0,2
+2022-23,17,2022-11-05,Pogoń Szczecin,Górnik Zabrze,1,4
+2022-23,17,2022-11-05,Raków Częstochowa,Wisła Płock,7,1
+2022-23,17,2022-11-06,Lech Poznań,Korona Kielce,3,2
+2022-23,17,2022-11-06,Miedź Legnica,Śląsk Wrocław,1,0
+2022-23,17,2022-11-06,Widzew Łódź,Radomiak Radom,1,3
+2022-23,18,2022-11-11,Warta Poznań,Stal Mielec,1,1
+2022-23,18,2022-11-11,Wisła Płock,Cracovia,1,0
+2022-23,18,2022-11-12,Górnik Zabrze,Miedź Legnica,0,3
+2022-23,18,2022-11-12,Jagiellonia Białystok,Lech Poznań,1,2
+2022-23,18,2022-11-12,Korona Kielce,Widzew Łódź,0,1
+2022-23,18,2022-11-12,Zagłębie Lubin,Raków Częstochowa,1,2
+2022-23,18,2022-11-13,Lechia Gdańsk,Piast Gliwice,1,3
+2022-23,18,2022-11-13,Radomiak Radom,Pogoń Szczecin,1,2
+2022-23,18,2022-11-13,Śląsk Wrocław,Legia Warszawa,0,0
+2022-23,19,2022-11-18,Lechia Gdańsk,Górnik Zabrze,2,1
+2022-23,20,2023-01-27,Miedź Legnica,Radomiak Radom,0,0
+2022-23,20,2023-01-27,Stal Mielec,Lech Poznań,0,0
+2022-23,20,2023-01-28,Warta Poznań,Raków Częstochowa,1,1
+2022-23,20,2023-01-28,Widzew Łódź,Pogoń Szczecin,3,3
+2022-23,20,2023-01-28,Śląsk Wrocław,Zagłębie Lubin,0,3
+2022-23,20,2023-01-29,Lechia Gdańsk,Wisła Płock,1,0
+2022-23,20,2023-01-29,Legia Warszawa,Korona Kielce,3,2
+2022-23,20,2023-01-29,Piast Gliwice,Jagiellonia Białystok,1,1
+2022-23,20,2023-01-30,Cracovia,Górnik Zabrze,2,0
+2022-23,21,2023-02-01,Miedź Legnica,Lech Poznań,2,2
+2022-23,22,2023-02-03,Widzew Łódź,Jagiellonia Białystok,1,1
+2022-23,22,2023-02-04,Górnik Zabrze,Lechia Gdańsk,1,1
+2022-23,22,2023-02-04,Raków Częstochowa,Piast Gliwice,1,0
+2022-23,22,2023-02-04,Zagłębie Lubin,Legia Warszawa,1,2
+2022-23,22,2023-02-05,Lech Poznań,Miedź Legnica,1,0
+2022-23,22,2023-02-05,Pogoń Szczecin,Śląsk Wrocław,0,2
+2022-23,22,2023-02-05,Radomiak Radom,Stal Mielec,1,0
+2022-23,22,2023-02-06,Korona Kielce,Cracovia,2,1
+2022-23,23,2023-02-10,Lechia Gdańsk,Widzew Łódź,0,0
+2022-23,23,2023-02-10,Stal Mielec,Raków Częstochowa,0,0
+2022-23,23,2023-02-11,Jagiellonia Białystok,Pogoń Szczecin,2,0
+2022-23,23,2023-02-11,Wisła Płock,Lech Poznań,0,1
+2022-23,23,2023-02-11,Śląsk Wrocław,Korona Kielce,1,1
+2022-23,23,2023-02-12,Górnik Zabrze,Radomiak Radom,0,0
+2022-23,23,2023-02-12,Legia Warszawa,Cracovia,2,2
+2022-23,23,2023-02-12,Zagłębie Lubin,Piast Gliwice,0,2
+2022-23,23,2023-02-13,Warta Poznań,Miedź Legnica,1,1
+2022-23,24,2023-02-17,Cracovia,Stal Mielec,2,1
+2022-23,24,2023-02-17,Widzew Łódź,Śląsk Wrocław,1,0
+2022-23,24,2023-02-18,Korona Kielce,Lechia Gdańsk,1,0
+2022-23,24,2023-02-18,Pogoń Szczecin,Warta Poznań,3,1
+2022-23,24,2023-02-18,Raków Częstochowa,Górnik Zabrze,2,0
+2022-23,24,2023-02-19,Lech Poznań,Zagłębie Lubin,1,2
+2022-23,24,2023-02-19,Miedź Legnica,Wisła Płock,2,1
+2022-23,24,2023-02-19,Piast Gliwice,Legia Warszawa,0,1
+2022-23,24,2023-02-20,Radomiak Radom,Jagiellonia Białystok,0,0
+2022-23,25,2023-02-24,Jagiellonia Białystok,Raków Częstochowa,1,2
+2022-23,25,2023-02-24,Legia Warszawa,Widzew Łódź,2,2
+2022-23,25,2023-02-25,Lechia Gdańsk,Radomiak Radom,1,3
+2022-23,25,2023-02-25,Piast Gliwice,Cracovia,2,1
+2022-23,25,2023-02-25,Warta Poznań,Korona Kielce,5,1
+2022-23,25,2023-02-26,Stal Mielec,Górnik Zabrze,0,1
+2022-23,25,2023-02-26,Wisła Płock,Pogoń Szczecin,0,1
+2022-23,25,2023-02-26,Śląsk Wrocław,Lech Poznań,2,1
+2022-23,25,2023-02-27,Zagłębie Lubin,Miedź Legnica,2,1
+2022-23,26,2023-03-03,Lech Poznań,Lechia Gdańsk,5,0
+2022-23,26,2023-03-03,Stal Mielec,Piast Gliwice,0,2
+2022-23,26,2023-03-04,Górnik Zabrze,Legia Warszawa,0,1
+2022-23,26,2023-03-04,Korona Kielce,Wisła Płock,1,0
+2022-23,26,2023-03-04,Widzew Łódź,Warta Poznań,0,2
+2022-23,26,2023-03-05,Cracovia,Śląsk Wrocław,1,1
+2022-23,26,2023-03-05,Miedź Legnica,Jagiellonia Białystok,1,1
+2022-23,26,2023-03-05,Pogoń Szczecin,Raków Częstochowa,0,2
+2022-23,26,2023-03-06,Radomiak Radom,Zagłębie Lubin,0,1
+2022-23,27,2023-03-08,Wisła Płock,Warta Poznań,1,0
+2022-23,28,2023-03-10,Lechia Gdańsk,Miedź Legnica,4,0
+2022-23,28,2023-03-10,Raków Częstochowa,Śląsk Wrocław,4,1
+2022-23,28,2023-03-11,Jagiellonia Białystok,Górnik Zabrze,2,1
+2022-23,28,2023-03-11,Korona Kielce,Radomiak Radom,2,1
+2022-23,28,2023-03-11,Zagłębie Lubin,Pogoń Szczecin,0,1
+2022-23,28,2023-03-12,Legia Warszawa,Stal Mielec,2,0
+2022-23,28,2023-03-12,Piast Gliwice,Lech Poznań,1,1
+2022-23,28,2023-03-12,Warta Poznań,Cracovia,0,0
+2022-23,28,2023-03-13,Wisła Płock,Widzew Łódź,1,1
+2022-23,29,2023-03-17,Górnik Zabrze,Wisła Płock,3,2
+2022-23,29,2023-03-17,Radomiak Radom,Legia Warszawa,0,2
+2022-23,29,2023-03-18,Jagiellonia Białystok,Zagłębie Lubin,2,2
+2022-23,29,2023-03-18,Pogoń Szczecin,Korona Kielce,0,0
+2022-23,29,2023-03-18,Raków Częstochowa,Cracovia,4,1
+2022-23,29,2023-03-18,Śląsk Wrocław,Stal Mielec,1,1
+2022-23,29,2023-03-19,Miedź Legnica,Piast Gliwice,0,1
+2022-23,29,2023-03-19,Warta Poznań,Lechia Gdańsk,2,0
+2022-23,29,2023-03-19,Widzew Łódź,Lech Poznań,1,2
+2022-23,30,2023-03-31,Piast Gliwice,Górnik Zabrze,1,0
+2022-23,30,2023-03-31,Zagłębie Lubin,Warta Poznań,0,0
+2022-23,30,2023-04-01,Korona Kielce,Miedź Legnica,1,0
+2022-23,30,2023-04-01,Lechia Gdańsk,Śląsk Wrocław,0,0
+2022-23,30,2023-04-01,Legia Warszawa,Raków Częstochowa,3,1
+2022-23,30,2023-04-02,Cracovia,Widzew Łódź,1,1
+2022-23,30,2023-04-02,Lech Poznań,Pogoń Szczecin,2,2
+2022-23,30,2023-04-02,Wisła Płock,Radomiak Radom,1,1
+2022-23,30,2023-04-03,Stal Mielec,Jagiellonia Białystok,1,1
+2022-23,31,2023-04-06,Górnik Zabrze,Korona Kielce,1,1
+2022-23,31,2023-04-06,Śląsk Wrocław,Piast Gliwice,0,1
+2022-23,32,2023-04-08,Lech Poznań,Warta Poznań,2,0
+2022-23,32,2023-04-08,Pogoń Szczecin,Cracovia,3,2
+2022-23,32,2023-04-08,Widzew Łódź,Stal Mielec,0,2
+2022-23,32,2023-04-08,Wisła Płock,Zagłębie Lubin,2,0
+2022-23,33,2023-04-10,Jagiellonia Białystok,Lechia Gdańsk,1,0
+2022-23,33,2023-04-10,Miedź Legnica,Legia Warszawa,2,2
+2022-23,33,2023-04-10,Radomiak Radom,Raków Częstochowa,0,0
+2022-23,34,2023-04-14,Warta Poznań,Śląsk Wrocław,3,1
+2022-23,34,2023-04-14,Zagłębie Lubin,Górnik Zabrze,0,2
+2022-23,34,2023-04-15,Cracovia,Radomiak Radom,3,0
+2022-23,34,2023-04-15,Korona Kielce,Jagiellonia Białystok,2,1
+2022-23,34,2023-04-15,Lechia Gdańsk,Pogoń Szczecin,0,1
+2022-23,34,2023-04-16,Legia Warszawa,Lech Poznań,2,2
+2022-23,34,2023-04-16,Piast Gliwice,Wisła Płock,1,0
+2022-23,34,2023-04-16,Raków Częstochowa,Widzew Łódź,2,0
+2022-23,34,2023-04-17,Stal Mielec,Miedź Legnica,1,1
+2022-23,35,2023-04-21,Warta Poznań,Legia Warszawa,1,0
+2022-23,35,2023-04-21,Wisła Płock,Jagiellonia Białystok,2,4
+2022-23,35,2023-04-22,Lechia Gdańsk,Cracovia,1,2
+2022-23,35,2023-04-22,Miedź Legnica,Raków Częstochowa,0,2
+2022-23,35,2023-04-22,Pogoń Szczecin,Stal Mielec,4,2
+2022-23,35,2023-04-23,Górnik Zabrze,Śląsk Wrocław,2,0
+2022-23,35,2023-04-23,Korona Kielce,Zagłębie Lubin,2,2
+2022-23,35,2023-04-23,Widzew Łódź,Piast Gliwice,2,3
+2022-23,35,2023-04-24,Radomiak Radom,Lech Poznań,1,1
+2022-23,36,2023-04-28,Legia Warszawa,Wisła Płock,2,0
+2022-23,36,2023-04-28,Raków Częstochowa,Lechia Gdańsk,4,0
+2022-23,36,2023-04-29,Jagiellonia Białystok,Warta Poznań,3,1
+2022-23,36,2023-04-29,Piast Gliwice,Pogoń Szczecin,0,0
+2022-23,36,2023-04-29,Zagłębie Lubin,Widzew Łódź,2,0
+2022-23,36,2023-04-30,Lech Poznań,Górnik Zabrze,0,1
+2022-23,36,2023-04-30,Stal Mielec,Korona Kielce,2,1
+2022-23,36,2023-04-30,Śląsk Wrocław,Radomiak Radom,0,1
+2022-23,36,2023-05-01,Cracovia,Miedź Legnica,1,1
+2022-23,37,2023-05-05,Górnik Zabrze,Warta Poznań,2,0
+2022-23,37,2023-05-05,Jagiellonia Białystok,Śląsk Wrocław,1,1
+2022-23,37,2023-05-06,Lech Poznań,Cracovia,3,0
+2022-23,37,2023-05-06,Lechia Gdańsk,Zagłębie Lubin,1,3
+2022-23,37,2023-05-06,Radomiak Radom,Piast Gliwice,0,1
+2022-23,37,2023-05-07,Korona Kielce,Raków Częstochowa,1,0
+2022-23,37,2023-05-07,Pogoń Szczecin,Legia Warszawa,2,1
+2022-23,37,2023-05-07,Wisła Płock,Stal Mielec,0,0
+2022-23,37,2023-05-08,Miedź Legnica,Widzew Łódź,0,1
+2022-23,38,2023-05-12,Legia Warszawa,Jagiellonia Białystok,5,1
+2022-23,38,2023-05-12,Piast Gliwice,Korona Kielce,2,1
+2022-23,38,2023-05-13,Cracovia,Zagłębie Lubin,0,1
+2022-23,38,2023-05-13,Widzew Łódź,Górnik Zabrze,2,3
+2022-23,38,2023-05-13,Śląsk Wrocław,Wisła Płock,3,1
+2022-23,38,2023-05-14,Pogoń Szczecin,Miedź Legnica,3,2
+2022-23,38,2023-05-14,Raków Częstochowa,Lech Poznań,0,2
+2022-23,38,2023-05-14,Stal Mielec,Lechia Gdańsk,0,0
+2022-23,38,2023-05-15,Warta Poznań,Radomiak Radom,1,2
+2022-23,39,2023-05-19,Korona Kielce,Lech Poznań,0,3
+2022-23,39,2023-05-19,Zagłębie Lubin,Stal Mielec,2,0
+2022-23,39,2023-05-20,Górnik Zabrze,Pogoń Szczecin,2,1
+2022-23,39,2023-05-20,Jagiellonia Białystok,Cracovia,1,1
+2022-23,39,2023-05-20,Lechia Gdańsk,Legia Warszawa,1,0
+2022-23,39,2023-05-21,Radomiak Radom,Widzew Łódź,3,1
+2022-23,39,2023-05-21,Wisła Płock,Raków Częstochowa,1,2
+2022-23,39,2023-05-21,Śląsk Wrocław,Miedź Legnica,4,2
+2022-23,39,2023-05-22,Warta Poznań,Piast Gliwice,1,1
+2022-23,40,2023-05-27,Cracovia,Wisła Płock,3,0
+2022-23,40,2023-05-27,Lech Poznań,Jagiellonia Białystok,2,0
+2022-23,40,2023-05-27,Legia Warszawa,Śląsk Wrocław,3,1
+2022-23,40,2023-05-27,Miedź Legnica,Górnik Zabrze,0,0
+2022-23,40,2023-05-27,Piast Gliwice,Lechia Gdańsk,3,0
+2022-23,40,2023-05-27,Pogoń Szczecin,Radomiak Radom,4,0
+2022-23,40,2023-05-27,Raków Częstochowa,Zagłębie Lubin,1,1
+2022-23,40,2023-05-27,Stal Mielec,Warta Poznań,1,0
+2022-23,40,2023-05-27,Widzew Łódź,Korona Kielce,0,3
 2023-24,1,2023-07-21,Legia Warszawa,ŁKS Łódź,3,0
 2023-24,1,2023-07-21,Warta Poznań,Pogoń Szczecin,0,1
 2023-24,1,2023-07-22,Piast Gliwice,Lech Poznań,1,2

@@ -166,7 +166,7 @@ def reliability_png(rel: pd.DataFrame, path: Path) -> None:
     ax.scatter(rel.pred, rel.freq, s=np.sqrt(rel.n) * 6, color="#2a6ebb", zorder=3, edgecolor="white")
     ax.set_xlabel("predicted probability")
     ax.set_ylabel("how often it happened")
-    ax.set_title("Final-position forecasts,\n2024/25 + 2025/26 replayed", loc="left", fontsize=11, fontweight="bold")
+    ax.set_title("Final-position forecasts,\n2021/22–2025/26 replayed", loc="left", fontsize=11, fontweight="bold")
     ax.set_xlim(0, 1)
     ax.set_ylim(0, 1)
     for s in ("top", "right"):

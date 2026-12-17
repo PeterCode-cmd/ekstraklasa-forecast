@@ -3,3 +3,4 @@ __pycache__/
 .pytest_cache/
 data/raw/current_season.json
 build/
+data/raw/football_data_POL.csv

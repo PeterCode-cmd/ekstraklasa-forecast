@@ -4,6 +4,9 @@ Sources
 -------
 * openfootball/europe (CC0)  -> 2023/24 (and 2024/25, used only as a cross-check)
 * Transfermarkt dataset (dcaribou/transfermarkt-datasets, CC0) -> 2024/25, 2025/26
+* football-data.co.uk -> 2018/19 to 2022/23 results, plus closing betting
+  odds for every season (used only as a benchmark, never as a model input;
+  the raw file is downloaded, not committed)
 * current season -> a JSON feed with every team's match history and the
   remaining fixtures (see README for where it comes from); we keep only the
   derived results CSV in the repo.
@@ -59,6 +62,19 @@ _ALIASES = {
     "wieczysta krakow": "Wieczysta Kraków",
     "zaglebie lubin": "Zagłębie Lubin",
     "lks lodz": "ŁKS Łódź",
+    # football-data.co.uk spellings
+    "gornik z.": "Górnik Zabrze",
+    "jagiellonia": "Jagiellonia Białystok",
+    "legia": "Legia Warszawa",
+    "puszcza": "Puszcza Niepołomice",
+    "rakow": "Raków Częstochowa",
+    "termalica b-b.": "Bruk-Bet Termalica",
+    "wisla": "Wisła Kraków",
+    "zaglebie": "Zagłębie Lubin",
+    "legnica": "Miedź Legnica",
+    "leczna": "Górnik Łęczna",
+    "zaglebie sosnowiec": "Zagłębie Sosnowiec",
+    "podbeskidzie": "Podbeskidzie Bielsko-Biała",
 }
 
 SHORT = {
@@ -147,6 +163,53 @@ def load_current(path: Path, season: str = CURRENT_SEASON):
     return played, fx, reference, d.get("generated_at_utc")
 
 
+FOOTBALL_DATA_URL = "https://www.football-data.co.uk/new/POL.csv"
+FD_FIRST_SEASON = "2018-19"
+
+
+def _fd_rounds(dates: pd.Series) -> pd.Series:
+    """football-data has no matchday numbers: a new block starts after a day without games."""
+    d = dates.sort_values()
+    block = (d.diff().dt.days.fillna(0) > 1).cumsum() + 1
+    return block.reindex(dates.index)
+
+
+def load_football_data(path: Path) -> tuple[pd.DataFrame, pd.DataFrame]:
+    """Results (seasons >= FD_FIRST_SEASON) and closing 1X2 odds."""
+    d = pd.read_csv(path, encoding="utf-8-sig")
+    d["season"] = d.Season.str.replace(r"(\d{4})/\d{2}(\d{2})", r"\1-\2", regex=True)
+    d = d[d.season >= FD_FIRST_SEASON].copy()
+    d["date"] = pd.to_datetime(d.Date, dayfirst=True)
+    d["home"] = d.Home.map(canon)
+    d["away"] = d.Away.map(canon)
+    d["round"] = d.groupby("season", group_keys=False).date.apply(_fd_rounds)
+    res = d[["season", "round", "date", "home", "away"]].assign(hg=d.HG.astype(int), ag=d.AG.astype(int))
+    odds = d[["season", "date", "home", "away", "AvgCH", "AvgCD", "AvgCA", "PSCH", "PSCD", "PSCA"]]
+    return res.reset_index(drop=True), odds.reset_index(drop=True)
+
+
+def download_football_data(path: Path = RAW / "football_data_POL.csv") -> Path:
+    import urllib.request
+    req = urllib.request.Request(FOOTBALL_DATA_URL, headers={"User-Agent": "ekstraklasa-forecast"})
+    with urllib.request.urlopen(req, timeout=60) as r:
+        path.write_bytes(r.read())
+    return path
+
+
+def load_odds() -> pd.DataFrame | None:
+    """Closing odds -> de-margined probabilities (market average, and Pinnacle where available)."""
+    path = RAW / "football_data_POL.csv"
+    if not path.exists():
+        return None
+    _, o = load_football_data(path)
+    out = o[["season", "home", "away"]].copy()
+    for tag, cols in [("avg", ["AvgCH", "AvgCD", "AvgCA"]), ("pin", ["PSCH", "PSCD", "PSCA"])]:
+        inv = 1 / o[cols].to_numpy(float)
+        p = inv / inv.sum(1, keepdims=True)
+        out[[f"{tag}_h", f"{tag}_d", f"{tag}_a"]] = p
+    return out
+
+
 # ------------------------------------------------------------- validation
 def table(m: pd.DataFrame) -> pd.DataFrame:
     """Plain league table (points, GD, GF) from a results frame."""
@@ -166,6 +229,8 @@ def check_round_robin(m: pd.DataFrame, fx: pd.DataFrame | None = None) -> None:
     """Every ordered pair (home, away) appears exactly once per season."""
     allm = pd.concat([m, fx]) if fx is not None else m
     for s, g in allm.groupby("season"):
+        if s < "2021-22":        # 2018-20: 37-round split format, 2020/21: 16 clubs
+            continue
         teams = sorted(set(g.home) | set(g.away))
         pairs = g.groupby(["home", "away"]).size()
         n = len(teams)
@@ -187,7 +252,28 @@ def build(current_json: Path | None = None) -> tuple[pd.DataFrame, pd.DataFrame,
         raise ValueError(f"openfootball vs Transfermarkt disagree on {diff.sum()} games 2024/25")
 
     current_json = current_json or (RAW / "current_season.json")
-    report = {"cross_check_2024_25": f"{len(a)} games identical in both sources"}
+    report = {"cross_check_2024_25": f"{len(a)} games identical in openfootball and Transfermarkt"}
+
+    fd_path = RAW / "football_data_POL.csv"
+    if not fd_path.exists():
+        try:
+            download_football_data(fd_path)
+        except Exception as e:  # noqa: BLE001 - offline is fine, we fall back to committed CSV
+            report["football_data"] = f"not downloaded ({e.__class__.__name__})"
+    if fd_path.exists():
+        fd, _ = load_football_data(fd_path)
+        ours = pd.concat([of23, tm]).set_index(["season", "home", "away"])[["hg", "ag"]]
+        theirs = fd.set_index(["season", "home", "away"])[["hg", "ag"]]
+        common = ours.index.intersection(theirs.index)
+        bad = (ours.loc[common] != theirs.loc[common]).any(axis=1)
+        if bad.any():
+            raise ValueError(f"football-data disagrees on {bad.sum()} results: {list(common[bad])[:5]}")
+        report["cross_check_football_data"] = f"{len(common)} games 2023/24-2025/26 identical"
+        old = fd[fd.season < "2023-24"]
+        report["older_seasons"] = old.groupby("season").size().to_dict()
+    else:
+        prev = pd.read_csv(DATA / "matches.csv", parse_dates=["date"])
+        old = prev[prev.season < "2023-24"]
     if current_json.exists():
         cur, fx, ref, generated = load_current(current_json)
         t = table(cur)
@@ -197,6 +283,14 @@ def build(current_json: Path | None = None) -> tuple[pd.DataFrame, pd.DataFrame,
             if bad:
                 raise ValueError(f"{team}: rebuilt table differs from feed {bad}")
         report["current_feed_generated"] = generated
+        if fd_path.exists():
+            fdc = load_football_data(fd_path)[0].query("season == @CURRENT_SEASON").set_index(["home", "away"])[["hg", "ag"]]
+            c2 = cur.set_index(["home", "away"])[["hg", "ag"]]
+            common = c2.index.intersection(fdc.index)
+            bad = (c2.loc[common] != fdc.loc[common]).any(axis=1)
+            if bad.any():
+                raise ValueError(f"feed and football-data disagree on {list(common[bad])}")
+            report["cross_check_current"] = f"{len(common)} games identical in feed and football-data"
         report["current_games"] = len(cur)
     else:  # fall back to the committed CSVs
         prev = pd.read_csv(DATA / "matches.csv", parse_dates=["date"])
@@ -213,7 +307,7 @@ def build(current_json: Path | None = None) -> tuple[pd.DataFrame, pd.DataFrame,
         fx = fx.merge(mr[key], on=key, how="left", indicator=True).query("_merge == 'left_only'").drop(columns="_merge")
         report["manual_results"] = len(mr)
 
-    m = pd.concat([of23, tm, cur], ignore_index=True)
+    m = pd.concat([old, of23, tm, cur], ignore_index=True)
     m = m.sort_values(["date", "home"]).reset_index(drop=True)
     check_round_robin(m[m.season != CURRENT_SEASON])
     check_round_robin(m[m.season == CURRENT_SEASON], fx)

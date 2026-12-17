@@ -4,6 +4,8 @@
    predict that matchday. Score with RPS (lower is better) and log loss. This
    is also how the hyper-parameters are chosen (grid search on 2024/25 and
    2025/26 only; 2026/27 so far is kept as an out-of-sample check).
+   The bar to clear is the betting market: closing odds (de-margined) on the
+   very same games.
 2. Table level: replay past seasons from several points in time, simulate the
    rest of the season and check whether "70%" really happens ~70% of the time
    (reliability of the full position distribution, plus Brier scores for
@@ -19,7 +21,7 @@ import pandas as pd
 from .model import DixonColes, Params, newcomers_for, rps
 from .simulate import SeasonState, simulate
 
-BACKTEST_SEASONS = ["2024-25", "2025-26"]
+BACKTEST_SEASONS = ["2021-22", "2022-23", "2023-24", "2024-25", "2025-26"]
 
 
 def _outcome(df):
@@ -113,6 +115,21 @@ def baselines(m: pd.DataFrame, seasons=BACKTEST_SEASONS) -> pd.DataFrame:
         rows.append(dict(model="Elo", season=season,
                          **score(pd.DataFrame(dict(ph=e[:, 0], pd=e[:, 1], pa=e[:, 2], outcome=o)))))
     return pd.DataFrame(rows)
+
+
+def bookmakers(bt: pd.DataFrame, odds: pd.DataFrame) -> list[dict]:
+    """Model vs closing odds on exactly the same games."""
+    x = bt.merge(odds, on=["season", "home", "away"], how="inner")
+    rows = []
+    for tag, name in [("avg", "Closing odds, market average"), ("pin", "Closing odds, Pinnacle")]:
+        y = x.dropna(subset=[f"{tag}_h"])
+        if len(y) == 0:
+            continue
+        mk = score(pd.DataFrame(dict(ph=y[f"{tag}_h"], pd=y[f"{tag}_d"], pa=y[f"{tag}_a"], outcome=y.outcome)))
+        me = score(y)
+        rows.append(dict(benchmark=name, n=mk["n"], market_rps=mk["rps"], model_rps=me["rps"],
+                         market_logloss=mk["logloss"], model_logloss=me["logloss"]))
+    return rows
 
 
 # --------------------------------------------------------------- table level

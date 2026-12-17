@@ -28,7 +28,7 @@ def cmd_backtest(grid: bool = False):
     out = {"params": cfg["model"]}
     report.OUT.mkdir(exist_ok=True)
     if grid:
-        g = B.grid_search(m, dict(half_life=[90, 180, 365, 730, 1460], prior_sd=[0.1, 0.15, 0.2, 0.3],
+        g = B.grid_search(m, dict(half_life=[180, 365, 730, 1460], prior_sd=[0.1, 0.15, 0.2, 0.3],
                                   promoted=[0.0, 0.1, 0.2]))
         g.round(5).to_csv(report.OUT / "grid_search.csv", index=False)
         print(g.head(10).to_string())
@@ -36,14 +36,27 @@ def cmd_backtest(grid: bool = False):
     oos = B.match_backtest(m, p, seasons=[cfg["season"]])
     base = B.baselines(m)
     base_oos = B.baselines(m, seasons=[cfg["season"]])
-    rows = [dict(model="Dixon-Coles (this repo)", sample="2024/25 + 2025/26", **B.score(bt)),
+    span = "2021/22–2025/26"
+    rows = [dict(model="Dixon-Coles (this repo)", sample=span, **B.score(bt)),
             dict(model="Dixon-Coles (this repo)", sample=f"{cfg['season'][:4]}/{cfg['season'][5:]} so far", **B.score(oos))]
     for name, g in base.groupby("model", sort=False):
-        rows.append(dict(model=name, sample="2024/25 + 2025/26", rps=float((g.rps * g.n).sum() / g.n.sum()),
+        rows.append(dict(model=name, sample=span, rps=float((g.rps * g.n).sum() / g.n.sum()),
                          logloss=float((g.logloss * g.n).sum() / g.n.sum()), n=int(g.n.sum())))
     for r in base_oos.itertuples():
         rows.append(dict(model=r.model, sample=f"{cfg['season'][:4]}/{cfg['season'][5:]} so far", rps=r.rps,
                          logloss=r.logloss, n=r.n))
+    odds = data.load_odds()
+    if odds is not None:
+        out["vs_market"] = [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()}
+                            for r in B.bookmakers(bt, odds)]
+        out["vs_market_current"] = [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()}
+                                    for r in B.bookmakers(oos, odds)]
+        for name, b in [(span, bt), ("current", oos)]:
+            x = b.merge(odds, on=["season", "home", "away"])
+            if len(x):
+                rows.append(dict(model="Closing odds (market average)",
+                                 sample=span if name == span else f"{cfg['season'][:4]}/{cfg['season'][5:]} so far",
+                                 **B.score(x.assign(ph=x.avg_h, pd=x.avg_d, pa=x.avg_a))))
     out["match_level"] = [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()} for r in rows]
 
     tb = B.table_backtest(m, p)
@@ -57,6 +70,7 @@ def cmd_backtest(grid: bool = False):
     (report.OUT / "backtest.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print(pd.DataFrame(rows).round(4).to_string(index=False))
     print(sc)
+    print(json.dumps(out.get("vs_market"), indent=1), json.dumps(out.get("vs_market_current"), indent=1))
 
 
 def cmd_forecast():

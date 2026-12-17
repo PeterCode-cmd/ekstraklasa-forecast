@@ -3,6 +3,6 @@
   "season": "2026-27",
   "europe_league_spots": 4,
   "relegated": 3,
-  "model": {"half_life": 730, "prior_sd": 0.15, "promoted": 0.10},
+  "model": {"half_life": 730, "prior_sd": 0.20, "promoted": 0.10},
   "n_sims": 50000
 }
