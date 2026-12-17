@@ -1,0 +1,145 @@
+season,round,date,home,away
+2026-27,19,2027-01-29,Radomiak Radom,GKS Katowice
+2026-27,19,2027-01-29,Wisła Kraków,Piast Gliwice
+2026-27,19,2027-01-30,Górnik Zabrze,Korona Kielce
+2026-27,19,2027-01-30,Pogoń Szczecin,Cracovia
+2026-27,19,2027-01-30,Zagłębie Lubin,Legia Warszawa
+2026-27,19,2027-01-31,Lech Poznań,Wieczysta Kraków
+2026-27,19,2027-01-31,Raków Częstochowa,Śląsk Wrocław
+2026-27,19,2027-01-31,Widzew Łódź,Wisła Płock
+2026-27,19,2027-02-01,Jagiellonia Białystok,Motor Lublin
+2026-27,20,2027-02-06,Cracovia,Śląsk Wrocław
+2026-27,20,2027-02-06,Górnik Zabrze,Radomiak Radom
+2026-27,20,2027-02-06,Legia Warszawa,Korona Kielce
+2026-27,20,2027-02-06,Motor Lublin,Pogoń Szczecin
+2026-27,20,2027-02-06,Piast Gliwice,Lech Poznań
+2026-27,20,2027-02-06,Widzew Łódź,Jagiellonia Białystok
+2026-27,20,2027-02-06,Wieczysta Kraków,GKS Katowice
+2026-27,20,2027-02-06,Wisła Płock,Wisła Kraków
+2026-27,20,2027-02-06,Zagłębie Lubin,Raków Częstochowa
+2026-27,21,2027-02-13,GKS Katowice,Motor Lublin
+2026-27,21,2027-02-13,Korona Kielce,Widzew Łódź
+2026-27,21,2027-02-13,Lech Poznań,Wisła Płock
+2026-27,21,2027-02-13,Pogoń Szczecin,Jagiellonia Białystok
+2026-27,21,2027-02-13,Radomiak Radom,Legia Warszawa
+2026-27,21,2027-02-13,Raków Częstochowa,Cracovia
+2026-27,21,2027-02-13,Wieczysta Kraków,Piast Gliwice
+2026-27,21,2027-02-13,Wisła Kraków,Górnik Zabrze
+2026-27,21,2027-02-13,Śląsk Wrocław,Zagłębie Lubin
+2026-27,22,2027-02-20,Górnik Zabrze,Raków Częstochowa
+2026-27,22,2027-02-20,Jagiellonia Białystok,Lech Poznań
+2026-27,22,2027-02-20,Legia Warszawa,Piast Gliwice
+2026-27,22,2027-02-20,Motor Lublin,Korona Kielce
+2026-27,22,2027-02-20,Widzew Łódź,Śląsk Wrocław
+2026-27,22,2027-02-20,Wieczysta Kraków,Cracovia
+2026-27,22,2027-02-20,Wisła Kraków,Pogoń Szczecin
+2026-27,22,2027-02-20,Wisła Płock,GKS Katowice
+2026-27,22,2027-02-20,Zagłębie Lubin,Radomiak Radom
+2026-27,23,2027-02-27,Cracovia,Radomiak Radom
+2026-27,23,2027-02-27,GKS Katowice,Górnik Zabrze
+2026-27,23,2027-02-27,Jagiellonia Białystok,Raków Częstochowa
+2026-27,23,2027-02-27,Korona Kielce,Wisła Płock
+2026-27,23,2027-02-27,Lech Poznań,Widzew Łódź
+2026-27,23,2027-02-27,Piast Gliwice,Motor Lublin
+2026-27,23,2027-02-27,Pogoń Szczecin,Zagłębie Lubin
+2026-27,23,2027-02-27,Wieczysta Kraków,Wisła Kraków
+2026-27,23,2027-02-27,Śląsk Wrocław,Legia Warszawa
+2026-27,24,2027-03-06,GKS Katowice,Piast Gliwice
+2026-27,24,2027-03-06,Górnik Zabrze,Cracovia
+2026-27,24,2027-03-06,Legia Warszawa,Motor Lublin
+2026-27,24,2027-03-06,Radomiak Radom,Widzew Łódź
+2026-27,24,2027-03-06,Raków Częstochowa,Lech Poznań
+2026-27,24,2027-03-06,Wisła Kraków,Korona Kielce
+2026-27,24,2027-03-06,Wisła Płock,Pogoń Szczecin
+2026-27,24,2027-03-06,Zagłębie Lubin,Wieczysta Kraków
+2026-27,24,2027-03-06,Śląsk Wrocław,Jagiellonia Białystok
+2026-27,25,2027-03-13,Cracovia,Wisła Płock
+2026-27,25,2027-03-13,GKS Katowice,Zagłębie Lubin
+2026-27,25,2027-03-13,Jagiellonia Białystok,Wisła Kraków
+2026-27,25,2027-03-13,Korona Kielce,Śląsk Wrocław
+2026-27,25,2027-03-13,Lech Poznań,Górnik Zabrze
+2026-27,25,2027-03-13,Motor Lublin,Raków Częstochowa
+2026-27,25,2027-03-13,Piast Gliwice,Radomiak Radom
+2026-27,25,2027-03-13,Widzew Łódź,Legia Warszawa
+2026-27,25,2027-03-13,Wieczysta Kraków,Pogoń Szczecin
+2026-27,26,2027-03-20,Cracovia,GKS Katowice
+2026-27,26,2027-03-20,Górnik Zabrze,Motor Lublin
+2026-27,26,2027-03-20,Legia Warszawa,Jagiellonia Białystok
+2026-27,26,2027-03-20,Pogoń Szczecin,Piast Gliwice
+2026-27,26,2027-03-20,Radomiak Radom,Lech Poznań
+2026-27,26,2027-03-20,Raków Częstochowa,Korona Kielce
+2026-27,26,2027-03-20,Wieczysta Kraków,Widzew Łódź
+2026-27,26,2027-03-20,Wisła Płock,Zagłębie Lubin
+2026-27,26,2027-03-20,Śląsk Wrocław,Wisła Kraków
+2026-27,27,2027-04-03,GKS Katowice,Raków Częstochowa
+2026-27,27,2027-04-03,Górnik Zabrze,Jagiellonia Białystok
+2026-27,27,2027-04-03,Korona Kielce,Pogoń Szczecin
+2026-27,27,2027-04-03,Lech Poznań,Śląsk Wrocław
+2026-27,27,2027-04-03,Motor Lublin,Radomiak Radom
+2026-27,27,2027-04-03,Widzew Łódź,Piast Gliwice
+2026-27,27,2027-04-03,Wisła Kraków,Legia Warszawa
+2026-27,27,2027-04-03,Wisła Płock,Wieczysta Kraków
+2026-27,27,2027-04-03,Zagłębie Lubin,Cracovia
+2026-27,28,2027-04-10,Jagiellonia Białystok,Zagłębie Lubin
+2026-27,28,2027-04-10,Korona Kielce,Lech Poznań
+2026-27,28,2027-04-10,Legia Warszawa,Cracovia
+2026-27,28,2027-04-10,Piast Gliwice,Górnik Zabrze
+2026-27,28,2027-04-10,Pogoń Szczecin,GKS Katowice
+2026-27,28,2027-04-10,Radomiak Radom,Wisła Płock
+2026-27,28,2027-04-10,Raków Częstochowa,Wieczysta Kraków
+2026-27,28,2027-04-10,Wisła Kraków,Widzew Łódź
+2026-27,28,2027-04-10,Śląsk Wrocław,Motor Lublin
+2026-27,29,2027-04-17,Cracovia,Piast Gliwice
+2026-27,29,2027-04-17,GKS Katowice,Korona Kielce
+2026-27,29,2027-04-17,Górnik Zabrze,Widzew Łódź
+2026-27,29,2027-04-17,Lech Poznań,Legia Warszawa
+2026-27,29,2027-04-17,Radomiak Radom,Pogoń Szczecin
+2026-27,29,2027-04-17,Raków Częstochowa,Wisła Kraków
+2026-27,29,2027-04-17,Wieczysta Kraków,Śląsk Wrocław
+2026-27,29,2027-04-17,Wisła Płock,Jagiellonia Białystok
+2026-27,29,2027-04-17,Zagłębie Lubin,Motor Lublin
+2026-27,30,2027-04-23,Jagiellonia Białystok,Wieczysta Kraków
+2026-27,30,2027-04-23,Korona Kielce,Zagłębie Lubin
+2026-27,30,2027-04-23,Legia Warszawa,Górnik Zabrze
+2026-27,30,2027-04-23,Motor Lublin,Cracovia
+2026-27,30,2027-04-23,Piast Gliwice,Wisła Płock
+2026-27,30,2027-04-23,Pogoń Szczecin,Raków Częstochowa
+2026-27,30,2027-04-23,Widzew Łódź,GKS Katowice
+2026-27,30,2027-04-23,Wisła Kraków,Lech Poznań
+2026-27,30,2027-04-23,Śląsk Wrocław,Radomiak Radom
+2026-27,31,2027-05-01,Cracovia,Wisła Kraków
+2026-27,31,2027-05-01,GKS Katowice,Jagiellonia Białystok
+2026-27,31,2027-05-01,Piast Gliwice,Śląsk Wrocław
+2026-27,31,2027-05-01,Pogoń Szczecin,Widzew Łódź
+2026-27,31,2027-05-01,Radomiak Radom,Korona Kielce
+2026-27,31,2027-05-01,Raków Częstochowa,Legia Warszawa
+2026-27,31,2027-05-01,Wieczysta Kraków,Górnik Zabrze
+2026-27,31,2027-05-01,Wisła Płock,Motor Lublin
+2026-27,31,2027-05-01,Zagłębie Lubin,Lech Poznań
+2026-27,32,2027-05-08,Górnik Zabrze,Zagłębie Lubin
+2026-27,32,2027-05-08,Jagiellonia Białystok,Cracovia
+2026-27,32,2027-05-08,Korona Kielce,Piast Gliwice
+2026-27,32,2027-05-08,Lech Poznań,GKS Katowice
+2026-27,32,2027-05-08,Legia Warszawa,Wisła Płock
+2026-27,32,2027-05-08,Motor Lublin,Wieczysta Kraków
+2026-27,32,2027-05-08,Widzew Łódź,Raków Częstochowa
+2026-27,32,2027-05-08,Wisła Kraków,Radomiak Radom
+2026-27,32,2027-05-08,Śląsk Wrocław,Pogoń Szczecin
+2026-27,33,2027-05-15,Cracovia,Korona Kielce
+2026-27,33,2027-05-15,GKS Katowice,Śląsk Wrocław
+2026-27,33,2027-05-15,Motor Lublin,Wisła Kraków
+2026-27,33,2027-05-15,Piast Gliwice,Raków Częstochowa
+2026-27,33,2027-05-15,Pogoń Szczecin,Lech Poznań
+2026-27,33,2027-05-15,Radomiak Radom,Jagiellonia Białystok
+2026-27,33,2027-05-15,Wieczysta Kraków,Legia Warszawa
+2026-27,33,2027-05-15,Wisła Płock,Górnik Zabrze
+2026-27,33,2027-05-15,Zagłębie Lubin,Widzew Łódź
+2026-27,34,2027-05-22,Górnik Zabrze,Pogoń Szczecin
+2026-27,34,2027-05-22,Jagiellonia Białystok,Piast Gliwice
+2026-27,34,2027-05-22,Korona Kielce,Wieczysta Kraków
+2026-27,34,2027-05-22,Lech Poznań,Motor Lublin
+2026-27,34,2027-05-22,Legia Warszawa,GKS Katowice
+2026-27,34,2027-05-22,Raków Częstochowa,Radomiak Radom
+2026-27,34,2027-05-22,Widzew Łódź,Cracovia
+2026-27,34,2027-05-22,Wisła Kraków,Zagłębie Lubin
+2026-27,34,2027-05-22,Śląsk Wrocław,Wisła Płock

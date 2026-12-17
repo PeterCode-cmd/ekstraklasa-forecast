@@ -1,0 +1,8 @@
+{
+  "_note": "2026/27 rules. Poland is 12th in the UEFA association ranking that decides 2027/28 places: 5 clubs = champion, cup winner and league places 2-4; if the cup winner finishes in the top 4, 5th place moves up. Champion and cup winner are guaranteed a European league phase.",
+  "season": "2026-27",
+  "europe_league_spots": 4,
+  "relegated": 3,
+  "model": {"half_life": 730, "prior_sd": 0.15, "promoted": 0.10},
+  "n_sims": 50000
+}

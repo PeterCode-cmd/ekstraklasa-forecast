@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ekstraklasa forecast</title>
+<meta name="description" content="Round-by-round probabilistic forecast of the Ekstraklasa table: title, Europe and relegation chances from 50,000 simulated seasons.">
+<script src="https://cdn.jsdelivr.net/npm/plotly.js-dist-min@2.35.2/plotly.min.js"></script>
+<style>
+:root{--bg:#fbfbf9;--card:#ffffff;--ink:#1f2328;--muted:#6b7280;--line:#e6e6e1;--zebra:#f6f6f3;
+  --good-rgb:31,122,70;--bad-rgb:168,38,31;--accent:#1f7a46;--c1:#2a6ebb;--c2:#e07b2a;--c3:#3a9a5b;--c4:#c23b3b;--c5:#8a5cb8;--faint:#d6d9de}
+@media (prefers-color-scheme:dark){:root{--bg:#141614;--card:#1c1f1c;--ink:#e8eae6;--muted:#9aa19a;--line:#2e332e;--zebra:#202420;
+  --good-rgb:74,190,120;--bad-rgb:235,100,90;--accent:#4abe78;--c1:#6aa6f0;--c2:#f0a060;--c3:#6cc68a;--c4:#ef7a7a;--c5:#b996e6;--faint:#3a403a}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.wrap{max-width:1100px;margin:0 auto;padding:28px 20px 60px}
+header h1{font-size:30px;line-height:1.15;margin:0 0 6px;letter-spacing:-.01em}
+header p{margin:0;color:var(--muted)}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin:22px 0 8px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px}
+.kpi b{display:block;font-size:24px;letter-spacing:-.01em}
+.kpi span{color:var(--muted);font-size:13px}
+section{margin-top:38px}
+h2{font-size:20px;margin:0 0 4px}
+.sub{color:var(--muted);margin:0 0 14px;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px 6px 10px;overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}
+th{font-size:12px;color:var(--muted);font-weight:600;text-align:center;padding:8px 6px;border-bottom:1px solid var(--line);white-space:nowrap;cursor:pointer;user-select:none}
+th.l,td.l{text-align:left}
+td{padding:0;text-align:center;font-size:14px;height:34px;white-space:nowrap}
+tbody tr:nth-child(even){background:var(--zebra)}
+tbody tr.cut td{border-top:1px dashed var(--muted)}
+td .h{display:block;margin:2px;padding:6px 4px;border-radius:5px}
+td.team{padding-left:6px;font-weight:600}
+td.num{padding:0 8px}
+.d{font-size:10px;margin-left:3px;opacity:.85}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+@media(max-width:820px){.grid2{grid-template-columns:1fr}.hide-s{display:none}}
+.plot{height:380px}
+.note{font-size:13px;color:var(--muted);margin-top:8px}
+.method{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:18px 22px}
+.method li{margin:6px 0}
+code{font-size:13px}
+a{color:var(--accent)}
+footer{margin-top:50px;color:var(--muted);font-size:13px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <h1 id="title"></h1>
+  <p id="subtitle"></p>
+</header>
+<div class="kpis" id="kpis"></div>
+
+<section>
+  <h2>Where every club finishes</h2>
+  <p class="sub">Chances from simulating the remaining games. Arrows show the change since the previous round. Click a column header to sort.</p>
+  <div class="card"><table id="tbl"></table></div>
+  <p class="note">Europe 2027/28: champion, Polish Cup winner and places 2–4 (5th place moves up if the cup winner already finished top 4). The champion and the cup winner are guaranteed a European league phase, because Poland finished 12th in the UEFA association ranking.</p>
+</section>
+
+<section class="grid2">
+  <div><h2>Title race</h2><p class="sub">Title chance after each round, replayed with only the information available at the time.</p><div class="card"><div id="race" class="plot"></div></div></div>
+  <div><h2>Relegation fight</h2><p class="sub">Chance of finishing 16th–18th.</p><div class="card"><div id="rel" class="plot"></div></div></div>
+</section>
+
+<section>
+  <h2>Full distribution of final positions</h2>
+  <p class="sub">Each row sums to 100%. The wider the band, the more open a club's season still is.</p>
+  <div class="card"><div id="heat" style="height:560px"></div></div>
+</section>
+
+<section class="grid2">
+  <div><h2>Polish Cup</h2><p class="sub">Chance to lift the cup, which is also a ticket to Europe. Quarter-finals 2–4 March 2027.</p><div class="card"><div id="cup" class="plot"></div></div></div>
+  <div><h2>Team strength</h2><p class="sub">Model ratings: goals scored and conceded vs an average Ekstraklasa team (per game, neutral ground). Up and right is better.</p><div class="card"><div id="str" class="plot"></div></div></div>
+</section>
+
+<section>
+  <h2>Does it work?</h2>
+  <p class="sub">Every number below comes from replaying past seasons with only data available at that moment.</p>
+  <div class="grid2">
+    <div class="card"><table id="bt"></table><p class="note" style="padding:0 10px">RPS (ranked probability score) for home/draw/away; lower is better. Ekstraklasa is one of the least predictable leagues in Europe, so the gaps are small but consistent.</p></div>
+    <div class="card"><div id="calib" class="plot"></div></div>
+  </div>
+</section>
+
+<section>
+  <h2>How it works</h2>
+  <div class="method"><ul>
+    <li><b>Model.</b> A Dixon-Coles Poisson model: every club has an attack and a defence rating, plus a common home advantage and a correction for low scores. Older games count less (half-life of two years) and ratings are pulled towards the league average (towards slightly below average for promoted clubs), which keeps early-season forecasts sane.</li>
+    <li><b>Uncertainty.</b> The model does not know team strength exactly. Each simulated season draws its own ratings from the model's posterior (Laplace approximation), then plays every remaining game.</li>
+    <li><b>Rules.</b> Ties are broken the Ekstraklasa way: head-to-head points, head-to-head goal difference and goals, then overall goal difference. The bottom three go down.</li>
+    <li><b>Cup.</b> The remaining Polish Cup bracket is simulated too (lower-league hosts, extra time, penalties). Clubs from lower leagues are rated by level, with extra uncertainty.</li>
+    <li><b>Tuning.</b> The decay, shrinkage and promoted-club penalty were picked by a grid search on 2024/25 and 2025/26 only. 2026/27 is a true out-of-sample test.</li>
+  </ul>
+  <p class="note">Data: openfootball (2023/24), Transfermarkt open dataset (2024/25–2025/26), a public results feed for 2026/27, all cross-checked against each other and against published tables. Code: <a id="repo" href="https://github.com/PeterCode-cmd/ekstraklasa-forecast">github.com/PeterCode-cmd/ekstraklasa-forecast</a></p>
+  </div>
+</section>
+<footer>Made by Piotr · not affiliated with Ekstraklasa S.A. · probabilities, not predictions.</footer>
+</div>
+
+<script>
+const D = __DATA__;
+const css = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const pct = p => p <= 0 ? "–" : p < 0.001 ? "<0.1%" : p > 0.999 ? ">99.9%" : (100*p).toFixed(1) + "%";
+const short = {"Jagiellonia Białystok":"Jagiellonia","Raków Częstochowa":"Raków","Lech Poznań":"Lech","Legia Warszawa":"Legia","Górnik Zabrze":"Górnik","Pogoń Szczecin":"Pogoń","Zagłębie Lubin":"Zagłębie","Piast Gliwice":"Piast","Korona Kielce":"Korona","Widzew Łódź":"Widzew","Motor Lublin":"Motor","Radomiak Radom":"Radomiak","Śląsk Wrocław":"Śląsk","Wieczysta Kraków":"Wieczysta"};
+const S = t => short[t] || t;
+const season = D.season.replace("-", "/");
+
+document.getElementById("title").textContent = `Ekstraklasa ${season}: who wins, who goes to Europe, who goes down`;
+document.getElementById("subtitle").textContent =
+  `Forecast after round ${D.last_round} · ${D.played} games played, ${D.remaining} to go · ${D.n_sims.toLocaleString("en")} simulated seasons · updated ${D.asof}`;
+
+const T = D.table;
+const leader = [...T].sort((a,b)=>b.p_title-a.p_title)[0];
+const rel = [...T].sort((a,b)=>b.p_relegation-a.p_relegation);
+const close = T.filter(r => r.p_relegation > 0.05 && r.p_relegation < 0.95).length;
+document.getElementById("kpis").innerHTML = [
+  [pct(leader.p_title), `${leader.team} title chance`],
+  [leader.xpts.toFixed(1), `expected final points, ${S(leader.team)}`],
+  [`${S(rel[0].team)} ${pct(rel[0].p_relegation)}`, "most likely to go down"],
+  [String(close), "clubs with a 5–95% relegation chance"],
+].map(([b,s]) => `<div class="kpi"><b>${b}</b><span>${s}</span></div>`).join("");
+
+// ---------- table
+const cols = [
+  {k:"pts_now", n:"Pts", num:true}, {k:"xpts", n:"xPts", num:true, f:v=>v.toFixed(1)},
+  {k:"p_title", n:"Champion", d:"d_p_title"}, {k:"p_top2", n:"Top 2", cls:"hide-s"},
+  {k:"p_top4", n:"Top 4", d:"d_p_top4"}, {k:"p_europe", n:"Europe"},
+  {k:"p_league_phase", n:"League phase", cls:"hide-s"}, {k:"p_relegation", n:"Relegated", d:"d_p_relegation", bad:true},
+];
+let sortKey = null, sortDir = -1;
+function heat(p, bad){
+  const a = p <= 0 ? 0 : 0.08 + 0.85*Math.pow(Math.min(p,1), 0.6);
+  const rgb = css(bad ? "--bad-rgb" : "--good-rgb");
+  const ink = a > 0.55 ? "#fff" : "inherit";
+  return `background:rgba(${rgb},${a.toFixed(3)});color:${ink}`;
+}
+function arrow(d, bad){
+  if (d === undefined || Math.abs(d) < 0.005) return "";
+  const up = d > 0;
+  return `<span class="d" title="${(up?"+":"")+(100*d).toFixed(1)} pp vs previous round">${up?"▲":"▼"}</span>`;
+}
+function drawTable(){
+  let rows = T.map((r,i)=>({...r, rank:i+1}));
+  if (sortKey) rows.sort((a,b)=> sortDir*((a[sortKey]>b[sortKey])-(a[sortKey]<b[sortKey])));
+  const head = `<thead><tr><th>#</th><th class="l">Club</th>${cols.map(c=>`<th class="${c.cls||""}" data-k="${c.k}">${c.n}</th>`).join("")}</tr></thead>`;
+  const body = rows.map(r => {
+    const cut = !sortKey && (r.rank === 5 || r.rank === T.length - 2) ? ' class="cut"' : "";
+    return `<tr${cut}><td>${r.rank}</td><td class="l team">${r.team}</td>` + cols.map(c => {
+      if (c.num) return `<td class="num ${c.cls||""}">${c.f ? c.f(r[c.k]) : r[c.k]}</td>`;
+      return `<td class="${c.cls||""}"><span class="h" style="${heat(r[c.k], c.bad)}">${pct(r[c.k])}${arrow(r[c.d], c.bad)}</span></td>`;
+    }).join("") + "</tr>";
+  }).join("");
+  const el = document.getElementById("tbl");
+  el.innerHTML = head + "<tbody>" + body + "</tbody>";
+  el.querySelectorAll("th[data-k]").forEach(th => th.onclick = () => {
+    const k = th.dataset.k; if (sortKey === k) sortDir = -sortDir; else { sortKey = k; sortDir = -1; } drawTable();
+  });
+}
+drawTable();
+
+// ---------- charts
+const base = () => ({paper_bgcolor:"rgba(0,0,0,0)", plot_bgcolor:"rgba(0,0,0,0)",
+  font:{family:"system-ui, sans-serif", color:css("--ink"), size:12}, margin:{l:48,r:96,t:10,b:40},
+  xaxis:{gridcolor:css("--line"), zeroline:false, title:{text:"after round"}},
+  yaxis:{gridcolor:css("--line"), zeroline:false, tickformat:".0%", range:[0,1]},
+  showlegend:false, hovermode:"x unified"});
+const cfg = {displayModeBar:false, responsive:true};
+const palette = ["--c1","--c2","--c3","--c4","--c5"].map(css);
+
+function race(div, key, n){
+  const teams = [...new Set(D.history.map(h=>h.team))];
+  const lastR = Math.max(...D.history.map(h=>h.after_round));
+  const last = Object.fromEntries(D.history.filter(h=>h.after_round===lastR).map(h=>[h.team,h[key]]));
+  const top = teams.sort((a,b)=>last[b]-last[a]).slice(0,n);
+  const traces = teams.filter(t=>!top.includes(t)).map(t => {
+    const h = D.history.filter(x=>x.team===t);
+    return {x:h.map(x=>x.after_round), y:h.map(x=>x[key]), mode:"lines", line:{color:css("--faint"), width:1}, name:S(t), hovertemplate:"%{y:.1%}"};
+  });
+  const ann = [];
+  top.forEach((t,i)=>{
+    const h = D.history.filter(x=>x.team===t);
+    traces.push({x:h.map(x=>x.after_round), y:h.map(x=>x[key]), mode:"lines", line:{color:palette[i], width:2.5}, name:S(t), hovertemplate:"%{y:.1%}"});
+    ann.push({x:lastR, y:last[t], xanchor:"left", text:` ${S(t)} ${(100*last[t]).toFixed(0)}%`, showarrow:false, font:{color:palette[i], size:12}});
+  });
+  const L = base(); L.annotations = ann;
+  Plotly.newPlot(div, traces, L, cfg);
+}
+race("race", "p_title", 4);
+race("rel", "p_relegation", 5);
+
+// heatmap
+(() => {
+  const teams = T.map(r=>r.team);
+  const z = teams.map(t => D.positions[t]);
+  const n = teams.length;
+  const L = base(); L.margin = {l:130,r:20,t:10,b:40}; L.hovermode = "closest";
+  L.xaxis = {title:{text:"final position"}, tickvals:[...Array(n).keys()].map(i=>i+1), gridcolor:"rgba(0,0,0,0)"};
+  L.yaxis = {autorange:"reversed", gridcolor:"rgba(0,0,0,0)"};
+  const g = css("--good-rgb");
+  Plotly.newPlot("heat", [{type:"heatmap", z, x:[...Array(n).keys()].map(i=>i+1), y:teams.map(S),
+    colorscale:[[0,`rgba(${g},0)`],[0.02,`rgba(${g},0.12)`],[0.25,`rgba(${g},0.55)`],[1,`rgba(${g},1)`]],
+    zmin:0, zmax:Math.max(...z.flat()), showscale:false, xgap:2, ygap:2,
+    hovertemplate:"%{y}: %{x}. place %{z:.1%}<extra></extra>",
+    text:z.map(r=>r.map(v=> v>=0.05 ? Math.round(100*v)+"" : "")), texttemplate:"%{text}", textfont:{size:10}}], L, cfg);
+})();
+
+// cup
+(() => {
+  const c = [...D.cup].sort((a,b)=>a.p_cup-b.p_cup);
+  const league = new Set(T.map(r=>r.team));
+  const L = base(); L.margin = {l:150,r:50,t:10,b:40}; L.hovermode="closest";
+  L.xaxis = {tickformat:".0%", gridcolor:css("--line"), title:{text:"chance to win the cup"}}; L.yaxis = {};
+  Plotly.newPlot("cup", [{type:"bar", orientation:"h", y:c.map(r=>r.team), x:c.map(r=>r.p_cup),
+    marker:{color:c.map(r=> league.has(r.team) ? css("--c1") : css("--c2"))},
+    text:c.map(r=>pct(r.p_cup)), textposition:"outside", cliponaxis:false, hovertemplate:"%{y}: %{x:.1%}<extra></extra>"}], L, cfg);
+})();
+
+// strength
+(() => {
+  const r = D.ratings;
+  const base0 = 1.35;
+  const L = base(); L.margin = {l:56,r:20,t:10,b:46}; L.hovermode="closest";
+  L.xaxis = {title:{text:"attack: goals scored vs average"}, gridcolor:css("--line"), zeroline:true, zerolinecolor:css("--muted")};
+  L.yaxis = {title:{text:"defence: goals conceded vs average"}, gridcolor:css("--line"), zeroline:true, zerolinecolor:css("--muted"), autorange:"reversed"};
+  const x = r.map(t=>base0*(Math.exp(t.att)-1)), y = r.map(t=>base0*(Math.exp(t.dfn)-1));
+  Plotly.newPlot("str", [{type:"scatter", mode:"markers+text", x, y, text:r.map(t=>S(t.team)), textposition:"top center",
+    textfont:{size:10, color:css("--muted")}, marker:{size:9, color:css("--c1"), line:{color:css("--card"), width:1}},
+    hovertemplate:"%{text}<br>attack %{x:+.2f} / defence %{y:+.2f} goals per game<extra></extra>"}], L, cfg);
+})();
+
+// backtest
+(() => {
+  const rows = D.backtest.match_level;
+  document.getElementById("bt").innerHTML = "<thead><tr><th class='l'>Model</th><th class='l'>Games</th><th>RPS</th><th>Log loss</th></tr></thead><tbody>" +
+    rows.map(r => `<tr><td class="l team">${r.model}</td><td class="l" style="padding-right:8px">${r.sample} (${r.n})</td><td class="num">${r.rps.toFixed(4)}</td><td class="num">${r.logloss.toFixed(3)}</td></tr>`).join("") + "</tbody>";
+  const rel = D.backtest.reliability;
+  const L = base(); L.margin = {l:56,r:20,t:10,b:46}; L.hovermode = "closest";
+  L.xaxis = {title:{text:"forecast chance of finishing in a given place"}, tickformat:".0%", range:[0,1], gridcolor:css("--line")};
+  L.yaxis = {title:{text:"how often it happened"}, tickformat:".0%", range:[0,1], gridcolor:css("--line")};
+  Plotly.newPlot("calib", [
+    {x:[0,1], y:[0,1], mode:"lines", line:{color:css("--muted"), dash:"dot", width:1}, hoverinfo:"skip"},
+    {x:rel.map(r=>r.pred), y:rel.map(r=>r.freq), mode:"markers", marker:{size:rel.map(r=>6+Math.sqrt(r.n)/2), color:css("--c1"), line:{color:css("--card"), width:1}},
+     hovertemplate:"forecast %{x:.1%} → happened %{y:.1%}<extra></extra>"}], L, cfg);
+})();
+</script>
+</body>
+</html>

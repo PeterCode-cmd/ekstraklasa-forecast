@@ -1,0 +1,613 @@
+game_id,season,round,date,home_club_name,away_club_name,home_club_goals,away_club_goals
+4355892,2024,1. Matchday,2024-07-19,Jagiellonia Bialystok,Puszcza Niepolomice,2,0
+4355898,2024,1. Matchday,2024-07-19,Slask Wroclaw,Lechia Gdansk,1,1
+4355891,2024,1. Matchday,2024-07-20,GKS GieKSa Katowice Spółka Akcyjna,Radomiak Radom,1,2
+4355894,2024,1. Matchday,2024-07-20,Legia Warszawa,Zaglebie Lubin,2,0
+4355896,2024,1. Matchday,2024-07-20,Pogon Szczecin,Korona Kielce,3,0
+4355890,2024,1. Matchday,2024-07-21,Cracovia,Piast Gliwice,1,1
+4355893,2024,1. Matchday,2024-07-21,Lech Poznan,Górnik Zabrze,2,0
+4355895,2024,1. Matchday,2024-07-21,Motor Lublin Spółka Akcyjna,Raków Częstochowa,0,2
+4355897,2024,1. Matchday,2024-07-22,Stal Mielec,Widzew Lodz,1,1
+4355901,2024,2. Matchday,2024-07-26,Lechia Gdansk,Motor Lublin Spółka Akcyjna,0,2
+4355903,2024,2. Matchday,2024-07-26,Puszcza Niepolomice,Górnik Zabrze,2,2
+4355904,2024,2. Matchday,2024-07-27,Radomiak Radom,Jagiellonia Bialystok,2,3
+4355906,2024,2. Matchday,2024-07-27,Stal Mielec,GKS GieKSa Katowice Spółka Akcyjna,0,1
+4355907,2024,2. Matchday,2024-07-27,Widzew Lodz,Lech Poznan,2,1
+4355899,2024,2. Matchday,2024-07-28,Zaglebie Lubin,Pogon Szczecin,2,2
+4355900,2024,2. Matchday,2024-07-28,Korona Kielce,Legia Warszawa,0,1
+4355902,2024,2. Matchday,2024-07-28,Piast Gliwice,Slask Wroclaw,2,0
+4355905,2024,2. Matchday,2024-07-29,Raków Częstochowa,Cracovia,0,1
+4355910,2024,3. Matchday,2024-08-02,Górnik Zabrze,Pogon Szczecin,1,0
+4355912,2024,3. Matchday,2024-08-02,Zaglebie Lubin,Puszcza Niepolomice,1,0
+4355909,2024,3. Matchday,2024-08-03,GKS GieKSa Katowice Spółka Akcyjna,Raków Częstochowa,0,1
+4355911,2024,3. Matchday,2024-08-03,Jagiellonia Bialystok,Stal Mielec,2,0
+4355913,2024,3. Matchday,2024-08-03,Lech Poznan,Lechia Gdansk,3,1
+4355914,2024,3. Matchday,2024-08-04,Legia Warszawa,Piast Gliwice,1,2
+4355915,2024,3. Matchday,2024-08-04,Motor Lublin Spółka Akcyjna,Korona Kielce,1,1
+4355908,2024,3. Matchday,2024-08-05,Cracovia,Widzew Lodz,1,3
+4355923,2024,4. Matchday,2024-08-09,Radomiak Radom,Górnik Zabrze,1,2
+4355924,2024,4. Matchday,2024-08-09,Raków Częstochowa,Lech Poznan,0,0
+4355917,2024,4. Matchday,2024-08-10,Korona Kielce,Cracovia,0,2
+4355921,2024,4. Matchday,2024-08-10,Pogon Szczecin,Stal Mielec,1,0
+4355918,2024,4. Matchday,2024-08-11,Lechia Gdansk,Zaglebie Lubin,1,1
+4355922,2024,4. Matchday,2024-08-11,Puszcza Niepolomice,Legia Warszawa,2,2
+4355925,2024,4. Matchday,2024-08-11,Widzew Lodz,Slask Wroclaw,0,0
+4355920,2024,4. Matchday,2024-08-12,Piast Gliwice,GKS GieKSa Katowice Spółka Akcyjna,2,2
+4355926,2024,5. Matchday,2024-08-16,GKS GieKSa Katowice Spółka Akcyjna,Motor Lublin Spółka Akcyjna,0,0
+4355932,2024,5. Matchday,2024-08-16,Puszcza Niepolomice,Lechia Gdansk,4,1
+4355928,2024,5. Matchday,2024-08-17,Jagiellonia Bialystok,Cracovia,2,4
+4355929,2024,5. Matchday,2024-08-17,Zaglebie Lubin,Lech Poznan,0,1
+4355931,2024,5. Matchday,2024-08-17,Pogon Szczecin,Widzew Lodz,2,0
+4355927,2024,5. Matchday,2024-08-18,Górnik Zabrze,Raków Częstochowa,0,0
+4355930,2024,5. Matchday,2024-08-18,Legia Warszawa,Radomiak Radom,4,1
+4355934,2024,5. Matchday,2024-08-18,Slask Wroclaw,Korona Kielce,1,1
+4355933,2024,5. Matchday,2024-08-19,Stal Mielec,Piast Gliwice,2,0
+4360346,2024,6. Matchday,2024-08-23,Lechia Gdansk,Raków Częstochowa,1,2
+4360350,2024,6. Matchday,2024-08-23,Widzew Lodz,Radomiak Radom,3,2
+4360342,2024,6. Matchday,2024-08-24,Cracovia,Górnik Zabrze,3,2
+4360347,2024,6. Matchday,2024-08-24,Motor Lublin Spółka Akcyjna,Puszcza Niepolomice,0,0
+4360348,2024,6. Matchday,2024-08-24,Piast Gliwice,Zaglebie Lubin,1,0
+4360343,2024,6. Matchday,2024-08-25,GKS GieKSa Katowice Spółka Akcyjna,Jagiellonia Bialystok,3,1
+4360345,2024,6. Matchday,2024-08-25,Lech Poznan,Pogon Szczecin,2,0
+4360349,2024,6. Matchday,2024-08-25,Slask Wroclaw,Legia Warszawa,1,1
+4360344,2024,6. Matchday,2024-08-26,Korona Kielce,Stal Mielec,2,1
+4360357,2024,7. Matchday,2024-08-30,Raków Częstochowa,Piast Gliwice,0,1
+4360358,2024,7. Matchday,2024-08-30,Stal Mielec,Lech Poznan,0,2
+4360355,2024,7. Matchday,2024-08-31,Puszcza Niepolomice,Korona Kielce,0,0
+4360356,2024,7. Matchday,2024-08-31,Radomiak Radom,Cracovia,2,1
+4360359,2024,7. Matchday,2024-08-31,Zaglebie Lubin,GKS GieKSa Katowice Spółka Akcyjna,1,0
+4360351,2024,7. Matchday,2024-09-01,Górnik Zabrze,Lechia Gdansk,2,3
+4360352,2024,7. Matchday,2024-09-01,Jagiellonia Bialystok,Widzew Lodz,1,0
+4360353,2024,7. Matchday,2024-09-01,Legia Warszawa,Motor Lublin Spółka Akcyjna,5,2
+4360354,2024,7. Matchday,2024-09-01,Pogon Szczecin,Slask Wroclaw,5,3
+4360361,2024,8. Matchday,2024-09-13,GKS GieKSa Katowice Spółka Akcyjna,Widzew Lodz,2,2
+4360366,2024,8. Matchday,2024-09-13,Motor Lublin Spółka Akcyjna,Górnik Zabrze,1,0
+4360360,2024,8. Matchday,2024-09-14,Cracovia,Pogon Szczecin,2,1
+4360363,2024,8. Matchday,2024-09-14,Lech Poznan,Jagiellonia Bialystok,5,0
+4360364,2024,8. Matchday,2024-09-14,Lechia Gdansk,Radomiak Radom,1,0
+4360362,2024,8. Matchday,2024-09-15,Korona Kielce,Zaglebie Lubin,2,0
+4360365,2024,8. Matchday,2024-09-15,Legia Warszawa,Raków Częstochowa,0,1
+4360367,2024,8. Matchday,2024-09-15,Piast Gliwice,Puszcza Niepolomice,1,1
+4360372,2024,9. Matchday,2024-09-20,Pogon Szczecin,Legia Warszawa,1,0
+4360374,2024,9. Matchday,2024-09-20,Radomiak Radom,Korona Kielce,4,0
+4360369,2024,9. Matchday,2024-09-21,Górnik Zabrze,GKS GieKSa Katowice Spółka Akcyjna,3,0
+4360370,2024,9. Matchday,2024-09-21,Jagiellonia Bialystok,Lechia Gdansk,3,2
+4360373,2024,9. Matchday,2024-09-21,Puszcza Niepolomice,Cracovia,1,2
+4360377,2024,9. Matchday,2024-09-21,Widzew Lodz,Piast Gliwice,1,0
+4360371,2024,9. Matchday,2024-09-22,Lech Poznan,Slask Wroclaw,1,0
+4360375,2024,9. Matchday,2024-09-22,Raków Częstochowa,Zaglebie Lubin,5,1
+4360376,2024,9. Matchday,2024-09-22,Stal Mielec,Motor Lublin Spółka Akcyjna,1,0
+4355919,2024,4. Matchday,2024-09-25,Motor Lublin Spółka Akcyjna,Jagiellonia Bialystok,0,2
+4360379,2024,10. Matchday,2024-09-27,GKS GieKSa Katowice Spółka Akcyjna,Pogon Szczecin,3,1
+4360381,2024,10. Matchday,2024-09-27,Lechia Gdansk,Widzew Lodz,1,1
+4360382,2024,10. Matchday,2024-09-28,Legia Warszawa,Górnik Zabrze,1,1
+4360383,2024,10. Matchday,2024-09-28,Motor Lublin Spółka Akcyjna,Slask Wroclaw,2,1
+4360385,2024,10. Matchday,2024-09-28,Raków Częstochowa,Puszcza Niepolomice,2,0
+4360380,2024,10. Matchday,2024-09-29,Korona Kielce,Lech Poznan,2,3
+4360384,2024,10. Matchday,2024-09-29,Piast Gliwice,Jagiellonia Bialystok,0,1
+4360386,2024,10. Matchday,2024-09-29,Zaglebie Lubin,Radomiak Radom,1,0
+4360378,2024,10. Matchday,2024-09-30,Cracovia,Stal Mielec,1,1
+4360796,2024,11. Matchday,2024-10-04,Puszcza Niepolomice,GKS GieKSa Katowice Spółka Akcyjna,0,6
+4360800,2024,11. Matchday,2024-10-04,Widzew Lodz,Korona Kielce,0,1
+4360792,2024,11. Matchday,2024-10-05,Górnik Zabrze,Zaglebie Lubin,0,1
+4360794,2024,11. Matchday,2024-10-05,Lech Poznan,Motor Lublin Spółka Akcyjna,1,2
+4360797,2024,11. Matchday,2024-10-05,Radomiak Radom,Raków Częstochowa,0,2
+4360798,2024,11. Matchday,2024-10-05,Stal Mielec,Lechia Gdansk,2,1
+4360793,2024,11. Matchday,2024-10-06,Jagiellonia Bialystok,Legia Warszawa,1,1
+4360795,2024,11. Matchday,2024-10-06,Pogon Szczecin,Piast Gliwice,1,0
+4360799,2024,11. Matchday,2024-10-06,Slask Wroclaw,Cracovia,2,4
+4360815,2024,12. Matchday,2024-10-18,Korona Kielce,Piast Gliwice,0,2
+4360816,2024,12. Matchday,2024-10-18,Lechia Gdansk,Legia Warszawa,0,2
+4360812,2024,12. Matchday,2024-10-19,Cracovia,Lech Poznan,0,2
+4360817,2024,12. Matchday,2024-10-19,Motor Lublin Spółka Akcyjna,Widzew Lodz,3,4
+4360820,2024,12. Matchday,2024-10-19,Zaglebie Lubin,Jagiellonia Bialystok,1,3
+4360813,2024,12. Matchday,2024-10-20,GKS GieKSa Katowice Spółka Akcyjna,Slask Wroclaw,0,0
+4360814,2024,12. Matchday,2024-10-20,Górnik Zabrze,Stal Mielec,3,1
+4360819,2024,12. Matchday,2024-10-20,Raków Częstochowa,Pogon Szczecin,1,0
+4360818,2024,12. Matchday,2024-10-21,Radomiak Radom,Puszcza Niepolomice,2,0
+4360368,2024,8. Matchday,2024-10-23,Slask Wroclaw,Stal Mielec,2,1
+4360825,2024,13. Matchday,2024-10-25,Piast Gliwice,Lechia Gdansk,3,3
+4360826,2024,13. Matchday,2024-10-25,Pogon Szczecin,Puszcza Niepolomice,2,1
+4360821,2024,13. Matchday,2024-10-26,Cracovia,Motor Lublin Spółka Akcyjna,6,2
+4360823,2024,13. Matchday,2024-10-26,Lech Poznan,Radomiak Radom,2,1
+4360828,2024,13. Matchday,2024-10-26,Slask Wroclaw,Raków Częstochowa,0,0
+4360822,2024,13. Matchday,2024-10-27,Jagiellonia Bialystok,Korona Kielce,3,1
+4360824,2024,13. Matchday,2024-10-27,Legia Warszawa,GKS GieKSa Katowice Spółka Akcyjna,4,1
+4360827,2024,13. Matchday,2024-10-27,Stal Mielec,Zaglebie Lubin,2,2
+4360829,2024,13. Matchday,2024-10-27,Widzew Lodz,Górnik Zabrze,0,2
+4360889,2024,14. Matchday,2024-11-02,Motor Lublin Spółka Akcyjna,Pogon Szczecin,4,2
+4360890,2024,14. Matchday,2024-11-02,Puszcza Niepolomice,Lech Poznan,2,0
+4360892,2024,14. Matchday,2024-11-02,Raków Częstochowa,Stal Mielec,1,0
+4360886,2024,14. Matchday,2024-11-03,Górnik Zabrze,Jagiellonia Bialystok,0,2
+4360887,2024,14. Matchday,2024-11-03,Lechia Gdansk,Cracovia,1,2
+4360888,2024,14. Matchday,2024-11-03,Legia Warszawa,Widzew Lodz,2,1
+4360891,2024,14. Matchday,2024-11-03,Radomiak Radom,Piast Gliwice,1,1
+4360885,2024,14. Matchday,2024-11-04,GKS GieKSa Katowice Spółka Akcyjna,Korona Kielce,1,2
+4360893,2024,14. Matchday,2024-11-04,Zaglebie Lubin,Slask Wroclaw,3,0
+4360909,2024,15. Matchday,2024-11-08,Piast Gliwice,Motor Lublin Spółka Akcyjna,2,3
+4360910,2024,15. Matchday,2024-11-08,Pogon Szczecin,Radomiak Radom,0,1
+4360905,2024,15. Matchday,2024-11-09,Cracovia,GKS GieKSa Katowice Spółka Akcyjna,3,4
+4360907,2024,15. Matchday,2024-11-09,Korona Kielce,Lechia Gdansk,0,0
+4360912,2024,15. Matchday,2024-11-09,Slask Wroclaw,Górnik Zabrze,0,1
+4360913,2024,15. Matchday,2024-11-09,Widzew Lodz,Zaglebie Lubin,2,0
+4360906,2024,15. Matchday,2024-11-10,Jagiellonia Bialystok,Raków Częstochowa,2,2
+4360908,2024,15. Matchday,2024-11-10,Lech Poznan,Legia Warszawa,5,2
+4360911,2024,15. Matchday,2024-11-10,Stal Mielec,Puszcza Niepolomice,2,0
+4361217,2024,16. Matchday,2024-11-22,Jagiellonia Bialystok,Slask Wroclaw,2,2
+4361224,2024,16. Matchday,2024-11-22,Zaglebie Lubin,Motor Lublin Spółka Akcyjna,1,2
+4361218,2024,16. Matchday,2024-11-23,Lech Poznan,GKS GieKSa Katowice Spółka Akcyjna,2,0
+4361219,2024,16. Matchday,2024-11-23,Lechia Gdansk,Pogon Szczecin,0,3
+4361220,2024,16. Matchday,2024-11-23,Legia Warszawa,Cracovia,3,2
+4361216,2024,16. Matchday,2024-11-24,Górnik Zabrze,Piast Gliwice,1,0
+4361222,2024,16. Matchday,2024-11-24,Radomiak Radom,Stal Mielec,1,2
+4361223,2024,16. Matchday,2024-11-24,Raków Częstochowa,Korona Kielce,1,1
+4361221,2024,16. Matchday,2024-11-25,Puszcza Niepolomice,Widzew Lodz,2,0
+4361225,2024,17. Matchday,2024-11-29,Cracovia,Zaglebie Lubin,1,1
+4361229,2024,17. Matchday,2024-11-29,Piast Gliwice,Lech Poznan,0,0
+4361226,2024,17. Matchday,2024-11-30,GKS GieKSa Katowice Spółka Akcyjna,Lechia Gdansk,2,0
+4361232,2024,17. Matchday,2024-11-30,Slask Wroclaw,Puszcza Niepolomice,0,1
+4361233,2024,17. Matchday,2024-11-30,Widzew Lodz,Raków Częstochowa,2,3
+4361227,2024,17. Matchday,2024-12-01,Korona Kielce,Górnik Zabrze,2,4
+4361230,2024,17. Matchday,2024-12-01,Pogon Szczecin,Jagiellonia Bialystok,1,1
+4361231,2024,17. Matchday,2024-12-01,Stal Mielec,Legia Warszawa,2,2
+4361228,2024,17. Matchday,2024-12-02,Motor Lublin Spółka Akcyjna,Radomiak Radom,1,0
+4361234,2024,18. Matchday,2024-12-06,Górnik Zabrze,Lech Poznan,2,1
+4361239,2024,18. Matchday,2024-12-06,Radomiak Radom,GKS GieKSa Katowice Spółka Akcyjna,1,1
+4361236,2024,18. Matchday,2024-12-07,Lechia Gdansk,Slask Wroclaw,1,0
+4361240,2024,18. Matchday,2024-12-07,Raków Częstochowa,Motor Lublin Spółka Akcyjna,2,2
+4361241,2024,18. Matchday,2024-12-07,Widzew Lodz,Stal Mielec,2,1
+4361237,2024,18. Matchday,2024-12-08,Piast Gliwice,Cracovia,0,0
+4361238,2024,18. Matchday,2024-12-08,Puszcza Niepolomice,Jagiellonia Bialystok,1,1
+4361242,2024,18. Matchday,2024-12-08,Zaglebie Lubin,Legia Warszawa,0,3
+4361235,2024,18. Matchday,2024-12-09,Korona Kielce,Pogon Szczecin,0,0
+4355916,2024,3. Matchday,2024-12-14,Slask Wroclaw,Radomiak Radom,1,2
+4361244,2024,19. Matchday,2025-01-31,GKS GieKSa Katowice Spółka Akcyjna,Stal Mielec,1,0
+4361247,2024,19. Matchday,2025-01-31,Lech Poznan,Widzew Lodz,4,1
+4361243,2024,19. Matchday,2025-02-01,Cracovia,Raków Częstochowa,0,0
+4361249,2024,19. Matchday,2025-02-01,Motor Lublin Spółka Akcyjna,Lechia Gdansk,1,1
+4361250,2024,19. Matchday,2025-02-01,Pogon Szczecin,Zaglebie Lubin,1,0
+4361245,2024,19. Matchday,2025-02-02,Górnik Zabrze,Puszcza Niepolomice,1,1
+4361246,2024,19. Matchday,2025-02-02,Jagiellonia Bialystok,Radomiak Radom,5,0
+4361248,2024,19. Matchday,2025-02-02,Legia Warszawa,Korona Kielce,1,1
+4361251,2024,19. Matchday,2025-02-03,Slask Wroclaw,Piast Gliwice,1,3
+4361255,2024,20. Matchday,2025-02-07,Pogon Szczecin,Górnik Zabrze,3,0
+4361259,2024,20. Matchday,2025-02-07,Stal Mielec,Jagiellonia Bialystok,2,1
+4361254,2024,20. Matchday,2025-02-08,Piast Gliwice,Legia Warszawa,1,0
+4361257,2024,20. Matchday,2025-02-08,Radomiak Radom,Slask Wroclaw,1,1
+4361258,2024,20. Matchday,2025-02-08,Raków Częstochowa,GKS GieKSa Katowice Spółka Akcyjna,1,2
+4361252,2024,20. Matchday,2025-02-09,Korona Kielce,Motor Lublin Spółka Akcyjna,1,0
+4361253,2024,20. Matchday,2025-02-09,Lechia Gdansk,Lech Poznan,1,0
+4361260,2024,20. Matchday,2025-02-09,Widzew Lodz,Cracovia,1,1
+4361256,2024,20. Matchday,2025-02-10,Puszcza Niepolomice,Zaglebie Lubin,1,2
+4361281,2024,21. Matchday,2025-02-14,Cracovia,Korona Kielce,1,1
+4361285,2024,21. Matchday,2025-02-14,Lech Poznan,Raków Częstochowa,0,1
+4361283,2024,21. Matchday,2025-02-15,Górnik Zabrze,Radomiak Radom,3,2
+4361286,2024,21. Matchday,2025-02-15,Legia Warszawa,Puszcza Niepolomice,2,0
+4361288,2024,21. Matchday,2025-02-15,Slask Wroclaw,Widzew Lodz,3,0
+4361282,2024,21. Matchday,2025-02-16,GKS GieKSa Katowice Spółka Akcyjna,Piast Gliwice,0,0
+4361284,2024,21. Matchday,2025-02-16,Jagiellonia Bialystok,Motor Lublin Spółka Akcyjna,3,0
+4361287,2024,21. Matchday,2025-02-16,Stal Mielec,Pogon Szczecin,1,2
+4361289,2024,21. Matchday,2025-02-17,Zaglebie Lubin,Lechia Gdansk,1,3
+4361305,2024,22. Matchday,2025-02-21,Piast Gliwice,Stal Mielec,2,2
+4361307,2024,22. Matchday,2025-02-21,Raków Częstochowa,Górnik Zabrze,1,0
+4361301,2024,22. Matchday,2025-02-22,Korona Kielce,Slask Wroclaw,2,0
+4361306,2024,22. Matchday,2025-02-22,Radomiak Radom,Legia Warszawa,3,1
+4361308,2024,22. Matchday,2025-02-22,Widzew Lodz,Pogon Szczecin,0,4
+4361300,2024,22. Matchday,2025-02-23,Cracovia,Jagiellonia Bialystok,2,2
+4361302,2024,22. Matchday,2025-02-23,Lech Poznan,Zaglebie Lubin,3,1
+4361303,2024,22. Matchday,2025-02-23,Lechia Gdansk,Puszcza Niepolomice,0,2
+4361304,2024,22. Matchday,2025-02-24,Motor Lublin Spółka Akcyjna,GKS GieKSa Katowice Spółka Akcyjna,3,2
+4361309,2024,23. Matchday,2025-02-28,Górnik Zabrze,Cracovia,0,1
+4361314,2024,23. Matchday,2025-02-28,Radomiak Radom,Widzew Lodz,1,1
+4361312,2024,23. Matchday,2025-03-01,Pogon Szczecin,Lech Poznan,0,3
+4361316,2024,23. Matchday,2025-03-01,Stal Mielec,Korona Kielce,0,1
+4361317,2024,23. Matchday,2025-03-01,Zaglebie Lubin,Piast Gliwice,0,1
+4361310,2024,23. Matchday,2025-03-02,Jagiellonia Bialystok,GKS GieKSa Katowice Spółka Akcyjna,1,0
+4361311,2024,23. Matchday,2025-03-02,Legia Warszawa,Slask Wroclaw,3,1
+4361313,2024,23. Matchday,2025-03-02,Puszcza Niepolomice,Motor Lublin Spółka Akcyjna,0,1
+4361315,2024,23. Matchday,2025-03-03,Raków Częstochowa,Lechia Gdansk,3,1
+4361320,2024,24. Matchday,2025-03-07,Korona Kielce,Puszcza Niepolomice,2,1
+4361325,2024,24. Matchday,2025-03-07,Slask Wroclaw,Pogon Szczecin,1,1
+4361318,2024,24. Matchday,2025-03-08,Cracovia,Radomiak Radom,1,2
+4361321,2024,24. Matchday,2025-03-08,Lech Poznan,Stal Mielec,3,1
+4361324,2024,24. Matchday,2025-03-08,Piast Gliwice,Raków Częstochowa,0,3
+4361319,2024,24. Matchday,2025-03-09,GKS GieKSa Katowice Spółka Akcyjna,Zaglebie Lubin,1,0
+4361322,2024,24. Matchday,2025-03-09,Lechia Gdansk,Górnik Zabrze,1,2
+4361326,2024,24. Matchday,2025-03-09,Widzew Lodz,Jagiellonia Bialystok,0,1
+4361323,2024,24. Matchday,2025-03-10,Motor Lublin Spółka Akcyjna,Legia Warszawa,3,3
+4361329,2024,25. Matchday,2025-03-14,Pogon Szczecin,Cracovia,5,2
+4361331,2024,25. Matchday,2025-03-14,Radomiak Radom,Lechia Gdansk,2,1
+4361327,2024,25. Matchday,2025-03-15,Górnik Zabrze,Motor Lublin Spółka Akcyjna,4,0
+4361333,2024,25. Matchday,2025-03-15,Stal Mielec,Slask Wroclaw,1,4
+4361334,2024,25. Matchday,2025-03-15,Widzew Lodz,GKS GieKSa Katowice Spółka Akcyjna,1,0
+4361328,2024,25. Matchday,2025-03-16,Jagiellonia Bialystok,Lech Poznan,2,1
+4361330,2024,25. Matchday,2025-03-16,Puszcza Niepolomice,Piast Gliwice,2,1
+4361332,2024,25. Matchday,2025-03-16,Raków Częstochowa,Legia Warszawa,3,2
+4361335,2024,25. Matchday,2025-03-16,Zaglebie Lubin,Korona Kielce,1,1
+4365314,2024,26. Matchday,2025-03-28,Legia Warszawa,Pogon Szczecin,0,0
+4365316,2024,26. Matchday,2025-03-28,Piast Gliwice,Widzew Lodz,0,2
+4365310,2024,26. Matchday,2025-03-29,Cracovia,Puszcza Niepolomice,3,1
+4365313,2024,26. Matchday,2025-03-29,Lechia Gdansk,Jagiellonia Bialystok,1,0
+4365317,2024,26. Matchday,2025-03-29,Slask Wroclaw,Lech Poznan,3,1
+4365311,2024,26. Matchday,2025-03-30,GKS GieKSa Katowice Spółka Akcyjna,Górnik Zabrze,2,1
+4365312,2024,26. Matchday,2025-03-30,Korona Kielce,Radomiak Radom,1,3
+4365315,2024,26. Matchday,2025-03-30,Motor Lublin Spółka Akcyjna,Stal Mielec,4,1
+4365318,2024,26. Matchday,2025-03-31,Zaglebie Lubin,Raków Częstochowa,0,2
+4365327,2024,27. Matchday,2025-04-04,Stal Mielec,Cracovia,1,1
+4365329,2024,27. Matchday,2025-04-04,Widzew Lodz,Lechia Gdansk,2,0
+4365323,2024,27. Matchday,2025-04-05,Lech Poznan,Korona Kielce,2,0
+4365326,2024,27. Matchday,2025-04-05,Radomiak Radom,Zaglebie Lubin,0,1
+4365328,2024,27. Matchday,2025-04-05,Slask Wroclaw,Motor Lublin Spółka Akcyjna,1,1
+4365321,2024,27. Matchday,2025-04-06,Górnik Zabrze,Legia Warszawa,1,2
+4365322,2024,27. Matchday,2025-04-06,Jagiellonia Bialystok,Piast Gliwice,1,1
+4365324,2024,27. Matchday,2025-04-06,Pogon Szczecin,GKS GieKSa Katowice Spółka Akcyjna,4,0
+4365325,2024,27. Matchday,2025-04-07,Puszcza Niepolomice,Raków Częstochowa,1,1
+4365332,2024,28. Matchday,2025-04-11,Korona Kielce,Widzew Lodz,2,1
+4365338,2024,28. Matchday,2025-04-11,Zaglebie Lubin,Górnik Zabrze,2,1
+4365330,2024,28. Matchday,2025-04-12,Cracovia,Slask Wroclaw,2,4
+4365331,2024,28. Matchday,2025-04-12,GKS GieKSa Katowice Spółka Akcyjna,Puszcza Niepolomice,3,1
+4365337,2024,28. Matchday,2025-04-12,Raków Częstochowa,Radomiak Radom,2,1
+4365334,2024,28. Matchday,2025-04-13,Legia Warszawa,Jagiellonia Bialystok,0,1
+4365335,2024,28. Matchday,2025-04-13,Motor Lublin Spółka Akcyjna,Lech Poznan,1,2
+4365336,2024,28. Matchday,2025-04-13,Piast Gliwice,Pogon Szczecin,2,1
+4365333,2024,28. Matchday,2025-04-14,Lechia Gdansk,Stal Mielec,3,2
+4365342,2024,29. Matchday,2025-04-19,Piast Gliwice,Korona Kielce,1,1
+4365343,2024,29. Matchday,2025-04-19,Pogon Szczecin,Raków Częstochowa,1,0
+4365346,2024,29. Matchday,2025-04-19,Slask Wroclaw,GKS GieKSa Katowice Spółka Akcyjna,0,2
+4365347,2024,29. Matchday,2025-04-19,Widzew Lodz,Motor Lublin Spółka Akcyjna,1,2
+4365339,2024,29. Matchday,2025-04-21,Jagiellonia Bialystok,Zaglebie Lubin,1,3
+4365340,2024,29. Matchday,2025-04-21,Lech Poznan,Cracovia,2,1
+4365341,2024,29. Matchday,2025-04-21,Legia Warszawa,Lechia Gdansk,2,1
+4365344,2024,29. Matchday,2025-04-21,Puszcza Niepolomice,Radomiak Radom,2,2
+4365345,2024,29. Matchday,2025-04-22,Stal Mielec,Górnik Zabrze,0,0
+4365353,2024,30. Matchday,2025-04-25,Puszcza Niepolomice,Pogon Szczecin,4,5
+4365355,2024,30. Matchday,2025-04-25,Raków Częstochowa,Slask Wroclaw,3,0
+4365348,2024,30. Matchday,2025-04-26,GKS GieKSa Katowice Spółka Akcyjna,Legia Warszawa,1,3
+4365351,2024,30. Matchday,2025-04-26,Lechia Gdansk,Piast Gliwice,3,1
+4365352,2024,30. Matchday,2025-04-26,Motor Lublin Spółka Akcyjna,Cracovia,0,1
+4365349,2024,30. Matchday,2025-04-27,Górnik Zabrze,Widzew Lodz,0,0
+4365350,2024,30. Matchday,2025-04-27,Korona Kielce,Jagiellonia Bialystok,3,1
+4365354,2024,30. Matchday,2025-04-27,Radomiak Radom,Lech Poznan,2,2
+4365356,2024,30. Matchday,2025-04-28,Zaglebie Lubin,Stal Mielec,2,2
+4365360,2024,31. Matchday,2025-05-03,Lech Poznan,Puszcza Niepolomice,8,1
+4365363,2024,31. Matchday,2025-05-03,Stal Mielec,Raków Częstochowa,0,2
+4365364,2024,31. Matchday,2025-05-03,Slask Wroclaw,Zaglebie Lubin,3,1
+4365357,2024,31. Matchday,2025-05-04,Cracovia,Lechia Gdansk,0,2
+4365358,2024,31. Matchday,2025-05-04,Jagiellonia Bialystok,Górnik Zabrze,1,1
+4365361,2024,31. Matchday,2025-05-04,Piast Gliwice,Radomiak Radom,0,0
+4365359,2024,31. Matchday,2025-05-05,Korona Kielce,GKS GieKSa Katowice Spółka Akcyjna,2,1
+4365367,2024,32. Matchday,2025-05-09,Górnik Zabrze,Slask Wroclaw,2,0
+4365370,2024,32. Matchday,2025-05-09,Motor Lublin Spółka Akcyjna,Piast Gliwice,1,4
+4365372,2024,32. Matchday,2025-05-10,Radomiak Radom,Pogon Szczecin,2,0
+4365373,2024,32. Matchday,2025-05-10,Raków Częstochowa,Jagiellonia Bialystok,1,2
+4365374,2024,32. Matchday,2025-05-10,Zaglebie Lubin,Widzew Lodz,2,1
+4365366,2024,32. Matchday,2025-05-11,GKS GieKSa Katowice Spółka Akcyjna,Cracovia,2,1
+4365368,2024,32. Matchday,2025-05-11,Lechia Gdansk,Korona Kielce,3,2
+4365369,2024,32. Matchday,2025-05-11,Legia Warszawa,Lech Poznan,0,1
+4365371,2024,32. Matchday,2025-05-12,Puszcza Niepolomice,Stal Mielec,2,3
+4365362,2024,31. Matchday,2025-05-14,Pogon Szczecin,Motor Lublin Spółka Akcyjna,3,0
+4365365,2024,31. Matchday,2025-05-15,Widzew Lodz,Legia Warszawa,0,2
+4365381,2024,33. Matchday,2025-05-16,Stal Mielec,Radomiak Radom,2,2
+4365382,2024,33. Matchday,2025-05-16,Slask Wroclaw,Jagiellonia Bialystok,1,1
+4365377,2024,33. Matchday,2025-05-17,Korona Kielce,Raków Częstochowa,1,1
+4365379,2024,33. Matchday,2025-05-17,Piast Gliwice,Górnik Zabrze,2,0
+4365380,2024,33. Matchday,2025-05-17,Pogon Szczecin,Lechia Gdansk,3,3
+4365375,2024,33. Matchday,2025-05-18,Cracovia,Legia Warszawa,3,1
+4365376,2024,33. Matchday,2025-05-18,GKS GieKSa Katowice Spółka Akcyjna,Lech Poznan,2,2
+4365378,2024,33. Matchday,2025-05-18,Motor Lublin Spółka Akcyjna,Zaglebie Lubin,1,0
+4365383,2024,33. Matchday,2025-05-19,Widzew Lodz,Puszcza Niepolomice,2,0
+4365384,2024,34. Matchday,2025-05-24,Górnik Zabrze,Korona Kielce,1,1
+4365385,2024,34. Matchday,2025-05-24,Jagiellonia Bialystok,Pogon Szczecin,1,1
+4365386,2024,34. Matchday,2025-05-24,Lech Poznan,Piast Gliwice,1,0
+4365387,2024,34. Matchday,2025-05-24,Lechia Gdansk,GKS GieKSa Katowice Spółka Akcyjna,2,3
+4365388,2024,34. Matchday,2025-05-24,Legia Warszawa,Stal Mielec,2,2
+4365389,2024,34. Matchday,2025-05-24,Puszcza Niepolomice,Slask Wroclaw,1,1
+4365390,2024,34. Matchday,2025-05-24,Radomiak Radom,Motor Lublin Spółka Akcyjna,2,3
+4365391,2024,34. Matchday,2025-05-24,Raków Częstochowa,Widzew Lodz,2,1
+4365392,2024,34. Matchday,2025-05-24,Zaglebie Lubin,Cracovia,1,2
+4620611,2025,1. Matchday,2025-07-18,Lech Poznan,Cracovia,1,4
+4620612,2025,1. Matchday,2025-07-18,Jagiellonia Bialystok,Termalica Bruk-Bet Nieciecza Klub Sportowy,0,4
+4620604,2025,1. Matchday,2025-07-19,Wisla Plock,Korona Kielce,2,0
+4620607,2025,1. Matchday,2025-07-19,Widzew Lodz,Zaglebie Lubin,1,0
+4620610,2025,1. Matchday,2025-07-19,GKS GieKSa Katowice Spółka Akcyjna,Raków Częstochowa,0,1
+4620606,2025,1. Matchday,2025-07-20,Motor Lublin Spółka Akcyjna,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,1,0
+4620608,2025,1. Matchday,2025-07-20,Górnik Zabrze,Lechia Gdansk,2,1
+4620609,2025,1. Matchday,2025-07-20,Radomiak Radom,Pogon Szczecin,5,1
+4620626,2025,2. Matchday,2025-07-25,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Radomiak Radom,1,1
+4620630,2025,2. Matchday,2025-07-25,Cracovia,Termalica Bruk-Bet Nieciecza Klub Sportowy,2,0
+4620627,2025,2. Matchday,2025-07-26,Lechia Gdansk,Lech Poznan,3,4
+4620628,2025,2. Matchday,2025-07-26,Pogon Szczecin,Motor Lublin Spółka Akcyjna,4,1
+4620634,2025,2. Matchday,2025-07-26,Piast Gliwice,Górnik Zabrze,0,1
+4620629,2025,2. Matchday,2025-07-27,Korona Kielce,Legia Warszawa,0,2
+4620632,2025,2. Matchday,2025-07-27,Raków Częstochowa,Wisla Plock,1,2
+4620633,2025,2. Matchday,2025-07-27,Jagiellonia Bialystok,Widzew Lodz,3,2
+4620631,2025,2. Matchday,2025-07-28,GKS GieKSa Katowice Spółka Akcyjna,Zaglebie Lubin,2,2
+4620635,2025,3. Matchday,2025-08-01,Wisla Plock,Piast Gliwice,2,0
+4620639,2025,3. Matchday,2025-08-01,Zaglebie Lubin,Korona Kielce,1,1
+4620636,2025,3. Matchday,2025-08-02,Termalica Bruk-Bet Nieciecza Klub Sportowy,Pogon Szczecin,1,1
+4620642,2025,3. Matchday,2025-08-02,Lech Poznan,Górnik Zabrze,2,1
+4620643,2025,3. Matchday,2025-08-02,Widzew Lodz,GKS GieKSa Katowice Spółka Akcyjna,3,0
+4620637,2025,3. Matchday,2025-08-03,Legia Warszawa,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,0,0
+4620640,2025,3. Matchday,2025-08-03,Radomiak Radom,Raków Częstochowa,3,1
+4620641,2025,3. Matchday,2025-08-03,Cracovia,Lechia Gdansk,2,2
+4620647,2025,4. Matchday,2025-08-08,Górnik Zabrze,Termalica Bruk-Bet Nieciecza Klub Sportowy,0,1
+4620648,2025,4. Matchday,2025-08-08,Korona Kielce,Radomiak Radom,3,0
+4620644,2025,4. Matchday,2025-08-09,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Pogon Szczecin,2,1
+4620652,2025,4. Matchday,2025-08-09,Widzew Lodz,Wisla Plock,1,1
+4620645,2025,4. Matchday,2025-08-10,Legia Warszawa,GKS GieKSa Katowice Spółka Akcyjna,3,1
+4620650,2025,4. Matchday,2025-08-10,Jagiellonia Bialystok,Cracovia,5,2
+4620646,2025,4. Matchday,2025-08-11,Lechia Gdansk,Motor Lublin Spółka Akcyjna,3,3
+4620656,2025,5. Matchday,2025-08-15,Zaglebie Lubin,Lechia Gdansk,6,2
+4620659,2025,5. Matchday,2025-08-15,Cracovia,Widzew Lodz,1,0
+4620655,2025,5. Matchday,2025-08-16,Motor Lublin Spółka Akcyjna,Piast Gliwice,0,0
+4620660,2025,5. Matchday,2025-08-16,GKS GieKSa Katowice Spółka Akcyjna,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,4,1
+4620661,2025,5. Matchday,2025-08-16,Lech Poznan,Korona Kielce,1,1
+4620653,2025,5. Matchday,2025-08-17,Wisla Plock,Legia Warszawa,1,0
+4620654,2025,5. Matchday,2025-08-17,Termalica Bruk-Bet Nieciecza Klub Sportowy,Raków Częstochowa,2,3
+4620657,2025,5. Matchday,2025-08-17,Radomiak Radom,Jagiellonia Bialystok,1,2
+4620658,2025,5. Matchday,2025-08-17,Pogon Szczecin,Górnik Zabrze,0,3
+4623155,2025,6. Matchday,2025-08-22,Radomiak Radom,Termalica Bruk-Bet Nieciecza Klub Sportowy,1,1
+4623157,2025,6. Matchday,2025-08-22,Widzew Lodz,Pogon Szczecin,1,2
+4623150,2025,6. Matchday,2025-08-23,Górnik Zabrze,GKS GieKSa Katowice Spółka Akcyjna,3,0
+4623151,2025,6. Matchday,2025-08-23,Korona Kielce,Motor Lublin Spółka Akcyjna,2,0
+4623152,2025,6. Matchday,2025-08-24,Lechia Gdansk,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,1,0
+4623154,2025,6. Matchday,2025-08-24,Piast Gliwice,Cracovia,0,0
+4623158,2025,6. Matchday,2025-08-25,Wisla Plock,Zaglebie Lubin,2,1
+4623159,2025,7. Matchday,2025-08-29,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Wisla Plock,1,0
+4623162,2025,7. Matchday,2025-08-29,GKS GieKSa Katowice Spółka Akcyjna,Radomiak Radom,3,2
+4623160,2025,7. Matchday,2025-08-30,Termalica Bruk-Bet Nieciecza Klub Sportowy,Korona Kielce,1,3
+4623163,2025,7. Matchday,2025-08-30,Górnik Zabrze,Motor Lublin Spółka Akcyjna,0,1
+4623167,2025,7. Matchday,2025-08-30,Zaglebie Lubin,Piast Gliwice,2,2
+4623161,2025,7. Matchday,2025-08-31,Cracovia,Legia Warszawa,2,1
+4623164,2025,7. Matchday,2025-08-31,Jagiellonia Bialystok,Lechia Gdansk,2,0
+4623165,2025,7. Matchday,2025-08-31,Lech Poznan,Widzew Lodz,2,1
+4623166,2025,7. Matchday,2025-08-31,Pogon Szczecin,Raków Częstochowa,2,0
+4623169,2025,8. Matchday,2025-09-12,Lech Poznan,Zaglebie Lubin,1,2
+4623170,2025,8. Matchday,2025-09-12,Lechia Gdansk,GKS GieKSa Katowice Spółka Akcyjna,2,0
+4623168,2025,8. Matchday,2025-09-13,Korona Kielce,Pogon Szczecin,1,0
+4623173,2025,8. Matchday,2025-09-13,Piast Gliwice,Jagiellonia Bialystok,1,1
+4623171,2025,8. Matchday,2025-09-14,Legia Warszawa,Radomiak Radom,4,1
+4623172,2025,8. Matchday,2025-09-14,Motor Lublin Spółka Akcyjna,Termalica Bruk-Bet Nieciecza Klub Sportowy,1,1
+4623175,2025,8. Matchday,2025-09-14,Widzew Lodz,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,2,0
+4623174,2025,8. Matchday,2025-09-15,Raków Częstochowa,Górnik Zabrze,0,1
+4623179,2025,9. Matchday,2025-09-19,GKS GieKSa Katowice Spółka Akcyjna,Cracovia,0,3
+4623181,2025,9. Matchday,2025-09-19,Wisla Plock,Jagiellonia Bialystok,0,1
+4623177,2025,9. Matchday,2025-09-20,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Korona Kielce,0,0
+4623178,2025,9. Matchday,2025-09-20,Termalica Bruk-Bet Nieciecza Klub Sportowy,Lech Poznan,0,2
+4623183,2025,9. Matchday,2025-09-20,Radomiak Radom,Piast Gliwice,1,0
+4623184,2025,9. Matchday,2025-09-20,Raków Częstochowa,Legia Warszawa,1,1
+4623180,2025,9. Matchday,2025-09-21,Górnik Zabrze,Widzew Lodz,3,2
+4623182,2025,9. Matchday,2025-09-21,Pogon Szczecin,Lechia Gdansk,3,4
+4623185,2025,9. Matchday,2025-09-21,Zaglebie Lubin,Motor Lublin Spółka Akcyjna,2,2
+4623153,2025,6. Matchday,2025-09-24,Legia Warszawa,Jagiellonia Bialystok,0,0
+4623156,2025,6. Matchday,2025-09-24,Raków Częstochowa,Lech Poznan,2,2
+4623193,2025,10. Matchday,2025-09-26,Wisla Plock,GKS GieKSa Katowice Spółka Akcyjna,1,1
+4623186,2025,10. Matchday,2025-09-27,Cracovia,Górnik Zabrze,1,1
+4623187,2025,10. Matchday,2025-09-27,Korona Kielce,Lechia Gdansk,3,0
+4623191,2025,10. Matchday,2025-09-27,Piast Gliwice,Termalica Bruk-Bet Nieciecza Klub Sportowy,4,2
+4623188,2025,10. Matchday,2025-09-28,Lech Poznan,Jagiellonia Bialystok,2,2
+4623189,2025,10. Matchday,2025-09-28,Legia Warszawa,Pogon Szczecin,1,0
+4623192,2025,10. Matchday,2025-09-28,Widzew Lodz,Raków Częstochowa,0,1
+4623190,2025,10. Matchday,2025-09-29,Motor Lublin Spółka Akcyjna,Radomiak Radom,2,2
+4623194,2025,10. Matchday,2025-09-29,Zaglebie Lubin,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,4,0
+4623200,2025,11. Matchday,2025-10-03,Lechia Gdansk,Wisla Plock,1,1
+4623201,2025,11. Matchday,2025-10-03,Pogon Szczecin,Piast Gliwice,2,1
+4623195,2025,11. Matchday,2025-10-04,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Cracovia,2,1
+4623196,2025,11. Matchday,2025-10-04,Termalica Bruk-Bet Nieciecza Klub Sportowy,Widzew Lodz,2,4
+4623202,2025,11. Matchday,2025-10-04,Radomiak Radom,Zaglebie Lubin,3,1
+4623197,2025,11. Matchday,2025-10-05,GKS GieKSa Katowice Spółka Akcyjna,Lech Poznan,0,1
+4623198,2025,11. Matchday,2025-10-05,Górnik Zabrze,Legia Warszawa,3,1
+4623199,2025,11. Matchday,2025-10-05,Jagiellonia Bialystok,Korona Kielce,3,1
+4623203,2025,11. Matchday,2025-10-05,Raków Częstochowa,Motor Lublin Spółka Akcyjna,2,0
+4623850,2025,12. Matchday,2025-10-17,Motor Lublin Spółka Akcyjna,GKS GieKSa Katowice Spółka Akcyjna,2,5
+4623852,2025,12. Matchday,2025-10-17,Widzew Lodz,Radomiak Radom,3,2
+4623846,2025,12. Matchday,2025-10-18,Cracovia,Raków Częstochowa,2,0
+4623847,2025,12. Matchday,2025-10-18,Jagiellonia Bialystok,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,4,0
+4623848,2025,12. Matchday,2025-10-18,Korona Kielce,Górnik Zabrze,1,1
+4623849,2025,12. Matchday,2025-10-19,Lech Poznan,Pogon Szczecin,2,2
+4623851,2025,12. Matchday,2025-10-19,Piast Gliwice,Lechia Gdansk,1,2
+4623854,2025,12. Matchday,2025-10-19,Zaglebie Lubin,Legia Warszawa,3,1
+4623853,2025,12. Matchday,2025-10-20,Wisla Plock,Termalica Bruk-Bet Nieciecza Klub Sportowy,3,1
+4623856,2025,13. Matchday,2025-10-24,Termalica Bruk-Bet Nieciecza Klub Sportowy,Zaglebie Lubin,1,1
+4623860,2025,13. Matchday,2025-10-24,Motor Lublin Spółka Akcyjna,Widzew Lodz,3,0
+4623855,2025,13. Matchday,2025-10-25,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Piast Gliwice,2,1
+4623857,2025,13. Matchday,2025-10-25,GKS GieKSa Katowice Spółka Akcyjna,Korona Kielce,1,0
+4623861,2025,13. Matchday,2025-10-25,Pogon Szczecin,Cracovia,2,1
+4623858,2025,13. Matchday,2025-10-26,Górnik Zabrze,Jagiellonia Bialystok,2,1
+4623859,2025,13. Matchday,2025-10-26,Legia Warszawa,Lech Poznan,0,0
+4623863,2025,13. Matchday,2025-10-26,Raków Częstochowa,Lechia Gdansk,2,1
+4623862,2025,13. Matchday,2025-10-27,Radomiak Radom,Wisla Plock,1,1
+4712527,2025,14. Matchday,2025-10-31,Termalica Bruk-Bet Nieciecza Klub Sportowy,GKS GieKSa Katowice Spółka Akcyjna,0,3
+4712533,2025,14. Matchday,2025-10-31,Piast Gliwice,Korona Kielce,0,0
+4712529,2025,14. Matchday,2025-11-02,Górnik Zabrze,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,5,1
+4712531,2025,14. Matchday,2025-11-02,Lech Poznan,Motor Lublin Spółka Akcyjna,2,2
+4712532,2025,14. Matchday,2025-11-02,Jagiellonia Bialystok,Raków Częstochowa,1,2
+4712534,2025,14. Matchday,2025-11-02,Widzew Lodz,Legia Warszawa,1,1
+4712526,2025,14. Matchday,2025-11-03,Wisla Plock,Pogon Szczecin,2,0
+4712528,2025,14. Matchday,2025-11-03,Lechia Gdansk,Radomiak Radom,1,2
+4712530,2025,14. Matchday,2025-11-03,Cracovia,Zaglebie Lubin,0,0
+4623880,2025,15. Matchday,2025-11-07,Radomiak Radom,Cracovia,3,0
+4623881,2025,15. Matchday,2025-11-07,Zaglebie Lubin,Górnik Zabrze,2,0
+4623874,2025,15. Matchday,2025-11-08,GKS GieKSa Katowice Spółka Akcyjna,Piast Gliwice,1,3
+4623876,2025,15. Matchday,2025-11-08,Lechia Gdansk,Widzew Lodz,2,1
+4623878,2025,15. Matchday,2025-11-08,Motor Lublin Spółka Akcyjna,Wisla Plock,1,1
+4623873,2025,15. Matchday,2025-11-09,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Lech Poznan,3,1
+4623875,2025,15. Matchday,2025-11-09,Korona Kielce,Raków Częstochowa,1,4
+4623877,2025,15. Matchday,2025-11-09,Legia Warszawa,Termalica Bruk-Bet Nieciecza Klub Sportowy,1,2
+4623879,2025,15. Matchday,2025-11-09,Pogon Szczecin,Jagiellonia Bialystok,1,2
+4623882,2025,16. Matchday,2025-11-21,Termalica Bruk-Bet Nieciecza Klub Sportowy,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,2,0
+4623884,2025,16. Matchday,2025-11-21,Górnik Zabrze,Wisla Plock,1,1
+4623883,2025,16. Matchday,2025-11-22,Cracovia,Motor Lublin Spółka Akcyjna,1,2
+4623887,2025,16. Matchday,2025-11-22,Legia Warszawa,Lechia Gdansk,2,2
+4623889,2025,16. Matchday,2025-11-22,Raków Częstochowa,Piast Gliwice,1,3
+4623886,2025,16. Matchday,2025-11-23,Lech Poznan,Radomiak Radom,4,1
+4623890,2025,16. Matchday,2025-11-23,Widzew Lodz,Korona Kielce,1,3
+4623888,2025,16. Matchday,2025-11-24,Pogon Szczecin,Zaglebie Lubin,5,1
+4624769,2025,17. Matchday,2025-11-28,Piast Gliwice,Widzew Lodz,0,2
+4624770,2025,17. Matchday,2025-11-28,Radomiak Radom,Górnik Zabrze,4,0
+4624765,2025,17. Matchday,2025-11-29,GKS GieKSa Katowice Spółka Akcyjna,Pogon Szczecin,2,0
+4624766,2025,17. Matchday,2025-11-29,Korona Kielce,Cracovia,0,1
+4624767,2025,17. Matchday,2025-11-29,Lechia Gdansk,Termalica Bruk-Bet Nieciecza Klub Sportowy,5,1
+4624764,2025,17. Matchday,2025-11-30,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Raków Częstochowa,1,4
+4624771,2025,17. Matchday,2025-11-30,Wisla Plock,Lech Poznan,0,0
+4624772,2025,17. Matchday,2025-11-30,Zaglebie Lubin,Jagiellonia Bialystok,0,0
+4624768,2025,17. Matchday,2025-12-01,Motor Lublin Spółka Akcyjna,Legia Warszawa,1,1
+4623176,2025,8. Matchday,2025-12-04,Wisla Plock,Cracovia,0,0
+4624777,2025,18. Matchday,2025-12-05,Lechia Gdansk,Górnik Zabrze,5,2
+4624773,2025,18. Matchday,2025-12-06,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Motor Lublin Spółka Akcyjna,1,0
+4624778,2025,18. Matchday,2025-12-06,Piast Gliwice,Legia Warszawa,2,0
+4624779,2025,18. Matchday,2025-12-06,Pogon Szczecin,Radomiak Radom,2,2
+4624781,2025,18. Matchday,2025-12-06,Zaglebie Lubin,Widzew Lodz,2,1
+4624774,2025,18. Matchday,2025-12-07,Termalica Bruk-Bet Nieciecza Klub Sportowy,Jagiellonia Bialystok,2,1
+4624775,2025,18. Matchday,2025-12-07,Cracovia,Lech Poznan,2,2
+4624780,2025,18. Matchday,2025-12-07,Raków Częstochowa,GKS GieKSa Katowice Spółka Akcyjna,1,0
+4624776,2025,18. Matchday,2025-12-08,Korona Kielce,Wisla Plock,1,1
+4620605,2025,1. Matchday,2025-12-14,Legia Warszawa,Piast Gliwice,0,1
+4620638,2025,3. Matchday,2025-12-14,Motor Lublin Spółka Akcyjna,Jagiellonia Bialystok,1,1
+4620649,2025,4. Matchday,2025-12-14,Raków Częstochowa,Zaglebie Lubin,0,1
+4624790,2025,19. Matchday,2026-01-30,Zaglebie Lubin,GKS GieKSa Katowice Spółka Akcyjna,0,2
+4624783,2025,19. Matchday,2026-01-31,Górnik Zabrze,Piast Gliwice,2,1
+4624784,2025,19. Matchday,2026-01-31,Lech Poznan,Lechia Gdansk,1,3
+4624788,2025,19. Matchday,2026-01-31,Widzew Lodz,Jagiellonia Bialystok,1,3
+4624785,2025,19. Matchday,2026-02-01,Legia Warszawa,Korona Kielce,1,2
+4624786,2025,19. Matchday,2026-02-01,Motor Lublin Spółka Akcyjna,Pogon Szczecin,2,1
+4624789,2025,19. Matchday,2026-02-01,Wisla Plock,Raków Częstochowa,2,1
+4624782,2025,19. Matchday,2026-02-02,Termalica Bruk-Bet Nieciecza Klub Sportowy,Cracovia,0,1
+4620651,2025,4. Matchday,2026-02-03,Piast Gliwice,Lech Poznan,1,0
+4624795,2025,20. Matchday,2026-02-06,Korona Kielce,Zaglebie Lubin,1,2
+4624796,2025,20. Matchday,2026-02-06,Lechia Gdansk,Cracovia,1,1
+4624791,2025,20. Matchday,2026-02-07,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Legia Warszawa,2,2
+4624793,2025,20. Matchday,2026-02-07,Górnik Zabrze,Lech Poznan,0,1
+4624794,2025,20. Matchday,2026-02-07,Jagiellonia Bialystok,Motor Lublin Spółka Akcyjna,4,1
+4624792,2025,20. Matchday,2026-02-08,GKS GieKSa Katowice Spółka Akcyjna,Widzew Lodz,1,0
+4624798,2025,20. Matchday,2026-02-08,Pogon Szczecin,Termalica Bruk-Bet Nieciecza Klub Sportowy,1,1
+4624799,2025,20. Matchday,2026-02-08,Raków Częstochowa,Radomiak Radom,0,0
+4624797,2025,20. Matchday,2026-02-09,Piast Gliwice,Wisla Plock,1,0
+4624802,2025,21. Matchday,2026-02-13,GKS GieKSa Katowice Spółka Akcyjna,Legia Warszawa,1,1
+4624806,2025,21. Matchday,2026-02-13,Radomiak Radom,Korona Kielce,0,2
+4624801,2025,21. Matchday,2026-02-14,Cracovia,Jagiellonia Bialystok,0,0
+4624807,2025,21. Matchday,2026-02-14,Wisla Plock,Widzew Lodz,0,2
+4624808,2025,21. Matchday,2026-02-14,Zaglebie Lubin,Raków Częstochowa,0,0
+4624803,2025,21. Matchday,2026-02-15,Lech Poznan,Piast Gliwice,3,0
+4624804,2025,21. Matchday,2026-02-15,Motor Lublin Spółka Akcyjna,Lechia Gdansk,2,3
+4624805,2025,21. Matchday,2026-02-15,Pogon Szczecin,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,1,0
+4624800,2025,21. Matchday,2026-02-16,Termalica Bruk-Bet Nieciecza Klub Sportowy,Górnik Zabrze,1,1
+4624815,2025,22. Matchday,2026-02-20,Piast Gliwice,Motor Lublin Spółka Akcyjna,1,2
+4624817,2025,22. Matchday,2026-02-20,Widzew Lodz,Cracovia,0,0
+4624810,2025,22. Matchday,2026-02-21,Górnik Zabrze,Pogon Szczecin,0,1
+4624814,2025,22. Matchday,2026-02-21,Legia Warszawa,Wisla Plock,2,1
+4624816,2025,22. Matchday,2026-02-21,Raków Częstochowa,Termalica Bruk-Bet Nieciecza Klub Sportowy,1,0
+4624809,2025,22. Matchday,2026-02-22,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,GKS GieKSa Katowice Spółka Akcyjna,2,1
+4624811,2025,22. Matchday,2026-02-22,Jagiellonia Bialystok,Radomiak Radom,1,1
+4624812,2025,22. Matchday,2026-02-22,Korona Kielce,Lech Poznan,1,2
+4624813,2025,22. Matchday,2026-02-23,Lechia Gdansk,Zaglebie Lubin,0,2
+4624827,2025,23. Matchday,2026-02-27,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Lechia Gdansk,2,2
+4624829,2025,23. Matchday,2026-02-27,Cracovia,Piast Gliwice,2,3
+4624830,2025,23. Matchday,2026-02-28,GKS GieKSa Katowice Spółka Akcyjna,Górnik Zabrze,3,1
+4624833,2025,23. Matchday,2026-02-28,Motor Lublin Spółka Akcyjna,Korona Kielce,2,0
+4624834,2025,23. Matchday,2026-02-28,Pogon Szczecin,Widzew Lodz,1,0
+4624828,2025,23. Matchday,2026-03-01,Termalica Bruk-Bet Nieciecza Klub Sportowy,Radomiak Radom,1,1
+4624831,2025,23. Matchday,2026-03-01,Jagiellonia Bialystok,Legia Warszawa,2,2
+4624832,2025,23. Matchday,2026-03-01,Lech Poznan,Raków Częstochowa,4,3
+4624835,2025,23. Matchday,2026-03-02,Zaglebie Lubin,Wisla Plock,2,0
+4624787,2025,19. Matchday,2026-03-05,Radomiak Radom,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,3,1
+4624837,2025,24. Matchday,2026-03-06,Lechia Gdansk,Jagiellonia Bialystok,3,0
+4624836,2025,24. Matchday,2026-03-07,Korona Kielce,Termalica Bruk-Bet Nieciecza Klub Sportowy,2,1
+4624840,2025,24. Matchday,2026-03-07,Piast Gliwice,Zaglebie Lubin,1,3
+4624843,2025,24. Matchday,2026-03-07,Widzew Lodz,Lech Poznan,2,1
+4624838,2025,24. Matchday,2026-03-08,Legia Warszawa,Cracovia,1,0
+4624839,2025,24. Matchday,2026-03-08,Motor Lublin Spółka Akcyjna,Górnik Zabrze,0,0
+4624841,2025,24. Matchday,2026-03-08,Radomiak Radom,GKS GieKSa Katowice Spółka Akcyjna,0,1
+4624842,2025,24. Matchday,2026-03-08,Raków Częstochowa,Pogon Szczecin,2,0
+4624844,2025,24. Matchday,2026-03-09,Wisla Plock,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,0,3
+4624846,2025,25. Matchday,2026-03-13,Termalica Bruk-Bet Nieciecza Klub Sportowy,Motor Lublin Spółka Akcyjna,1,2
+4624852,2025,25. Matchday,2026-03-13,Radomiak Radom,Legia Warszawa,1,1
+4624847,2025,25. Matchday,2026-03-14,Cracovia,Wisla Plock,1,2
+4624848,2025,25. Matchday,2026-03-14,GKS GieKSa Katowice Spółka Akcyjna,Lechia Gdansk,2,0
+4624850,2025,25. Matchday,2026-03-14,Jagiellonia Bialystok,Piast Gliwice,1,2
+4624845,2025,25. Matchday,2026-03-15,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Widzew Lodz,0,0
+4624849,2025,25. Matchday,2026-03-15,Górnik Zabrze,Raków Częstochowa,3,1
+4624853,2025,25. Matchday,2026-03-15,Zaglebie Lubin,Lech Poznan,0,1
+4624851,2025,25. Matchday,2026-03-16,Pogon Szczecin,Korona Kielce,2,1
+4623885,2025,16. Matchday,2026-03-17,Jagiellonia Bialystok,GKS GieKSa Katowice Spółka Akcyjna,2,1
+4624859,2025,26. Matchday,2026-03-20,Motor Lublin Spółka Akcyjna,Zaglebie Lubin,1,0
+4624860,2025,26. Matchday,2026-03-20,Piast Gliwice,Radomiak Radom,3,1
+4624854,2025,26. Matchday,2026-03-21,Cracovia,GKS GieKSa Katowice Spółka Akcyjna,1,0
+4624857,2025,26. Matchday,2026-03-21,Lechia Gdansk,Pogon Szczecin,2,1
+4624862,2025,26. Matchday,2026-03-21,Jagiellonia Bialystok,Wisla Plock,1,2
+4624855,2025,26. Matchday,2026-03-22,Korona Kielce,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,3,0
+4624856,2025,26. Matchday,2026-03-22,Lech Poznan,Termalica Bruk-Bet Nieciecza Klub Sportowy,4,1
+4624858,2025,26. Matchday,2026-03-22,Legia Warszawa,Raków Częstochowa,1,1
+4624861,2025,26. Matchday,2026-03-22,Widzew Lodz,Górnik Zabrze,0,0
+4624865,2025,27. Matchday,2026-04-04,GKS GieKSa Katowice Spółka Akcyjna,Wisla Plock,1,0
+4624866,2025,27. Matchday,2026-04-04,Górnik Zabrze,Cracovia,3,0
+4624867,2025,27. Matchday,2026-04-04,Jagiellonia Bialystok,Lech Poznan,0,0
+4624871,2025,27. Matchday,2026-04-04,Raków Częstochowa,Widzew Lodz,1,1
+4624864,2025,27. Matchday,2026-04-06,Termalica Bruk-Bet Nieciecza Klub Sportowy,Piast Gliwice,3,2
+4624868,2025,27. Matchday,2026-04-06,Lechia Gdansk,Korona Kielce,4,2
+4624869,2025,27. Matchday,2026-04-06,Pogon Szczecin,Legia Warszawa,0,2
+4624870,2025,27. Matchday,2026-04-06,Radomiak Radom,Motor Lublin Spółka Akcyjna,1,1
+4624863,2025,27. Matchday,2026-04-07,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Zaglebie Lubin,3,1
+4624873,2025,28. Matchday,2026-04-10,Korona Kielce,Jagiellonia Bialystok,1,1
+4624879,2025,28. Matchday,2026-04-10,Wisla Plock,Lechia Gdansk,1,0
+4624875,2025,28. Matchday,2026-04-11,Legia Warszawa,Górnik Zabrze,1,1
+4624878,2025,28. Matchday,2026-04-11,Widzew Lodz,Termalica Bruk-Bet Nieciecza Klub Sportowy,1,0
+4624880,2025,28. Matchday,2026-04-11,Zaglebie Lubin,Radomiak Radom,1,0
+4624872,2025,28. Matchday,2026-04-12,Cracovia,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,2,2
+4624874,2025,28. Matchday,2026-04-12,Lech Poznan,GKS GieKSa Katowice Spółka Akcyjna,3,3
+4624876,2025,28. Matchday,2026-04-12,Motor Lublin Spółka Akcyjna,Raków Częstochowa,1,1
+4624877,2025,28. Matchday,2026-04-13,Piast Gliwice,Pogon Szczecin,0,2
+4624883,2025,29. Matchday,2026-04-17,GKS GieKSa Katowice Spółka Akcyjna,Motor Lublin Spółka Akcyjna,3,2
+4624886,2025,29. Matchday,2026-04-17,Legia Warszawa,Zaglebie Lubin,1,0
+4624884,2025,29. Matchday,2026-04-18,Górnik Zabrze,Korona Kielce,1,0
+4624887,2025,29. Matchday,2026-04-18,Pogon Szczecin,Lech Poznan,1,2
+4624888,2025,29. Matchday,2026-04-18,Radomiak Radom,Widzew Lodz,2,1
+4624881,2025,29. Matchday,2026-04-19,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Jagiellonia Bialystok,0,3
+4624882,2025,29. Matchday,2026-04-19,Termalica Bruk-Bet Nieciecza Klub Sportowy,Wisla Plock,1,3
+4624889,2025,29. Matchday,2026-04-19,Raków Częstochowa,Cracovia,4,1
+4624885,2025,29. Matchday,2026-04-20,Lechia Gdansk,Piast Gliwice,1,1
+4624891,2025,30. Matchday,2026-04-24,Jagiellonia Bialystok,Górnik Zabrze,1,2
+4624898,2025,30. Matchday,2026-04-24,Zaglebie Lubin,Termalica Bruk-Bet Nieciecza Klub Sportowy,1,2
+4624890,2025,30. Matchday,2026-04-25,Cracovia,Pogon Szczecin,1,1
+4624892,2025,30. Matchday,2026-04-25,Korona Kielce,GKS GieKSa Katowice Spółka Akcyjna,1,1
+4624894,2025,30. Matchday,2026-04-25,Lechia Gdansk,Raków Częstochowa,1,2
+4624893,2025,30. Matchday,2026-04-26,Lech Poznan,Legia Warszawa,4,0
+4624896,2025,30. Matchday,2026-04-26,Widzew Lodz,Motor Lublin Spółka Akcyjna,2,0
+4624897,2025,30. Matchday,2026-04-26,Wisla Plock,Radomiak Radom,0,1
+4624895,2025,30. Matchday,2026-04-27,Piast Gliwice,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,4,1
+4624901,2025,31. Matchday,2026-05-01,Korona Kielce,Piast Gliwice,1,1
+4624902,2025,31. Matchday,2026-05-01,Legia Warszawa,Widzew Lodz,1,0
+4624903,2025,31. Matchday,2026-05-02,Motor Lublin Spółka Akcyjna,Lech Poznan,0,1
+4624900,2025,31. Matchday,2026-05-03,GKS GieKSa Katowice Spółka Akcyjna,Termalica Bruk-Bet Nieciecza Klub Sportowy,5,1
+4624904,2025,31. Matchday,2026-05-03,Pogon Szczecin,Wisla Plock,3,0
+4624907,2025,31. Matchday,2026-05-03,Zaglebie Lubin,Cracovia,0,0
+4624905,2025,31. Matchday,2026-05-04,Radomiak Radom,Lechia Gdansk,3,1
+4624912,2025,32. Matchday,2026-05-08,Lech Poznan,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,1,1
+4624914,2025,32. Matchday,2026-05-08,Raków Częstochowa,Korona Kielce,2,0
+4624910,2025,32. Matchday,2026-05-09,Górnik Zabrze,Zaglebie Lubin,0,2
+4624911,2025,32. Matchday,2026-05-09,Jagiellonia Bialystok,Pogon Szczecin,3,2
+4624915,2025,32. Matchday,2026-05-09,Widzew Lodz,Lechia Gdansk,3,1
+4624908,2025,32. Matchday,2026-05-10,Termalica Bruk-Bet Nieciecza Klub Sportowy,Legia Warszawa,0,1
+4624913,2025,32. Matchday,2026-05-10,Piast Gliwice,GKS GieKSa Katowice Spółka Akcyjna,0,0
+4624916,2025,32. Matchday,2026-05-10,Wisla Plock,Motor Lublin Spółka Akcyjna,0,4
+4624909,2025,32. Matchday,2026-05-11,Cracovia,Radomiak Radom,0,0
+4624899,2025,31. Matchday,2026-05-13,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Górnik Zabrze,0,0
+4624906,2025,31. Matchday,2026-05-13,Raków Częstochowa,Jagiellonia Bialystok,0,2
+4624919,2025,33. Matchday,2026-05-15,Korona Kielce,Widzew Lodz,1,0
+4624925,2025,33. Matchday,2026-05-15,Zaglebie Lubin,Pogon Szczecin,0,1
+4624921,2025,33. Matchday,2026-05-16,Motor Lublin Spółka Akcyjna,Cracovia,3,3
+4624923,2025,33. Matchday,2026-05-16,Radomiak Radom,Lech Poznan,1,3
+4624924,2025,33. Matchday,2026-05-16,Wisla Plock,Górnik Zabrze,0,1
+4624918,2025,33. Matchday,2026-05-17,GKS GieKSa Katowice Spółka Akcyjna,Jagiellonia Bialystok,2,2
+4624920,2025,33. Matchday,2026-05-17,Lechia Gdansk,Legia Warszawa,1,2
+4624922,2025,33. Matchday,2026-05-17,Piast Gliwice,Raków Częstochowa,1,3
+4624917,2025,33. Matchday,2026-05-18,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,Termalica Bruk-Bet Nieciecza Klub Sportowy,2,3
+4624926,2025,34. Matchday,2026-05-23,Termalica Bruk-Bet Nieciecza Klub Sportowy,Lechia Gdansk,3,2
+4624927,2025,34. Matchday,2026-05-23,Cracovia,Korona Kielce,1,1
+4624928,2025,34. Matchday,2026-05-23,Górnik Zabrze,Radomiak Radom,6,2
+4624929,2025,34. Matchday,2026-05-23,Jagiellonia Bialystok,Zaglebie Lubin,1,0
+4624930,2025,34. Matchday,2026-05-23,Lech Poznan,Wisla Plock,2,2
+4624931,2025,34. Matchday,2026-05-23,Legia Warszawa,Motor Lublin Spółka Akcyjna,4,0
+4624932,2025,34. Matchday,2026-05-23,Pogon Szczecin,GKS GieKSa Katowice Spółka Akcyjna,1,1
+4624933,2025,34. Matchday,2026-05-23,Raków Częstochowa,Morski Związkowy Klub Sportowy Arka Gdynia Spółka Akcyjna,3,0
+4624934,2025,34. Matchday,2026-05-23,Widzew Lodz,Piast Gliwice,2,1

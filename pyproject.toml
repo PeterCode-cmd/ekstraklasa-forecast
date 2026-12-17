@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ekstra"
+version = "1.0.0"
+description = "Round-by-round probabilistic forecast of the Ekstraklasa table"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "numba", "matplotlib"]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+ekstra = ["templates/*.html"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

@@ -1,0 +1,17 @@
+{
+  "_note": "Polish Cup 2026/27, what is left after the round of 16 (draw of 10 Dec 2026, QF 2-4 Mar 2027). Update by hand after each cup round. tier: 1 = Ekstraklasa, 2 = 1. liga, 3 = 2. liga, 4 = 3. liga. In each tie the first club hosts (the lower-level club hosts in the Polish Cup).",
+  "ties": [
+    ["Ruch Chorzów", "Górnik Zabrze"],
+    ["Polonia Środa Wlkp.", "Wisła Płock"],
+    ["Siarka Tarnobrzeg", "GKS Tychy"],
+    ["Polonia Warszawa", "Jagiellonia Białystok"]
+  ],
+  "tier": {
+    "Ruch Chorzów": 2, "Górnik Zabrze": 1,
+    "Polonia Środa Wlkp.": 4, "Wisła Płock": 1,
+    "Siarka Tarnobrzeg": 4, "GKS Tychy": 3,
+    "Polonia Warszawa": 2, "Jagiellonia Białystok": 1
+  },
+  "tier_gap": 0.30,
+  "tier_sd": 0.15
+}

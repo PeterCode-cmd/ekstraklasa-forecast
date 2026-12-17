@@ -1,0 +1,36 @@
+name: update forecast
+# Weekly during the season (Tuesday morning, after the round), or by hand.
+on:
+  schedule:
+    - cron: "17 5 * * 2"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: pip install -e .[test]
+      - name: Fetch current-season results
+        run: |
+          curl -fsSL "$FEED_URL" -o data/raw/current_season.json
+        env:
+          FEED_URL: https://raw.githubusercontent.com/DavidG9031/ekstraklasa-form-tracker/main/data/ekstraklasa_2026_2027.json
+      - name: Rebuild data (fails loudly if the feed disagrees with its own table)
+        run: python -m ekstra data
+      - run: pytest -q
+      - name: Backtest and forecast
+        run: python -m ekstra backtest && python -m ekstra forecast
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data outputs docs
+          git diff --staged --quiet || git commit -m "forecast: update $(date -u +%Y-%m-%d)"
+          git push
