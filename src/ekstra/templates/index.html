@@ -55,7 +55,7 @@ footer{margin-top:50px;color:var(--muted);font-size:13px}
 
 <section>
   <h2>Where every club finishes</h2>
-  <p class="sub">Chances from simulating the remaining games. Arrows show the change since the previous round. Click a column header to sort.</p>
+  <p class="sub">Chances from simulating the remaining games. Arrows show changes of 1 point or more since the previous round. Click a column header to sort.</p>
   <div class="card"><table id="tbl"></table></div>
   <p class="note">Europe 2027/28: champion, Polish Cup winner and places 2–4 (5th place moves up if the cup winner already finished top 4). The champion and the cup winner are guaranteed a European league phase, because Poland finished 12th in the UEFA association ranking.</p>
 </section>
@@ -138,7 +138,7 @@ function heat(p, bad){
   return `background:rgba(${rgb},${a.toFixed(3)});color:${ink}`;
 }
 function arrow(d, bad){
-  if (d === undefined || Math.abs(d) < 0.005) return "";
+  if (d === undefined || Math.abs(d) < 0.01) return "";
   const up = d > 0;
   return `<span class="d" title="${(up?"+":"")+(100*d).toFixed(1)} pp vs previous round">${up?"▲":"▼"}</span>`;
 }

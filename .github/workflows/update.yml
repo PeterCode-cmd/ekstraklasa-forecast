@@ -1,11 +1,18 @@
 name: update forecast
-# Weekly during the season (Tuesday morning, after the round), or by hand.
+# Every morning: fetch the latest results and recompute only if new games were played.
+# The results feed refreshes around 03:30 UTC. Run by hand with "force" to recompute anyway.
 on:
   schedule:
-    - cron: "17 5 * * 2"
+    - cron: "17 5 * * *"
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Recompute even if no new games"
+        type: boolean
+        default: false
 permissions:
   contents: write
+  pages: write
 concurrency: update
 jobs:
   update:
@@ -18,19 +25,36 @@ jobs:
           cache: pip
       - run: pip install -e .[test]
       - name: Fetch current-season results
-        run: |
-          curl -fsSL "$FEED_URL" -o data/raw/current_season.json
+        run: curl -fsSL "$FEED_URL" -o data/raw/current_season.json
         env:
           FEED_URL: https://raw.githubusercontent.com/DavidG9031/ekstraklasa-form-tracker/main/data/ekstraklasa_2026_2027.json
-      - name: Rebuild data (fails loudly if the feed disagrees with its own table)
+      - name: Rebuild data (fails loudly if sources disagree)
         run: python -m ekstra data
-      - run: pytest -q
-      - name: Backtest and forecast
+      - name: Any new games?
+        id: check
+        run: |
+          if git diff --quiet -- data/matches.csv data/fixtures.csv && [ "${{ inputs.force }}" != "true" ]; then
+            echo "No new results, nothing to do."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git diff --stat -- data/
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+      - if: steps.check.outputs.changed == 'true'
+        run: pytest -q
+      - if: steps.check.outputs.changed == 'true'
+        name: Backtest and forecast
         run: python -m ekstra backtest && python -m ekstra forecast
-      - name: Commit
+      - if: steps.check.outputs.changed == 'true'
+        name: Commit
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data outputs docs
           git diff --staged --quiet || git commit -m "forecast: update $(date -u +%Y-%m-%d)"
           git push
+      - if: steps.check.outputs.changed == 'true'
+        name: Rebuild the Pages site (pushes made by this workflow don't always trigger it)
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+        env:
+          GH_TOKEN: ${{ github.token }}

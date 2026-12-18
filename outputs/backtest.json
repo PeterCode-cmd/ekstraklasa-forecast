@@ -4,41 +4,126 @@
   "prior_sd": 0.2,
   "promoted": 0.1
  },
- "vs_market": [
-  {
-   "benchmark": "Closing odds, market average",
-   "n": 1530,
-   "market_rps": 0.2116,
-   "model_rps": 0.2159,
-   "market_logloss": 1.033,
-   "model_logloss": 1.0478
-  },
-  {
-   "benchmark": "Closing odds, Pinnacle",
-   "n": 1336,
-   "market_rps": 0.2096,
-   "model_rps": 0.2147,
-   "market_logloss": 1.0257,
-   "model_logloss": 1.0432
-  }
- ],
- "vs_market_current": [
-  {
-   "benchmark": "Closing odds, market average",
-   "n": 160,
-   "market_rps": 0.2169,
-   "model_rps": 0.219,
-   "market_logloss": 1.0065,
-   "model_logloss": 1.0151
-  }
- ],
- "match_level": [
-  {
-   "model": "Dixon-Coles (this repo)",
-   "sample": "2021/22–2025/26",
+ "rolling": {
+  "seasons": "2022/23–2025/26",
+  "picked": [
+   {
+    "season": "2022-23",
+    "half_life": 180,
+    "prior_sd": 0.3,
+    "promoted": 0.1,
+    "elo_k": 12.0,
+    "elo_home": 65.0,
+    "elo_carry": 0.6
+   },
+   {
+    "season": "2023-24",
+    "half_life": 365,
+    "prior_sd": 0.3,
+    "promoted": 0.2,
+    "elo_k": 8.0,
+    "elo_home": 40.0,
+    "elo_carry": 1.0
+   },
+   {
+    "season": "2024-25",
+    "half_life": 180,
+    "prior_sd": 0.3,
+    "promoted": 0.2,
+    "elo_k": 8.0,
+    "elo_home": 65.0,
+    "elo_carry": 0.8
+   },
+   {
+    "season": "2025-26",
+    "half_life": 730,
+    "prior_sd": 0.3,
+    "promoted": 0.1,
+    "elo_k": 8.0,
+    "elo_home": 65.0,
+    "elo_carry": 1.0
+   }
+  ],
+  "scores": [
+   {
+    "model": "Dixon-Coles (this repo)",
+    "rps": 0.218,
+    "logloss": 1.0544,
+    "n": 1224
+   },
+   {
+    "model": "Elo",
+    "rps": 0.2206,
+    "logloss": 1.0659,
+    "n": 1224
+   },
+   {
+    "model": "Closing odds (market average)",
+    "rps": 0.2131,
+    "logloss": 1.0376,
+    "n": 1224
+   },
+   {
+    "model": "base rates (home/draw/away)",
+    "rps": 0.2255,
+    "logloss": 1.0754,
+    "n": 1224
+   }
+  ]
+ },
+ "in_sample": {
+  "model": {
    "rps": 0.2159,
    "logloss": 1.0478,
    "n": 1530
+  },
+  "vs_market": [
+   {
+    "benchmark": "Closing odds, market average",
+    "n": 1530,
+    "market_rps": 0.2116,
+    "model_rps": 0.2159,
+    "market_logloss": 1.033,
+    "model_logloss": 1.0478
+   },
+   {
+    "benchmark": "Closing odds, Pinnacle",
+    "n": 1336,
+    "market_rps": 0.2096,
+    "model_rps": 0.2147,
+    "market_logloss": 1.0257,
+    "model_logloss": 1.0432
+   }
+  ]
+ },
+ "match_level": [
+  {
+   "sample": "2022/23–2025/26",
+   "model": "Dixon-Coles (this repo)",
+   "rps": 0.218,
+   "logloss": 1.0544,
+   "n": 1224
+  },
+  {
+   "sample": "2022/23–2025/26",
+   "model": "Elo",
+   "rps": 0.2206,
+   "logloss": 1.0659,
+   "n": 1224
+  },
+  {
+   "sample": "2022/23–2025/26",
+   "model": "Closing odds (market average)",
+   "rps": 0.2131,
+   "logloss": 1.0376,
+   "n": 1224
+  },
+  {
+   "sample": "2022/23–2025/26",
+   "model": "base rates (home/draw/away)",
+   "rps": 0.2255,
+   "logloss": 1.0754,
+   "n": 1224
   },
   {
    "model": "Dixon-Coles (this repo)",
@@ -46,20 +131,6 @@
    "rps": 0.2183,
    "logloss": 1.0155,
    "n": 162
-  },
-  {
-   "model": "base rates (home/draw/away)",
-   "sample": "2021/22–2025/26",
-   "rps": 0.2254,
-   "logloss": 1.0754,
-   "n": 1530
-  },
-  {
-   "model": "Elo",
-   "sample": "2021/22–2025/26",
-   "rps": 0.2185,
-   "logloss": 1.0566,
-   "n": 1530
   },
   {
    "model": "base rates (home/draw/away)",
@@ -74,13 +145,6 @@
    "rps": 0.2176,
    "logloss": 1.0141,
    "n": 162
-  },
-  {
-   "model": "Closing odds (market average)",
-   "sample": "2021/22–2025/26",
-   "rps": 0.2116,
-   "logloss": 1.033,
-   "n": 1530
   },
   {
    "model": "Closing odds (market average)",

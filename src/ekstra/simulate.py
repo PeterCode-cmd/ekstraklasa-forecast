@@ -256,6 +256,12 @@ def simulate(model: DixonColes, state: SeasonState, n_sims: int = 20000, seed: i
             cup_in_top |= cw & (pos[:, i] < europe_league_spots)
             europe[cw, i] = True
         europe |= (pos == europe_league_spots) & cup_in_top[:, None]
+        # Champion also wins the cup: the cup's slot (and its guaranteed league
+        # phase) goes to the best-placed club not yet qualified, i.e. 2nd place.
+        double = np.zeros(n_sims, bool)
+        for t, i in ix.items():
+            double |= (winners == t) & (pos[:, i] == 0)
+        league_phase |= (pos == 1) & double[:, None]
 
     res = pd.DataFrame(dict(
         team=teams,

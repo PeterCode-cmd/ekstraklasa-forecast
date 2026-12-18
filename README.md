@@ -24,22 +24,25 @@ Who wins the Polish league, who makes Europe and who goes down, as probabilities
 
 ## Does it actually work?
 
-Everything below comes from replaying five seasons (2021/22–2025/26) game by game, refitting before each round, so the model never sees the future. The real benchmark is the betting market: closing odds on the same games, with the bookmaker margin removed.
+Every number below comes from replaying past seasons game by game. The model is refitted before each round, so it never sees the future. Its settings (how fast old games fade, how hard ratings are pulled to the average) are also chosen only from the seasons *before* the one being predicted. Elo gets the same treatment. That matters: tuning on the same seasons you then score made the model look better than it is (0.2159 on 2021/22–2025/26 vs the honest 0.2180 below). The edge over Elo survived the honest version.
+
+The real benchmark is the betting market: closing odds on the same games, with the bookmaker margin removed.
 
 | Predicting single matches (home/draw/away) | games | RPS ↓ |
 |---|---|---|
-| Always predict the league's base rates | 1530 | 0.2254 |
-| Elo (tuned the same way) | 1530 | 0.2185 |
-| **This model** | 1530 | **0.2159** |
-| Closing odds, market average | 1530 | 0.2116 |
-| Closing odds, Pinnacle (on the 1336 games with Pinnacle prices) | 1336 | 0.2096 (model 0.2147) |
-| 2026/27 so far (never used for tuning): model / Elo / market | 160 | 0.2190 / 0.2176 / 0.2169 |
+| Always predict the league's base rates | 1224 | 0.2255 |
+| Elo | 1224 | 0.2206 |
+| **This model** | 1224 | **0.2180** |
+| Closing odds, market average | 1224 | 0.2131 |
+| 2026/27 so far: model / Elo / market | 162 | 0.2183 / 0.2176 / 0.2169 |
 
-The market is better, as it should be: bookmakers see injuries, line-ups and team news, and this model only sees results. Going from base rates to the market, the model covers about two thirds of the distance using nothing but scores. Over five seasons it clearly beats Elo. This season Elo is marginally ahead so far, but 160 games is too few to say much. The absolute gaps look small because Ekstraklasa is one of the least predictable leagues in Europe.
+*2022/23–2025/26, each season predicted with settings tuned on the seasons before it.*
 
-For the table forecasts, the question is whether a "30%" really happens about 30% of the time. Replaying the five seasons from seven points in each gives about 11,000 (team, final position) forecasts. Up to 35%, where almost all of them sit, the predicted and actual rates agree within 1–3 points. The few forecasts in the 45–85% range came true more often than predicted (n = 75), so if anything the model is slightly too cautious near the top. I also tested whether sampling ratings from the model's uncertainty is worth it compared with plain fixed ratings. Over five seasons the difference is within noise (Brier score ±0.002).
+The market is better, as it should be: bookmakers see injuries, line-ups and team news, and this model only sees results. Going from base rates to the market, the model covers about 60% of the distance using nothing but scores, and it beats Elo. This season Elo is marginally ahead so far, but 162 games is too few to say much. The absolute gaps look small because Ekstraklasa is one of the least predictable leagues in Europe.
 
-Hyper-parameters were picked by grid search on 2021/22–2025/26 (`outputs/grid_search.csv`). The data prefers long memory (half-life of about two years) and fairly strong shrinkage. Week-to-week form is mostly noise in this league.
+For the table forecasts, the question is whether a "30%" really happens about 30% of the time. Replaying 2021/22–2025/26 from seven points in each season gives about 11,000 (team, final position) forecasts. Up to 35%, where almost all of them sit, the predicted and actual rates agree within 1–3 points. The few forecasts in the 45–85% range came true more often than predicted (n = 75), so if anything the model is slightly too cautious near the top. I also tested whether sampling ratings from the model's uncertainty is worth it compared with plain fixed ratings. Over five seasons the difference is within noise (Brier score ±0.002).
+
+The live forecast uses the settings that score best over all of 2021/22–2025/26 (`outputs/grid_search.csv`): a two-year half-life and fairly strong shrinkage. Week-to-week form is mostly noise in this league. The table-level checks above use those same settings, so they are slightly optimistic.
 
 ## What it doesn't know
 
@@ -65,7 +68,7 @@ python -m ekstra backtest --grid   # also redo the hyper-parameter search (~1 mi
 pytest
 ```
 
-A GitHub Action refreshes everything weekly during the season. The output files are in `outputs/`: the forecast table, the full position distribution, the replayed history, cup chances, team ratings and backtest scores.
+**Updates.** A GitHub Action runs every morning. It fetches the latest results and rebuilds the data, checking every source against the others. It recomputes the backtest, forecast and site only if new games were played, so the page is current the morning after every round, midweek rounds included. If a source disagrees with the others, the run stops and nothing is published. The Polish Cup bracket (`config/cup.json`) is updated by hand after each cup round. The output files are in `outputs/`: the forecast table, the full position distribution, the replayed history, cup chances, team ratings and backtest scores.
 
 ```
 src/ekstra/

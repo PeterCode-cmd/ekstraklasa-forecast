@@ -17,6 +17,7 @@ from .data import ROOT, SHORT  # noqa: E402
 DOCS = ROOT / "docs"
 OUT = ROOT / "outputs"
 
+ARROW_MIN = 0.01   # arrows only for changes of at least 1 percentage point
 INK = "#1f2328"
 MUTED = "#6b7280"
 GRID = "#e5e7eb"
@@ -81,9 +82,9 @@ def table_png(res: dict, path: Path) -> None:
         ax.add_patch(plt.Rectangle((x0 + k * w + 0.03, yy - row_h / 2 + 0.03), w - 0.06, row_h - 0.06,
                                    facecolor=c, edgecolor="none"))
         ink = _ink_on(c[:3])
-        ax.text(x0 + k * w + w / 2 - (0.12 if delta is not None and abs(delta) >= 0.005 else 0), yy, pct(p),
+        ax.text(x0 + k * w + w / 2 - (0.12 if delta is not None and abs(delta) >= ARROW_MIN else 0), yy, pct(p),
                 ha="center", va="center", fontsize=9.2, color=ink)
-        if delta is not None and abs(delta) >= 0.005:
+        if delta is not None and abs(delta) >= ARROW_MIN:
             up = delta > 0
             ax.text(x0 + (k + 1) * w - 0.1, yy, "▲" if up else "▼", ha="right", va="center", fontsize=6.5,
                     color=ink if p > 0.35 else ("#1f7a46" if up != (cmap is BAD) else "#a8261f"))
@@ -113,7 +114,7 @@ def table_png(res: dict, path: Path) -> None:
             y += row_h
 
     y += 0.15
-    ax.text(0.35, y, "▲▼ zmiana względem prognozy po poprzedniej kolejce.  * Mistrz, zdobywca Pucharu Polski i miejsca 2–4 "
+    ax.text(0.35, y, "▲▼ zmiana o co najmniej 1 pkt proc. względem prognozy po poprzedniej kolejce.  * Mistrz, zdobywca Pucharu Polski i miejsca 2–4 "
             "(5. miejsce, jeśli zdobywca PP jest w top 4).", fontsize=7.6, color=MUTED, va="center")
     ax.text(0.35, y + 0.24, "** Mistrz lub zdobywca Pucharu Polski: gwarantowana faza ligowa (Polska 12. w rankingu UEFA).  "
             "github.com/PeterCode-cmd/ekstraklasa-forecast", fontsize=7.6, color=MUTED, va="center")

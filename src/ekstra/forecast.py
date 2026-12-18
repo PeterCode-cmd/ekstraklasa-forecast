@@ -73,7 +73,11 @@ def run(n_sims: int | None = None, history_sims: int = 10000) -> dict:
 
     # change vs the previous round (league-only numbers are comparable; Europe needs the cup)
     last_round = int(ends.index.max())
-    prev = hist[hist.after_round == last_round - 1].set_index("team")
+    # Same number of simulations and the same random numbers as the latest run,
+    # so the arrows show what changed on the pitch, not Monte Carlo noise.
+    prev_asof = checkpoints[-2][1]
+    prev = run_at(m, fx, season, teams, prev_asof, params, n_sims, cup=None, seed=7, cfg=cfg)
+    prev = prev["table"].set_index("team")
     tab = latest["table"].copy()
     for col in ["p_title", "p_top4", "p_relegation", "xpts"]:
         tab[f"d_{col}"] = tab[col].to_numpy() - prev.loc[tab.team, col].to_numpy()

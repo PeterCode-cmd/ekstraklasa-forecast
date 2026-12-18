@@ -28,35 +28,33 @@ def cmd_backtest(grid: bool = False):
     out = {"params": cfg["model"]}
     report.OUT.mkdir(exist_ok=True)
     if grid:
-        g = B.grid_search(m, dict(half_life=[180, 365, 730, 1460], prior_sd=[0.1, 0.15, 0.2, 0.3],
-                                  promoted=[0.0, 0.1, 0.2]))
+        g = B.grid_search(m, B.MODEL_GRID)
         g.round(5).to_csv(report.OUT / "grid_search.csv", index=False)
         print(g.head(10).to_string())
-    bt = B.match_backtest(m, p)
-    oos = B.match_backtest(m, p, seasons=[cfg["season"]])
-    base = B.baselines(m)
-    base_oos = B.baselines(m, seasons=[cfg["season"]])
-    span = "2021/22–2025/26"
-    rows = [dict(model="Dixon-Coles (this repo)", sample=span, **B.score(bt)),
-            dict(model="Dixon-Coles (this repo)", sample=f"{cfg['season'][:4]}/{cfg['season'][5:]} so far", **B.score(oos))]
-    for name, g in base.groupby("model", sort=False):
-        rows.append(dict(model=name, sample=span, rps=float((g.rps * g.n).sum() / g.n.sum()),
-                         logloss=float((g.logloss * g.n).sum() / g.n.sum()), n=int(g.n.sum())))
-    for r in base_oos.itertuples():
-        rows.append(dict(model=r.model, sample=f"{cfg['season'][:4]}/{cfg['season'][5:]} so far", rps=r.rps,
-                         logloss=r.logloss, n=r.n))
+    r4 = lambda d: {k: (round(v, 4) if isinstance(v, float) else v) for k, v in d.items()}
+    cur = f"{cfg['season'][:4]}/{cfg['season'][5:]} so far"
     odds = data.load_odds()
+
+    # 1) headline: every past season predicted with settings tuned only on earlier seasons
+    roll = B.rolling_tuning(m, odds)
+    out["rolling"] = roll
+    rows = [dict(sample=f"{roll['seasons']}", **r) for r in roll["scores"]]
+
+    # 2) the current season, never used for tuning
+    oos = B.match_backtest(m, p, seasons=[cfg["season"]])
+    rows.append(dict(model="Dixon-Coles (this repo)", sample=cur, **B.score(oos)))
+    for r in B.baselines(m, seasons=[cfg["season"]]).itertuples():
+        rows.append(dict(model=r.model, sample=cur, rps=r.rps, logloss=r.logloss, n=r.n))
     if odds is not None:
-        out["vs_market"] = [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()}
-                            for r in B.bookmakers(bt, odds)]
-        out["vs_market_current"] = [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()}
-                                    for r in B.bookmakers(oos, odds)]
-        for name, b in [(span, bt), ("current", oos)]:
-            x = b.merge(odds, on=["season", "home", "away"])
-            if len(x):
-                rows.append(dict(model="Closing odds (market average)",
-                                 sample=span if name == span else f"{cfg['season'][:4]}/{cfg['season'][5:]} so far",
-                                 **B.score(x.assign(ph=x.avg_h, pd=x.avg_d, pa=x.avg_a))))
+        x = oos.merge(odds, on=["season", "home", "away"])
+        if len(x):
+            rows.append(dict(model="Closing odds (market average)", sample=cur,
+                             **B.score(x.assign(ph=x.avg_h, pd=x.avg_d, pa=x.avg_a))))
+
+    # 3) in-sample, with the final settings (tuned on these same seasons), kept for reference
+    bt = B.match_backtest(m, p)
+    out["in_sample"] = dict(model=r4(B.score(bt)),
+                            vs_market=[r4(r) for r in B.bookmakers(bt, odds)] if odds is not None else [])
     out["match_level"] = [{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()} for r in rows]
 
     tb = B.table_backtest(m, p)
@@ -70,7 +68,7 @@ def cmd_backtest(grid: bool = False):
     (report.OUT / "backtest.json").write_text(json.dumps(out, indent=1), encoding="utf-8")
     print(pd.DataFrame(rows).round(4).to_string(index=False))
     print(sc)
-    print(json.dumps(out.get("vs_market"), indent=1), json.dumps(out.get("vs_market_current"), indent=1))
+    print(json.dumps(out["rolling"]["picked"], indent=1))
 
 
 def cmd_forecast():

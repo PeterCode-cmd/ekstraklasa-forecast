@@ -299,15 +299,25 @@ def build(current_json: Path | None = None) -> tuple[pd.DataFrame, pd.DataFrame,
 
     # results played after the feed snapshot (kept by hand, see the file's note column)
     manual = DATA / "manual_results.csv"
-    if manual.exists():
-        mr = pd.read_csv(manual, parse_dates=["date"]).drop(columns="note")
+    mr = pd.read_csv(manual).drop(columns="note") if manual.exists() else pd.DataFrame()
+    if len(mr):
+        mr["date"] = pd.to_datetime(mr.date)
         key = ["home", "away"]
+        both = cur.merge(mr, on=key, suffixes=("", "_manual"))
+        wrong = both[(both.hg != both.hg_manual) | (both.ag != both.ag_manual)]
+        if len(wrong):
+            raise ValueError("manual_results.csv disagrees with the feed: "
+                             + ", ".join(f"{r.home}-{r.away} feed {r.hg}:{r.ag} vs manual {r.hg_manual}:{r.ag_manual}"
+                                         for r in wrong.itertuples()))
+        if len(both):
+            report["manual_results_now_in_feed"] = [f"{r.home}-{r.away}" for r in both.itertuples()]
         cur = pd.concat([cur.merge(mr[key], on=key, how="left", indicator=True)
                          .query("_merge == 'left_only'").drop(columns="_merge"), mr], ignore_index=True)
         fx = fx.merge(mr[key], on=key, how="left", indicator=True).query("_merge == 'left_only'").drop(columns="_merge")
         report["manual_results"] = len(mr)
 
     m = pd.concat([old, of23, tm, cur], ignore_index=True)
+    m["date"] = pd.to_datetime(m.date)
     m = m.sort_values(["date", "home"]).reset_index(drop=True)
     check_round_robin(m[m.season != CURRENT_SEASON])
     check_round_robin(m[m.season == CURRENT_SEASON], fx)

@@ -176,3 +176,55 @@ def reliability(tb: pd.DataFrame, bins=(0, .02, .05, .1, .2, .3, .4, .5, .6, .7,
     x = tb.assign(bin=pd.cut(tb.p, bins, right=False))
     r = x.groupby("bin", observed=True).agg(pred=("p", "mean"), freq=("hit", "mean"), n=("hit", "size"))
     return r.reset_index(drop=True)
+
+
+# ------------------------------------------------- honest (rolling) tuning
+MODEL_GRID = dict(half_life=[180, 365, 730, 1460], prior_sd=[0.1, 0.15, 0.2, 0.3], promoted=[0.0, 0.1, 0.2])
+ELO_GRID = dict(k=[8.0, 12.0, 16.0, 24.0], home=[40.0, 65.0, 90.0], carry=[0.6, 0.8, 1.0])
+
+
+def rolling_tuning(m: pd.DataFrame, odds: pd.DataFrame | None, seasons=BACKTEST_SEASONS) -> dict:
+    """Each season is predicted with the settings that scored best on the seasons
+    *before* it, for the model and for Elo alike. The first season only serves as
+    tuning data. This is the number to quote; the plain backtest above reuses the
+    seasons it was tuned on."""
+    keys = list(MODEL_GRID)
+    per = {}                                   # (params) -> season -> predictions
+    for vals in itertools.product(*MODEL_GRID.values()):
+        bt = match_backtest(m, Params(**dict(zip(keys, vals))), seasons=seasons)
+        per[vals] = {s: g for s, g in bt.groupby("season")}
+    ekeys = list(ELO_GRID)
+    elo = {}
+    for vals in itertools.product(*ELO_GRID.values()):
+        kw = dict(zip(ekeys, vals))
+        elo[vals] = {}
+        for s in seasons:
+            g = per[next(iter(per))][s]
+            e = elo_probs(m, s, **kw)
+            ss = m[m.season == s].sort_values("date", kind="stable")
+            e = pd.DataFrame(dict(home=ss.home.values, away=ss.away.values, eh=e[:, 0], ed=e[:, 1], ea=e[:, 2]))
+            elo[vals][s] = g[["season", "home", "away", "outcome"]].merge(e, on=["home", "away"])
+
+    def rps_of(df, c):
+        return score(df.rename(columns=dict(zip(c, ["ph", "pd", "pa"]))))["rps"]
+
+    picked, model_out, elo_out = [], [], []
+    for k, s in enumerate(seasons[1:], 1):
+        past = seasons[:k]
+        best = min(per, key=lambda v: np.mean([rps_of(per[v][p], ["ph", "pd", "pa"]) for p in past]))
+        ebest = min(elo, key=lambda v: np.mean([rps_of(elo[v][p], ["eh", "ed", "ea"]) for p in past]))
+        picked.append(dict(season=s, **dict(zip(keys, best)), **{f"elo_{a}": b for a, b in zip(ekeys, ebest)}))
+        model_out.append(per[best][s])
+        elo_out.append(elo[ebest][s])
+    mo = pd.concat(model_out, ignore_index=True)
+    eo = pd.concat(elo_out, ignore_index=True)
+    rows = [dict(model="Dixon-Coles (this repo)", **score(mo)),
+            dict(model="Elo", **score(eo.rename(columns=dict(eh="ph", ed="pd", ea="pa"))))]
+    if odds is not None:
+        x = mo.merge(odds, on=["season", "home", "away"])
+        rows.append(dict(model="Closing odds (market average)", **score(x.assign(ph=x.avg_h, pd=x.avg_d, pa=x.avg_a))))
+    base = baselines(m, seasons=seasons[1:]).query("model.str.startswith('base')")
+    rows.append(dict(model="base rates (home/draw/away)", rps=float((base.rps * base.n).sum() / base.n.sum()),
+                     logloss=float((base.logloss * base.n).sum() / base.n.sum()), n=int(base.n.sum())))
+    return dict(seasons=f"{seasons[1][:4]}/{seasons[1][5:]}–{seasons[-1][:4]}/{seasons[-1][5:]}",
+                picked=picked, scores=[{k: (round(v, 4) if isinstance(v, float) else v) for k, v in r.items()} for r in rows])
