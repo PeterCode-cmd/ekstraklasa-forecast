@@ -149,9 +149,9 @@
   {
    "model": "Closing odds (market average)",
    "sample": "2026/27 so far",
-   "rps": 0.2169,
-   "logloss": 1.0065,
-   "n": 160
+   "rps": 0.2162,
+   "logloss": 1.0071,
+   "n": 162
   }
  ],
  "table_level": [
